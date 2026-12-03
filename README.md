@@ -11,6 +11,7 @@
 ```powershell
 py -3.13 -m venv .venv
 $projectPython = '.\.venv\Scripts\python.exe'
+$env:PYTHONUTF8 = '1'
 & $projectPython -m pip install -r requirements.txt
 & $projectPython -m unittest discover -s tests
 & $projectPython -m associative_memory demo --output runs/team-demo
