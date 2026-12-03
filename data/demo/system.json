@@ -1,0 +1,973 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "manual_memory_and_graph_diagnostic",
+  "description": "三个公开可检查的人工开发情景；不是 LoCoMo，不是独立测试集。",
+  "namespaces": [
+    {
+      "namespace_id": "career",
+      "raw_interactions": [
+        {
+          "namespace_id": "career",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "turn_id": "1",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "我在领养支持会议上认识了心理咨询师 Sarah。",
+          "source_order": 1,
+          "recorded_at": "2026-10-01T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r02",
+          "session_id": "s1",
+          "turn_id": "2",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "心理咨询师 Sarah 鼓励我把心理咨询作为职业方向。",
+          "source_order": 2,
+          "recorded_at": "2026-10-02T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r03",
+          "session_id": "s2",
+          "turn_id": "3",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "为准备心理咨询职业，我报名了周末培训。",
+          "source_order": 3,
+          "recorded_at": "2026-10-03T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r04",
+          "session_id": "s2",
+          "turn_id": "4",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "同事 Sarah 负责公司的采购，她不是那位心理咨询师。",
+          "source_order": 4,
+          "recorded_at": "2026-10-04T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "turn_id": "5",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "我的生日是十二月十日。",
+          "source_order": 5,
+          "recorded_at": "2026-10-05T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r06",
+          "session_id": "s3",
+          "turn_id": "6",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "我每天早上喝一杯咖啡。",
+          "source_order": 6,
+          "recorded_at": "2026-10-06T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r07",
+          "session_id": "s4",
+          "turn_id": "7",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "上次志愿服务在城北图书馆开展。",
+          "source_order": 7,
+          "recorded_at": "2026-10-07T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r08",
+          "session_id": "s4",
+          "turn_id": "8",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "最近读的小说叫山间来信。",
+          "source_order": 8,
+          "recorded_at": "2026-10-08T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "turn_id": "9",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "我下个月计划去苏州旅行。",
+          "source_order": 9,
+          "recorded_at": "2026-10-09T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "career",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "turn_id": "10",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "健身教练建议我每周游泳两次。",
+          "source_order": 10,
+          "recorded_at": "2026-10-10T12:00:00+08:00"
+        }
+      ],
+      "memories": [
+        {
+          "namespace_id": "career",
+          "memory_id": "m01",
+          "content": "我在领养支持会议上认识了心理咨询师 Sarah。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r01"
+          ],
+          "entity_keys": [
+            "person:counselor_sarah"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m02",
+          "content": "心理咨询师 Sarah 鼓励我把心理咨询作为职业方向。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r02"
+          ],
+          "entity_keys": [
+            "person:counselor_sarah"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m03",
+          "content": "为准备心理咨询职业，我报名了周末培训。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r03"
+          ],
+          "entity_keys": [
+            "course:counseling"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m04",
+          "content": "同事 Sarah 负责公司的采购，她不是那位心理咨询师。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r04"
+          ],
+          "entity_keys": [
+            "person:colleague_sarah"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m05",
+          "content": "我的生日是十二月十日。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r05"
+          ],
+          "entity_keys": [
+            "user:birthday"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m06",
+          "content": "我每天早上喝一杯咖啡。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r06"
+          ],
+          "entity_keys": [
+            "user:coffee"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m07",
+          "content": "上次志愿服务在城北图书馆开展。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r07"
+          ],
+          "entity_keys": [
+            "event:volunteer"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m08",
+          "content": "最近读的小说叫山间来信。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r08"
+          ],
+          "entity_keys": [
+            "book:letters"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m09",
+          "content": "我下个月计划去苏州旅行。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r09"
+          ],
+          "entity_keys": [
+            "trip:suzhou"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "career",
+          "memory_id": "m10",
+          "content": "健身教练建议我每周游泳两次。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r10"
+          ],
+          "entity_keys": [
+            "person:coach"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        }
+      ],
+      "semantic_edges": [
+        {
+          "namespace_id": "career",
+          "node_lo": "m01",
+          "node_hi": "m02",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r01",
+            "r02"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        }
+      ],
+      "support_queries": [
+        {
+          "query_id": "support-0",
+          "query": "心理咨询师 Sarah 是怎么认识的，她给了我什么职业建议？"
+        },
+        {
+          "query_id": "support-1",
+          "query": "回顾与心理咨询师 Sarah 的相识以及职业方向。"
+        },
+        {
+          "query_id": "support-2",
+          "query": "我报名了什么培训，为什么准备这个职业？"
+        }
+      ]
+    },
+    {
+      "namespace_id": "projects",
+      "raw_interactions": [
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "turn_id": "1",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "Atlas 项目的负责人是小林。",
+          "source_order": 1,
+          "recorded_at": "2026-10-01T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r02",
+          "session_id": "s1",
+          "turn_id": "2",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "Atlas 项目计划在周五发布。",
+          "source_order": 2,
+          "recorded_at": "2026-10-02T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r03",
+          "session_id": "s2",
+          "turn_id": "3",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "小林负责检查上线前的无障碍功能。",
+          "source_order": 3,
+          "recorded_at": "2026-10-03T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r04",
+          "session_id": "s2",
+          "turn_id": "4",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "Nova 项目负责人是小周。",
+          "source_order": 4,
+          "recorded_at": "2026-10-04T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "turn_id": "5",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "Nova 项目计划在周三发布。",
+          "source_order": 5,
+          "recorded_at": "2026-10-05T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r06",
+          "session_id": "s3",
+          "turn_id": "6",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "Atlas 的文档保存在团队网盘。",
+          "source_order": 6,
+          "recorded_at": "2026-10-06T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r07",
+          "session_id": "s4",
+          "turn_id": "7",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "采购申请需要小郑签字。",
+          "source_order": 7,
+          "recorded_at": "2026-10-07T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r08",
+          "session_id": "s4",
+          "turn_id": "8",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "培训课程安排在周六上午。",
+          "source_order": 8,
+          "recorded_at": "2026-10-08T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "turn_id": "9",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "测试电脑放在第三会议室。",
+          "source_order": 9,
+          "recorded_at": "2026-10-09T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "projects",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "turn_id": "10",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "外部讲座主题是数据库索引。",
+          "source_order": 10,
+          "recorded_at": "2026-10-10T12:00:00+08:00"
+        }
+      ],
+      "memories": [
+        {
+          "namespace_id": "projects",
+          "memory_id": "m01",
+          "content": "Atlas 项目的负责人是小林。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r01"
+          ],
+          "entity_keys": [
+            "project:atlas"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m02",
+          "content": "Atlas 项目计划在周五发布。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r02"
+          ],
+          "entity_keys": [
+            "project:atlas"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m03",
+          "content": "小林负责检查上线前的无障碍功能。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r03"
+          ],
+          "entity_keys": [
+            "person:lin"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m04",
+          "content": "Nova 项目负责人是小周。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r04"
+          ],
+          "entity_keys": [
+            "project:nova"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m05",
+          "content": "Nova 项目计划在周三发布。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r05"
+          ],
+          "entity_keys": [
+            "project:nova"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m06",
+          "content": "Atlas 的文档保存在团队网盘。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r06"
+          ],
+          "entity_keys": [
+            "project:atlas"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m07",
+          "content": "采购申请需要小郑签字。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r07"
+          ],
+          "entity_keys": [
+            "process:purchasing"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m08",
+          "content": "培训课程安排在周六上午。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r08"
+          ],
+          "entity_keys": [
+            "course:training"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m09",
+          "content": "测试电脑放在第三会议室。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r09"
+          ],
+          "entity_keys": [
+            "device:test_pc"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "projects",
+          "memory_id": "m10",
+          "content": "外部讲座主题是数据库索引。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r10"
+          ],
+          "entity_keys": [
+            "event:lecture"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        }
+      ],
+      "semantic_edges": [
+        {
+          "namespace_id": "projects",
+          "node_lo": "m01",
+          "node_hi": "m02",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r01",
+            "r02"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "projects",
+          "node_lo": "m01",
+          "node_hi": "m06",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r01",
+            "r06"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "projects",
+          "node_lo": "m02",
+          "node_hi": "m06",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r02",
+            "r06"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "projects",
+          "node_lo": "m04",
+          "node_hi": "m05",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r04",
+            "r05"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        }
+      ],
+      "support_queries": [
+        {
+          "query_id": "support-0",
+          "query": "Atlas 项目由谁负责，安排哪天发布？"
+        },
+        {
+          "query_id": "support-1",
+          "query": "Atlas 的发布日期和负责人是什么？"
+        },
+        {
+          "query_id": "support-2",
+          "query": "Nova 项目的负责人和发布日期分别是什么？"
+        }
+      ]
+    },
+    {
+      "namespace_id": "topic_shift",
+      "raw_interactions": [
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "turn_id": "1",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "杭州旅行安排在五月。",
+          "source_order": 1,
+          "recorded_at": "2026-10-01T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r02",
+          "session_id": "s1",
+          "turn_id": "2",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "杭州旅行住在西湖附近。",
+          "source_order": 2,
+          "recorded_at": "2026-10-02T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r03",
+          "session_id": "s2",
+          "turn_id": "3",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "杭州旅行想去吃片儿川。",
+          "source_order": 3,
+          "recorded_at": "2026-10-03T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r04",
+          "session_id": "s2",
+          "turn_id": "4",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "我入职远山公司的日期是六月三日。",
+          "source_order": 4,
+          "recorded_at": "2026-10-04T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "turn_id": "5",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "远山公司的入职联系人是王老师。",
+          "source_order": 5,
+          "recorded_at": "2026-10-05T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r06",
+          "session_id": "s3",
+          "turn_id": "6",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "周末要去城市公园散步。",
+          "source_order": 6,
+          "recorded_at": "2026-10-06T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r07",
+          "session_id": "s4",
+          "turn_id": "7",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "喜欢的运动是羽毛球。",
+          "source_order": 7,
+          "recorded_at": "2026-10-07T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r08",
+          "session_id": "s4",
+          "turn_id": "8",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "南京的朋友叫阿宁。",
+          "source_order": 8,
+          "recorded_at": "2026-10-08T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "turn_id": "9",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "最近在学习烘焙。",
+          "source_order": 9,
+          "recorded_at": "2026-10-09T12:00:00+08:00"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "turn_id": "10",
+          "speaker_id": "用户",
+          "speaker_role": "user",
+          "content": "家里的路由器放在客厅。",
+          "source_order": 10,
+          "recorded_at": "2026-10-10T12:00:00+08:00"
+        }
+      ],
+      "memories": [
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m01",
+          "content": "杭州旅行安排在五月。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r01"
+          ],
+          "entity_keys": [
+            "trip:hangzhou"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m02",
+          "content": "杭州旅行住在西湖附近。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r02"
+          ],
+          "entity_keys": [
+            "trip:hangzhou"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m03",
+          "content": "杭州旅行想去吃片儿川。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r03"
+          ],
+          "entity_keys": [
+            "trip:hangzhou"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m04",
+          "content": "我入职远山公司的日期是六月三日。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r04"
+          ],
+          "entity_keys": [
+            "job:yuanshan"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m05",
+          "content": "远山公司的入职联系人是王老师。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r05"
+          ],
+          "entity_keys": [
+            "job:yuanshan"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m06",
+          "content": "周末要去城市公园散步。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r06"
+          ],
+          "entity_keys": [
+            "event:walk"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m07",
+          "content": "喜欢的运动是羽毛球。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r07"
+          ],
+          "entity_keys": [
+            "user:sport"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m08",
+          "content": "南京的朋友叫阿宁。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r08"
+          ],
+          "entity_keys": [
+            "person:ning"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m09",
+          "content": "最近在学习烘焙。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r09"
+          ],
+          "entity_keys": [
+            "course:baking"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "memory_id": "m10",
+          "content": "家里的路由器放在客厅。",
+          "context": "",
+          "memory_type": "fact",
+          "source_ids": [
+            "r10"
+          ],
+          "entity_keys": [
+            "device:router"
+          ],
+          "keywords": [],
+          "index_status": "active"
+        }
+      ],
+      "semantic_edges": [
+        {
+          "namespace_id": "topic_shift",
+          "node_lo": "m01",
+          "node_hi": "m02",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r01",
+            "r02"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "node_lo": "m01",
+          "node_hi": "m03",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r01",
+            "r03"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "node_lo": "m02",
+          "node_hi": "m03",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r02",
+            "r03"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        },
+        {
+          "namespace_id": "topic_shift",
+          "node_lo": "m04",
+          "node_hi": "m05",
+          "relation_type": "same_entity",
+          "semantic_score": 0.9,
+          "evidence_ids": [
+            "r04",
+            "r05"
+          ],
+          "status": "active",
+          "rationale": "人工核验样例中两条记录指向同一具体实体"
+        }
+      ],
+      "support_queries": [
+        {
+          "query_id": "support-0",
+          "query": "杭州旅行什么时候去，住在哪里？"
+        },
+        {
+          "query_id": "support-1",
+          "query": "杭州旅行的住宿和想吃的食物是什么？"
+        },
+        {
+          "query_id": "support-2",
+          "query": "再回顾杭州行程时间和住宿安排。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "direct_k": 2,
+  "seed_k": 1,
+  "semantic_degree_cap": 2,
+  "usage_degree_cap": 2,
+  "max_selected_nodes": 2,
+  "semantic_threshold": 0.6,
+  "beta_semantic": 0.25,
+  "beta_usage": 0.25,
+  "budget_bytes": 1500,
+  "retention": 0.98,
+  "learning_rate": 0.1,
+  "max_weight": 1.0
+}

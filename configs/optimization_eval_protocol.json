@@ -1,0 +1,43 @@
+{
+  "fixed_at": "2026-11-19T07:01:52.1822522Z",
+  "development": "conv-30 original 30",
+  "verification": "conv-26 separate conversation, 30 preselected questions, seed 42, categories 1/2/4",
+  "modes": [
+    "before",
+    "memory_only",
+    "reader_only",
+    "after"
+  ],
+  "primary": "LoCoMo category-specific F1, paired on all questions; old static vs optimized static",
+  "budget": 2000,
+  "controls": "6 separate unanswerable probes per conversation; report answered/refused, and wrong non-refusals",
+  "checks": "full and missing annotated evidence among refusals; non-refusing zero-F1 answers; reference citation overlap",
+  "code_hashes": [
+    {
+      "Path": "D:\\agentos\\associative_memory\\evidence.py",
+      "Hash": "5AF03F550EF3BC13BB9822A2C429D513F35B788758F9107521ACE46DC93DCE10"
+    },
+    {
+      "Path": "D:\\agentos\\associative_memory\\reader.py",
+      "Hash": "CE46E724FA7DA320CAD392B4FA61EF2CB2640EA1B96776A165487E8C51FB7DF4"
+    },
+    {
+      "Path": "D:\\agentos\\associative_memory\\retrieval.py",
+      "Hash": "ACA679BC1FA8A911DB051B3256D80BCFD49568E43C8AD0D963DC1BA4A5BB4664"
+    },
+    {
+      "Path": "D:\\agentos\\associative_memory\\optimize_eval.py",
+      "Hash": "9A95169B6F38FE90B1F7D6D39292AD23EA54EAA3FEC6EA4C88368B9C894CE2AB"
+    }
+  ],
+  "lists": [
+    {
+      "Path": "D:\\agentos\\data\\locomo\\conv-30\\evaluation.json",
+      "Hash": "13DBE959CE36C549DAEE1D2145FC2CC0648D01C6681EA6D42F96D00E1E67A2EC"
+    },
+    {
+      "Path": "D:\\agentos\\data\\locomo\\conv-26\\evaluation.json",
+      "Hash": "5E558631D0FFB5ECD8A03AD09A104C0310719CBB2BD6C6A76ED7A444ABA9284B"
+    }
+  ]
+}

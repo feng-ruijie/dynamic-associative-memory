@@ -1,0 +1,14 @@
+{
+  "protocol_id": "locomo-fixed-reader-en-budget2000-v1",
+  "declared_utc": "2026-11-17T11:25:04.4570922Z",
+  "reason": "Exploratory budget sensitivity following cache-only retrieval audit: original design proposed 2000 tokens, primary 512-token results remain unchanged and must be reported. No method hyperparameters or questions changed.",
+  "system_prompt": "Answer the question using only the provided conversation evidence. If the evidence is insufficient, answer Unknown. Give a concise answer in English without a preamble. Preserve names and dates from the evidence. Do not guess. Return the requested JSON with answer and the source_ids actually supporting it.",
+  "model": "qwen3.5:4b",
+  "context_length": 4096,
+  "max_output_tokens": 384,
+  "temperature": 0,
+  "think": false,
+  "apply_to": "Every preselected question and every method, not just changed or incorrect cases",
+  "memory_token_budget": 2000,
+  "analysis_kind": "post-primary-diagnostic exploratory budget comparison, not a new held-out test"
+}

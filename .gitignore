@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.local/
+runs/
+tmp/
+output/
+archive/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# LoCoMo 原始对话与派生数据在本机从官方数据生成。
+/data/locomo/locomo10.json
+/data/locomo/*/system.json
+/data/locomo/*/evaluation.json

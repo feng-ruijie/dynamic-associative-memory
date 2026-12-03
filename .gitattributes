@@ -1,0 +1,6 @@
+# 实验协议使用源码、数据和配置的字节哈希，保留工作区文件的换行。
+/associative_memory/** -text whitespace=cr-at-eol
+/benchmarks/** -text whitespace=cr-at-eol
+/configs/** -text whitespace=cr-at-eol
+/data/** -text whitespace=cr-at-eol
+*.md whitespace=-blank-at-eol

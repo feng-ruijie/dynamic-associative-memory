@@ -1,0 +1,607 @@
+{
+  "bus": {
+    "split": "dev",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "bus-1",
+        "question": "要从西广场出发，那趟车的票放在哪里？",
+        "evidence": [
+          "r02",
+          "r07"
+        ],
+        "answer": "蓝色卡套"
+      },
+      {
+        "id": "bus-2",
+        "question": "两种巴士中较晚发车的是哪种？",
+        "evidence": [
+          "r01",
+          "r03"
+        ],
+        "answer": "山线巴士"
+      }
+    ]
+  },
+  "library": {
+    "split": "dev",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "library-1",
+        "question": "阁楼那场活动要联系谁？",
+        "evidence": [
+          "r05",
+          "r06"
+        ],
+        "answer": "陶老师"
+      },
+      {
+        "id": "library-2",
+        "question": "在闭馆日前去东街借书需要多少押金，哪天不要去？",
+        "evidence": [
+          "r03",
+          "r04"
+        ],
+        "answer": "五十元，星期一"
+      }
+    ]
+  },
+  "theatre": {
+    "split": "dev",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "theatre-1",
+        "question": "许岑画布景的戏在哪里首演？",
+        "evidence": [
+          "r03",
+          "r04"
+        ],
+        "answer": "仓库剧场"
+      },
+      {
+        "id": "theatre-2",
+        "question": "《岸灯》的布景车从哪个门进？",
+        "evidence": [
+          "r04",
+          "r05"
+        ],
+        "answer": "东门"
+      }
+    ]
+  },
+  "ceramics": {
+    "split": "dev",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "ceramics-1",
+        "question": "刻着山字的器物最终归谁？",
+        "evidence": [
+          "r01",
+          "r05"
+        ],
+        "answer": "余真"
+      },
+      {
+        "id": "ceramics-2",
+        "question": "给红陶盘挑包装时该用什么？",
+        "evidence": [
+          "r03",
+          "r04"
+        ],
+        "answer": "纸盒"
+      }
+    ]
+  },
+  "choir": {
+    "split": "dev",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "choir-1",
+        "question": "陈海领唱时要去哪里取伴奏乐器？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "二层乐器室"
+      },
+      {
+        "id": "choir-2",
+        "question": "远帆的伴奏乐器谁来调音？",
+        "evidence": [
+          "r02",
+          "r03"
+        ],
+        "answer": "黄老师"
+      }
+    ]
+  },
+  "picnic": {
+    "split": "dev",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "picnic-1",
+        "question": "公园活动若下雨，最终去几号门牌？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "七号"
+      },
+      {
+        "id": "picnic-2",
+        "question": "哪项活动下雨会延期，原来在哪家店？",
+        "evidence": [
+          "r04",
+          "r05"
+        ],
+        "answer": "聚餐，柳园餐厅"
+      }
+    ]
+  },
+  "archive": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "archive-1",
+        "question": "取出三层的访谈稿后，要按谁的要求隐去什么？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "施宁，住址"
+      },
+      {
+        "id": "archive-2",
+        "question": "需要修正出生月份的那份原稿在几层？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "一层"
+      }
+    ]
+  },
+  "observatory": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "observatory-1",
+        "question": "周六出行结束要把借来的设备还给谁？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "宋岩"
+      },
+      {
+        "id": "observatory-2",
+        "question": "去竹岭需要还给叶萍的是哪件物品？",
+        "evidence": [
+          "r05",
+          "r06"
+        ],
+        "answer": "折椅"
+      }
+    ]
+  },
+  "exhibition": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "exhibition-1",
+        "question": "布置地图展时要打开哪只盒子拿挂具？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "灰盒"
+      },
+      {
+        "id": "exhibition-2",
+        "question": "摄影展撤展时架子收进哪种颜色的袋子？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "深紫色"
+      }
+    ]
+  },
+  "oral_exam": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "oral_exam-1",
+        "question": "我该在哪个楼梯口等口试？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "东楼梯口"
+      },
+      {
+        "id": "oral_exam-2",
+        "question": "在长廊等候的考生属于哪个组？",
+        "evidence": [
+          "r04",
+          "r05"
+        ],
+        "answer": "竹组"
+      }
+    ]
+  },
+  "seeds": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "seeds-1",
+        "question": "紫苏这份送到巷里后应该交门卫还是放木箱？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "放木箱"
+      },
+      {
+        "id": "seeds-2",
+        "question": "收薄荷苗的人住在哪条街？",
+        "evidence": [
+          "r04",
+          "r05"
+        ],
+        "answer": "南园街"
+      }
+    ]
+  },
+  "subtitle": {
+    "split": "test",
+    "condition": "continuity",
+    "questions": [
+      {
+        "id": "subtitle-1",
+        "question": "交付《逆流》的字幕终稿该放到哪里？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "共享盘的终稿目录"
+      },
+      {
+        "id": "subtitle-2",
+        "question": "用电子邮件收简体稿的是谁？",
+        "evidence": [
+          "r05",
+          "r06"
+        ],
+        "answer": "周原"
+      }
+    ]
+  },
+  "canoe": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "canoe-1",
+        "question": "苏澜的学员需要怎样打开储物柜？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "刷卡"
+      },
+      {
+        "id": "canoe-2",
+        "question": "可以用硬币的那个班由谁执教？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "文川"
+      }
+    ]
+  },
+  "journal": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "journal-1",
+        "question": "柳乔设计的那一期，该找哪家订纸？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "海文社"
+      },
+      {
+        "id": "journal-2",
+        "question": "云纸坊供应的是哪一期用纸？",
+        "evidence": [
+          "r02",
+          "r03"
+        ],
+        "answer": "春季校刊"
+      }
+    ]
+  },
+  "repair": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "repair-1",
+        "question": "去拿换了底座的灯要报什么号码？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "三一"
+      },
+      {
+        "id": "repair-2",
+        "question": "取件号六二对应的灯需要换什么部件？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "开关"
+      }
+    ]
+  },
+  "courier": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "courier-1",
+        "question": "给董子安的东西采用什么邮寄方式？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "挂号信"
+      },
+      {
+        "id": "courier-2",
+        "question": "要走顺丰的那份寄件写谁收？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "余璇"
+      }
+    ]
+  },
+  "workshop": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "workshop-1",
+        "question": "周日去做手工，缺了哪样小配件会做不完零钱包？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "拉链"
+      },
+      {
+        "id": "workshop-2",
+        "question": "需要砂纸的那门课在哪一天？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "周三"
+      }
+    ]
+  },
+  "orchard": {
+    "split": "test",
+    "condition": "shift",
+    "questions": [
+      {
+        "id": "orchard-1",
+        "question": "晚熟桃从采收到验收要用什么颜色的筐？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "黄色"
+      },
+      {
+        "id": "orchard-2",
+        "question": "用红筐验收的人叫什么？",
+        "evidence": [
+          "r02",
+          "r03"
+        ],
+        "answer": "安吉"
+      }
+    ]
+  },
+  "museum": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "museum-1",
+        "question": "在陶坊教课的那位方宁，其青瓷作品放在哪个柜？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "二号柜"
+      },
+      {
+        "id": "museum-2",
+        "question": "织锦展的策划人和授陶艺课的人是不是同一个？",
+        "evidence": [
+          "r01",
+          "r04",
+          "r05"
+        ],
+        "answer": "不是"
+      }
+    ]
+  },
+  "festival": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "festival-1",
+        "question": "拿到松果暗号后应该找哪位志愿者领队？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r06"
+        ],
+        "answer": "安宁"
+      },
+      {
+        "id": "festival-2",
+        "question": "去音乐放映找小陶时要报哪个暗号？",
+        "evidence": [
+          "r03",
+          "r04",
+          "r05"
+        ],
+        "answer": "秋叶"
+      }
+    ]
+  },
+  "bikes": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "bikes-1",
+        "question": "去南棚取车但忘记带钥匙，要回家去哪里拿备用的？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "玄关"
+      },
+      {
+        "id": "bikes-2",
+        "question": "书桌那把钥匙能开哪辆车的锁？",
+        "evidence": [
+          "r01",
+          "r02"
+        ],
+        "answer": "青铜色自行车"
+      }
+    ]
+  },
+  "rehearsal": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "rehearsal-1",
+        "question": "晨光队的领舞上场时穿什么？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "白裙"
+      },
+      {
+        "id": "rehearsal-2",
+        "question": "穿蓝衫的领舞跳哪支舞？",
+        "evidence": [
+          "r02",
+          "r03"
+        ],
+        "answer": "归鸟"
+      }
+    ]
+  },
+  "walking": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "walking-1",
+        "question": "参加新城夜行时应扫码还是填纸质表？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "扫码"
+      },
+      {
+        "id": "walking-2",
+        "question": "需要纸质报名表的路线在哪出发？",
+        "evidence": [
+          "r02",
+          "r03"
+        ],
+        "answer": "钟楼"
+      }
+    ]
+  },
+  "campus": {
+    "split": "test",
+    "condition": "distraction",
+    "questions": [
+      {
+        "id": "campus-1",
+        "question": "归还地球仪时到哪个房间的哪一侧？",
+        "evidence": [
+          "r04",
+          "r05",
+          "r06"
+        ],
+        "answer": "教具室东侧"
+      },
+      {
+        "id": "campus-2",
+        "question": "在资料室西侧收件的人负责接收哪件模型？",
+        "evidence": [
+          "r01",
+          "r02",
+          "r03"
+        ],
+        "answer": "化石模型"
+      }
+    ]
+  }
+}

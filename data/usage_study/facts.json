@@ -1,0 +1,2524 @@
+{
+  "namespaces": [
+    {
+      "namespace_id": "bus",
+      "raw_interactions": [
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "城南接驳车七点四十发车。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "山线车票需要在售票亭打印。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "接驳车从西广场出发。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "接驳车票装在蓝色卡套里。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "我的蓝色背包留在公司。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "西广场的早餐摊周二休息。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "山线巴士八点半出发。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "出差的充电线在抽屉里。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "返回时打算坐地铁二号线。"
+        },
+        {
+          "namespace_id": "bus",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "办公室门卡是绿色的。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "library",
+      "raw_interactions": [
+        {
+          "namespace_id": "library",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "青石图书馆的借期是二十八天。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "东街书屋星期一闭馆。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "阁楼的备用钥匙放在前台。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "青石馆续借要用读者证。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "诗歌朗读会在阁楼举行。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "我的书签是竹制的。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "东街书屋借书押金五十元。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "朗读会的联系人是陶老师。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "社区自习室晚上八点关门。"
+        },
+        {
+          "namespace_id": "library",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "漫画展不需要预约。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "theatre",
+      "raw_interactions": [
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "《潮汐》的布景由阿禾绘制。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "《岸灯》的首演在仓库剧场。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "阿禾另有一张画叫《岸》。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "《潮汐》在南剧场首演。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "仓库剧场的装卸入口在东门。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "排练室禁止穿钉鞋。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "《岸灯》的布景由许岑绘制。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "南剧场的装卸入口在北门。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "票根上印有海鸥。"
+        },
+        {
+          "namespace_id": "theatre",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "乐谱由小陈保管。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "ceramics",
+      "raw_interactions": [
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "青釉杯烧制后送给余真。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "卓文的礼物用纸盒装。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "拉坯课安排在周六。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "余真的礼物要用棉布包。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "青釉杯的底款是山字。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "工作台上的刻刀是借来的。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "红陶盘烧制后送给卓文。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "红陶盘底面没有刻字。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "储泥桶贴着黄签。"
+        },
+        {
+          "namespace_id": "ceramics",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "我把学费交给了方老师。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "choir",
+      "raw_interactions": [
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "合唱曲《远帆》由林榆领唱。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "校歌的领唱是陈海。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "我的演出服是灰色的。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "《远帆》需要钢琴伴奏。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "校歌用手风琴伴奏。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "谱架编号十七。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "钢琴由黄老师调音。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "手风琴放在二层乐器室。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "周五的彩排在礼堂。"
+        },
+        {
+          "namespace_id": "choir",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "乐团下周停练一次。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "picnic",
+      "raw_interactions": [
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "野餐定在柳堤公园。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "上次聚餐在柳园餐厅。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "果汁放在保温袋里。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "野餐遇雨就改去小敏家。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "聚餐的雨天方案是延期。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "保温袋是橙色的。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "小敏家门牌是七号。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "柳园餐厅要提前订位。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我只带两张折叠凳。"
+        },
+        {
+          "namespace_id": "picnic",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "新买的雨衣有反光条。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "archive",
+      "raw_interactions": [
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "青藤访谈的纸本在柜子三层。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "银杏访谈由卫青授权。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "底片放在恒温柜。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "青藤访谈由施宁授权。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "银杏访谈的原稿在柜子一层。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "授权表用黑色笔签字。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "施宁要求发布前隐去住址。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "卫青只要求更正出生月份。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "周一档案室暂停开放。"
+        },
+        {
+          "namespace_id": "archive",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "旧海报已经装框。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "observatory",
+      "raw_interactions": [
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "周六的观星点是白沙台。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "周日的观星点是竹岭。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "星空投影在青少年宫。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "白沙台需要蓝光手电。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "竹岭要带折椅。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "镜头布不能沾水。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "蓝光手电借自宋岩。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "折椅借自叶萍。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "月历挂在书房。"
+        },
+        {
+          "namespace_id": "observatory",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "汽车停在西路。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "exhibition",
+      "raw_interactions": [
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "地图展在北厅布置。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "摄影展安排在西廊。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "讲座签到台在前厅。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "北厅的墙面只能用磁吸挂钩。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "西廊使用落地展架。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "灰盒上画着圆点。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "磁吸挂钩收在灰盒里。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "落地展架的套袋是深紫色。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "打印机需要换墨。"
+        },
+        {
+          "namespace_id": "exhibition",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "观众留言用便笺纸。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "oral_exam",
+      "raw_interactions": [
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "我的口试分到了松组。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "竹组的考场是二零三。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "准考证收在钱包。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "松组的考场是四零二。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "二零三的候考区设在长廊。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "铅笔装在布袋。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "四零二的候考区在东楼梯口。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "笔试安排在一楼礼堂。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "复习书借自同桌。"
+        },
+        {
+          "namespace_id": "oral_exam",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "成绩下周公布。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "seeds",
+      "raw_interactions": [
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "向阳苗圃把紫苏种子交给了许阿姨。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "薄荷苗交给了杜大爷。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "育苗纸记在绿本上。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "许阿姨住在溪岸巷。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "杜大爷住在南园街。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "喷壶昨天修好了。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "溪岸巷的包裹放在木箱里。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "南园街包裹交给门卫。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "花市周日开门。"
+        },
+        {
+          "namespace_id": "seeds",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "我的围裙挂在阳台。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "subtitle",
+      "raw_interactions": [
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "纪录片《逆流》使用繁体字幕。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "短片《潮声》用简体字幕。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "周五剪辑室断电。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "繁体字幕由贺青校对。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "简体字幕由周原校对。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "展映票为蓝色。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "贺青收稿只看共享盘的终稿目录。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "周原收稿用电子邮件。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我把片头音乐调低了。"
+        },
+        {
+          "namespace_id": "subtitle",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "画面比例是十六比九。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "canoe",
+      "raw_interactions": [
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "晨间划艇课在浅湾集合。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "傍晚的划艇课在小码头集合。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "水壶外壳是银色。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "晨班的教练叫文川。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "晚班教练叫苏澜。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "训练日志放在车里。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "浅湾的储物柜用硬币。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "小码头储物柜只能刷卡。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我的遮阳帽是蓝色。"
+        },
+        {
+          "namespace_id": "canoe",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "岸边小卖部周一休息。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "journal",
+      "raw_interactions": [
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "春季校刊封面由马岚设计。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "冬季校刊封面由柳乔设计。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "内页页码用黑字。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "春季校刊使用米白色纸。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "冬季校刊选用灰蓝色纸。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "征稿截至九月初。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "米白色纸从云纸坊订购。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "灰蓝色纸订自海文社。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我不负责排版。"
+        },
+        {
+          "namespace_id": "journal",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "旧校刊放在阅览室。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "repair",
+      "raw_interactions": [
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "绿灯台灯送到石桥维修点。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "白色落地灯送到文昌修理铺。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "新买的电池是五号。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "石桥维修点的取件号是六二。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "文昌修理铺给的取件号是三一。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "备用灯泡在抽屉。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "绿灯台灯要换开关。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "白色落地灯只换底座。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "电工手套是橡胶的。"
+        },
+        {
+          "namespace_id": "repair",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "旧包装箱留在楼下。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "courier",
+      "raw_interactions": [
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "纸样寄往青岚工作室。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "相册寄往松石画廊。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "胶带在玄关。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "青岚工作室指定顺丰。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "松石画廊要求挂号信。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "邮票收在透明册里。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "纸样的收件人是余璇。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "相册的收件人是董子安。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我周四去寄件。"
+        },
+        {
+          "namespace_id": "courier",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "快递盒没有印图案。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "workshop",
+      "raw_interactions": [
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "木作坊的初级课要做书挡。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "织物坊的体验课做零钱包。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "新护目镜收在工具箱。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "书挡需要提前带砂纸。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "零钱包需要自备拉链。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "帆布手套晾在阳台。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "初级木作课在周三。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "织物体验课在周日。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "报名表是电子版。"
+        },
+        {
+          "namespace_id": "workshop",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "教室旁边有饮水机。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "orchard",
+      "raw_interactions": [
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "早熟梨采收后交给安吉。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "晚熟桃采收后交给罗敏。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "园门钥匙放在壁龛。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "安吉在木棚验收。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "罗敏在砖房验收。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "账本用铅笔记。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "木棚用红色周转筐。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "砖房用黄色周转筐。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我下月整理灌溉记录。"
+        },
+        {
+          "namespace_id": "orchard",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "修枝剪已经磨好。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "museum",
+      "raw_interactions": [
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "陶艺老师方宁在陶坊教课。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "策展人也叫方宁，是另一位同名者。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "一楼入口有导览图。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "方宁老师的作品《云纹》是青瓷。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "策展人方宁策划了织锦展。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "我的参观票是下午场。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "《云纹》在二号柜。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "织锦展在三楼中厅。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "临时休息区在露台。"
+        },
+        {
+          "namespace_id": "museum",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "纪念章有柳叶纹。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "festival",
+      "raw_interactions": [
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "林间放映安排在榆树林。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "音乐放映的签到暗号是秋叶。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "摊位编号写在胶带上。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "林间放映的签到暗号是松果。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "石阶广场的志愿者领队叫小陶。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "草坪上禁止留垃圾。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "音乐放映安排在石阶广场。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "榆树林的志愿者领队叫安宁。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "我订了午夜班车。"
+        },
+        {
+          "namespace_id": "festival",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "音箱电池需要充电。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "bikes",
+      "raw_interactions": [
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "青铜色自行车使用长尾车锁。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "银灰色自行车使用圆环锁。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "公用打气筒在值班室。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "长尾车锁的备用钥匙在书桌。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "圆环锁的备用钥匙在玄关。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "我的头盔贴着月亮贴纸。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "青铜色自行车停在北棚。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "银灰色自行车停在南棚。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "南棚旁有雨水桶。"
+        },
+        {
+          "namespace_id": "bikes",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "自行车店星期四休息。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "rehearsal",
+      "raw_interactions": [
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "晨风队排练《归鸟》。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "晨光队排练《南枝》。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "两队合照在大门口拍。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "《归鸟》的领舞是景书。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "《南枝》的领舞是韦洁。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "海报用横版。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "景书的服装是蓝衫。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "韦洁的服装是白裙。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "水杯带回家清洗。"
+        },
+        {
+          "namespace_id": "rehearsal",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "通知贴在公告栏。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "walking",
+      "raw_interactions": [
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "旧城徒步的起点是钟楼。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "新城夜行的起点是水塔。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "讲解器耳机是白色。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "钟楼出发的路线由叶南讲解。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "水塔出发的路线由顾青讲解。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "个人雨伞不要放在服务台。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "叶南只接受纸质报名表。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "顾青用二维码报名。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "城市地图是折页。"
+        },
+        {
+          "namespace_id": "walking",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "我把水壶装进侧袋。"
+        }
+      ]
+    },
+    {
+      "namespace_id": "campus",
+      "raw_interactions": [
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r01",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 0,
+          "recorded_at": "2026-01-01",
+          "content": "化石模型由地学社借走。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r04",
+          "session_id": "s1",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 1,
+          "recorded_at": "2026-01-01",
+          "content": "地球仪由地理组借走。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r07",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 2,
+          "recorded_at": "2026-01-02",
+          "content": "钥匙不要夹在地图里。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r02",
+          "session_id": "s2",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 3,
+          "recorded_at": "2026-01-02",
+          "content": "地学社归还模型时找齐闻。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r05",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 4,
+          "recorded_at": "2026-01-03",
+          "content": "地理组归还器材找宋晴。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r08",
+          "session_id": "s3",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 5,
+          "recorded_at": "2026-01-03",
+          "content": "三楼水房正在维修。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r03",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 6,
+          "recorded_at": "2026-01-04",
+          "content": "齐闻坐在资料室西侧。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r06",
+          "session_id": "s4",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 7,
+          "recorded_at": "2026-01-04",
+          "content": "宋晴在教具室东侧。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r09",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 8,
+          "recorded_at": "2026-01-05",
+          "content": "校徽绣在袖口。"
+        },
+        {
+          "namespace_id": "campus",
+          "interaction_id": "r10",
+          "session_id": "s5",
+          "speaker_id": "我",
+          "speaker_role": "user",
+          "source_order": 9,
+          "recorded_at": "2026-01-05",
+          "content": "借书卡周末可用。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "namespaces": {
+    "career": [
+      {
+        "query_id": "q1",
+        "query": "我在哪里认识影响自己职业选择的心理咨询师？",
+        "evidence_sets": [
+          [
+            "r01",
+            "r02"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r03",
+          "r04",
+          "r05",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "领养支持会议",
+          "在领养支持会议上"
+        ]
+      },
+      {
+        "query_id": "q2",
+        "query": "公司负责采购的 Sarah 是谁？",
+        "evidence_sets": [
+          [
+            "r04"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r01",
+          "r02",
+          "r03",
+          "r05",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "同事Sarah",
+          "同事 Sarah",
+          "我的同事Sarah"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "query_id": "q1",
+        "query": "需要在周五上线的项目由谁负责？",
+        "evidence_sets": [
+          [
+            "r01",
+            "r02"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r03",
+          "r04",
+          "r05",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "小林"
+        ]
+      },
+      {
+        "query_id": "q2",
+        "query": "小周负责的项目安排在周几发布？",
+        "evidence_sets": [
+          [
+            "r04",
+            "r05"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r01",
+          "r02",
+          "r03",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "周三",
+          "星期三"
+        ]
+      }
+    ],
+    "topic_shift": [
+      {
+        "query_id": "q1",
+        "query": "入职远山公司的时间和联系人是什么？",
+        "evidence_sets": [
+          [
+            "r04",
+            "r05"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r01",
+          "r02",
+          "r03",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "六月三日，王老师",
+          "六月3日，王老师",
+          "6月3日，王老师"
+        ]
+      },
+      {
+        "query_id": "q2",
+        "query": "我五月旅行的住宿区域是哪里？",
+        "evidence_sets": [
+          [
+            "r01",
+            "r02"
+          ]
+        ],
+        "irrelevant_source_ids": [
+          "r03",
+          "r04",
+          "r05",
+          "r06",
+          "r07",
+          "r08",
+          "r09",
+          "r10"
+        ],
+        "answers": [
+          "西湖附近"
+        ]
+      }
+    ]
+  }
+}

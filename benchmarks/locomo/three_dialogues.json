@@ -1,0 +1,217 @@
+{
+  "n_dialogues": 3,
+  "by_dialogue": {
+    "conv-26": {
+      "methods": {
+        "author": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 15.001717032967033,
+          "all_f1": 15.501373626373628,
+          "answerable_refusals": 2,
+          "adversarial_correct": 1,
+          "annotated_questions": 30,
+          "evidence_recall": 42.22222222222222,
+          "evidence_tokens": 5233.05
+        },
+        "ours": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 33.757936507936506,
+          "all_f1": 30.50634920634921,
+          "answerable_refusals": 5,
+          "adversarial_correct": 1,
+          "annotated_questions": 30,
+          "evidence_recall": 67.77777777777779,
+          "evidence_tokens": 1987.45
+        },
+        "shared_reader": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 33.63228785103785,
+          "all_f1": 31.905830280830283,
+          "answerable_refusals": 0,
+          "adversarial_correct": 2,
+          "annotated_questions": 30,
+          "evidence_recall": 73.88888888888889,
+          "evidence_tokens": 2443.175
+        }
+      },
+      "paired_effect": {
+        "n": 32,
+        "delta_points": 18.756219474969477,
+        "wins": 13,
+        "ties": 14,
+        "losses": 5,
+        "within_conversation_bootstrap_95": [
+          6.3624942765567765,
+          31.395747481684978
+        ]
+      },
+      "build_fallbacks": {},
+      "scores_sha256": "d88fc2ef0e557562f273ed24a90247f6e259699f7f339cd290cbe8d9cc71d290",
+      "protocol_sha256": "7f3934a7be5108e3e8289ab92fa06240799051cd783a96e7e00ab03884dda427"
+    },
+    "conv-49": {
+      "methods": {
+        "author": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 24.831791016001542,
+          "all_f1": 29.865432812801235,
+          "answerable_refusals": 1,
+          "adversarial_correct": 4,
+          "annotated_questions": 29,
+          "evidence_recall": 47.671294223018364,
+          "evidence_tokens": 5049.175
+        },
+        "ours": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 50.871147622854586,
+          "all_f1": 48.19691809828367,
+          "answerable_refusals": 1,
+          "adversarial_correct": 3,
+          "annotated_questions": 29,
+          "evidence_recall": 81.59426780116435,
+          "evidence_tokens": 1986.575
+        },
+        "shared_reader": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 30.27200924075924,
+          "all_f1": 36.71760739260739,
+          "answerable_refusals": 1,
+          "adversarial_correct": 5,
+          "annotated_questions": 29,
+          "evidence_recall": 69.26406926406926,
+          "evidence_tokens": 2338.65
+        }
+      },
+      "paired_effect": {
+        "n": 32,
+        "delta_points": 26.039356606853044,
+        "wins": 20,
+        "ties": 9,
+        "losses": 3,
+        "within_conversation_bootstrap_95": [
+          14.830624055266837,
+          37.98770152377815
+        ]
+      },
+      "build_fallbacks": {
+        "invalid_link": 3
+      },
+      "scores_sha256": "24fa5df638d9c827ebb95da9719cbddfdf7a51a302ad9c69828c188f6faa2042",
+      "protocol_sha256": "fbd33a769f5619560f5c03334593ff282a410b1befc458619952e25f4a30f46c"
+    },
+    "conv-42": {
+      "methods": {
+        "author": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 19.522572811175753,
+          "all_f1": 28.118058248940603,
+          "answerable_refusals": 2,
+          "adversarial_correct": 5,
+          "annotated_questions": 32,
+          "evidence_recall": 35.98958333333333,
+          "evidence_tokens": 4221.075
+        },
+        "ours": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 42.00146291880163,
+          "all_f1": 46.1011703350413,
+          "answerable_refusals": 0,
+          "adversarial_correct": 5,
+          "annotated_questions": 32,
+          "evidence_recall": 87.29166666666667,
+          "evidence_tokens": 1989.175
+        },
+        "shared_reader": {
+          "answerable_n": 32,
+          "all_n": 40,
+          "adversarial_n": 8,
+          "answerable_f1": 29.104281135531135,
+          "all_f1": 35.78342490842491,
+          "answerable_refusals": 1,
+          "adversarial_correct": 5,
+          "annotated_questions": 32,
+          "evidence_recall": 68.95833333333333,
+          "evidence_tokens": 2218.775
+        }
+      },
+      "paired_effect": {
+        "n": 32,
+        "delta_points": 22.47889010762588,
+        "wins": 17,
+        "ties": 9,
+        "losses": 6,
+        "within_conversation_bootstrap_95": [
+          6.935004786912698,
+          37.202578902030375
+        ]
+      },
+      "build_fallbacks": {},
+      "scores_sha256": "4fa9fef49fa0fabf7975a7f930055639082f199f7b908766e56901feb12986fe",
+      "protocol_sha256": "c864d2d87a64a0eaad90b2e666e22a29d888fa07759f1a140108f1237e69c7a4"
+    }
+  },
+  "overall": {
+    "author": {
+      "answerable_n": 96,
+      "all_n": 120,
+      "adversarial_n": 24,
+      "answerable_f1": 19.785360286714777,
+      "all_f1": 24.494954896038486,
+      "answerable_refusals": 5,
+      "adversarial_correct": 10,
+      "annotated_questions": 91,
+      "evidence_recall": 41.7670424813282,
+      "evidence_tokens": 4834.433333333333
+    },
+    "ours": {
+      "answerable_n": 96,
+      "all_n": 120,
+      "adversarial_n": 24,
+      "answerable_f1": 42.21018234986424,
+      "all_f1": 41.60147921322472,
+      "answerable_refusals": 6,
+      "adversarial_correct": 9,
+      "annotated_questions": 91,
+      "evidence_recall": 79.04286190000475,
+      "evidence_tokens": 1987.7333333333333
+    },
+    "shared_reader": {
+      "answerable_n": 96,
+      "all_n": 120,
+      "adversarial_n": 24,
+      "answerable_f1": 31.002859409109405,
+      "all_f1": 34.802287527287525,
+      "answerable_refusals": 2,
+      "adversarial_correct": 12,
+      "annotated_questions": 91,
+      "evidence_recall": 70.6812235383664,
+      "evidence_tokens": 2333.5333333333333
+    }
+  },
+  "weights": "Every dialogue contributes eight equally weighted questions per category.",
+  "answerable_gain_points": 22.424822063149463,
+  "all_gain_points": 17.106524317186235,
+  "model_digests": {
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "qwen3.5:4b": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "scorer_sha256": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c",
+  "cloud_calls": 0,
+  "scope": "These dialogues and the fixed local model only. Dialogue-level results accompany pooled scores."
+}
