@@ -17,7 +17,8 @@ def warm(run):
     if digest(SOURCE)!=protocol['source_sha256'] or digest(snapshot)!=build['snapshot_sha256']:
         raise ValueError('Registered benchmark or memory snapshot changed')
     cache = ModelCache(max_calls=3000,context_length=protocol['server_context'])
-    if cache.digests!=protocol['models'] or cache.digests!=build['models']:
+    expected_models = protocol.get('models', build['models'])
+    if cache.digests != expected_models or cache.digests != build['models']:
         raise ValueError('Local models differ from the registered benchmark')
     encoder = SemanticEncoder(cache)
     ns = protocol['namespace']

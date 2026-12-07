@@ -1,0 +1,31 @@
+Benchmark publication validation
+Date: 2026-12-07 (Asia/Shanghai)
+Python 3.13.5
+Environment: Windows; pinned LoCoMo data and A-MEM scorer available.
+
+Command: python -m unittest discover -s tests
+保留原文 n: 1/1，1 节点
+..............................................................................
+----------------------------------------------------------------------
+Ran 78 tests in 4.660s
+
+OK
+
+Command: python -m associative_memory.reproduce verify --rescore
+author: all=24.49 answerable=19.79 trap_rejections=10/24
+ours: all=41.60 answerable=42.21 trap_rejections=9/24
+shared_reader: all=34.80 answerable=31.00 trap_rejections=12/24
+Verified 120 questions, 360 answers, and 24 file checksums.
+Rescored every archived answer with the pinned A-MEM scorer and LoCoMo labels.
+
+Command: python -m associative_memory.reproduce prepare (each of conv-26, conv-49, conv-42)
+conv-26: 419 source turns, 419 notes and 1111 edges verified.
+conv-49: 509 source turns, 509 notes and 1044 edges verified.
+conv-42: 629 source turns, 629 notes and 1912 edges verified.
+
+Scoring and graph restoration used no model inference.
+
+Clean-checkout validation
+Before fetching the upstream scorer: 77 tests passed; 1 optional upstream test was skipped.
+Downloaded the pinned LoCoMo source and scorer files into the clean checkout.
+Verified and rescored all 360 answers and restored all three original memory graphs.

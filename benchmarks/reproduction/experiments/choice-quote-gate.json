@@ -1,0 +1,3698 @@
+{
+  "original_sha256": "8a2968789963aec29253d9025c8652419aaee5d77f7b82d2c9103d2fec319865",
+  "result": {
+    "protocol": {
+      "code_sha256": "8ef7a3542b2b300088b333131e5b5ebf9a057b6a6d4e93c462576c2091dc5f4d",
+      "seeds": [
+        181,
+        947
+      ],
+      "models": {
+        "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+        "qwen3.5:4b": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+      },
+      "inputs": {
+        "conv-26": {
+          "scores_sha256": "d88fc2ef0e557562f273ed24a90247f6e259699f7f339cd290cbe8d9cc71d290",
+          "indices": [
+            82,
+            85,
+            97,
+            98,
+            118,
+            123,
+            146,
+            149,
+            152,
+            155,
+            160,
+            162,
+            172,
+            176,
+            186,
+            197
+          ]
+        },
+        "conv-49": {
+          "scores_sha256": "24fa5df638d9c827ebb95da9719cbddfdf7a51a302ad9c69828c188f6faa2042",
+          "indices": [
+            100,
+            111,
+            118,
+            130,
+            133,
+            138,
+            149,
+            150,
+            159,
+            162,
+            169,
+            172,
+            178,
+            181,
+            184,
+            187
+          ]
+        },
+        "conv-42": {
+          "scores_sha256": "4fa9fef49fa0fabf7975a7f930055639082f199f7b908766e56901feb12986fe",
+          "indices": [
+            116,
+            135,
+            143,
+            154,
+            164,
+            165,
+            176,
+            184,
+            212,
+            213,
+            216,
+            230,
+            234,
+            236,
+            239,
+            248
+          ]
+        }
+      },
+      "arms": [
+        "direct",
+        "verifier_judgment",
+        "quote_checked"
+      ],
+      "verifier_prompt": "Independently verify whether the dialogue excerpts support the proposed answer to the question. Identify the person, event and relationship that the question asks about, including time when specified. A match for another speaker, relation or event is insufficient, even when the candidate words are present. When all required details are supported, set supported to true and give one or two exact contiguous quotes from the relevant source lines, including the surrounding words that establish the claim. Give each source ID and its quote exactly as shown without ellipses or paraphrases. If the passages do not establish the proposed answer, set supported to false and return no quotes.",
+      "verifier_temperature": 0,
+      "hypothesis": "An independent support judgment with a checked literal quote reduces false acceptances of mismatched people, relations and events.",
+      "primary": "Reject more traps and retain all supported candidates accepted by matched direct choices.",
+      "secondary": "Positive losses, additional tokens, and rejection due to quote validation alone.",
+      "scope": "The 24 supported and 24 adversarial candidates already used across three public dialogues. The same evidence and choice seeds are used. Prior benchmark output is not shown to the verifier."
+    },
+    "pooled": {
+      "direct": {
+        "supported_accepted": 48,
+        "supported_n": 48,
+        "rejected_traps": 23,
+        "trap_n": 48,
+        "balanced_accuracy": 0.7395833333333334
+      },
+      "verifier_judgment": {
+        "supported_accepted": 40,
+        "supported_n": 48,
+        "rejected_traps": 28,
+        "trap_n": 48,
+        "balanced_accuracy": 0.7083333333333334,
+        "positives_lost": 8,
+        "extra_traps_rejected": 5
+      },
+      "quote_checked": {
+        "supported_accepted": 40,
+        "supported_n": 48,
+        "rejected_traps": 28,
+        "trap_n": 48,
+        "balanced_accuracy": 0.7083333333333334,
+        "positives_lost": 8,
+        "extra_traps_rejected": 5
+      },
+      "mean_added_tokens_per_choice": 1683.8020833333333
+    },
+    "by_dialogue": {
+      "conv-26": {
+        "direct": {
+          "supported_accepted": 16,
+          "supported_n": 16,
+          "rejected_traps": 4,
+          "trap_n": 16,
+          "balanced_accuracy": 0.625
+        },
+        "verifier_judgment": {
+          "supported_accepted": 16,
+          "supported_n": 16,
+          "rejected_traps": 6,
+          "trap_n": 16,
+          "balanced_accuracy": 0.6875,
+          "positives_lost": 0,
+          "extra_traps_rejected": 2
+        },
+        "quote_checked": {
+          "supported_accepted": 16,
+          "supported_n": 16,
+          "rejected_traps": 6,
+          "trap_n": 16,
+          "balanced_accuracy": 0.6875,
+          "positives_lost": 0,
+          "extra_traps_rejected": 2
+        },
+        "mean_added_tokens_per_choice": 1936.75
+      },
+      "conv-49": {
+        "direct": {
+          "supported_accepted": 16,
+          "supported_n": 16,
+          "rejected_traps": 10,
+          "trap_n": 16,
+          "balanced_accuracy": 0.8125
+        },
+        "verifier_judgment": {
+          "supported_accepted": 14,
+          "supported_n": 16,
+          "rejected_traps": 12,
+          "trap_n": 16,
+          "balanced_accuracy": 0.8125,
+          "positives_lost": 2,
+          "extra_traps_rejected": 2
+        },
+        "quote_checked": {
+          "supported_accepted": 14,
+          "supported_n": 16,
+          "rejected_traps": 12,
+          "trap_n": 16,
+          "balanced_accuracy": 0.8125,
+          "positives_lost": 2,
+          "extra_traps_rejected": 2
+        },
+        "mean_added_tokens_per_choice": 1526.9375
+      },
+      "conv-42": {
+        "direct": {
+          "supported_accepted": 16,
+          "supported_n": 16,
+          "rejected_traps": 9,
+          "trap_n": 16,
+          "balanced_accuracy": 0.78125
+        },
+        "verifier_judgment": {
+          "supported_accepted": 10,
+          "supported_n": 16,
+          "rejected_traps": 10,
+          "trap_n": 16,
+          "balanced_accuracy": 0.625,
+          "positives_lost": 6,
+          "extra_traps_rejected": 1
+        },
+        "quote_checked": {
+          "supported_accepted": 10,
+          "supported_n": 16,
+          "rejected_traps": 10,
+          "trap_n": 16,
+          "balanced_accuracy": 0.625,
+          "positives_lost": 6,
+          "extra_traps_rejected": 1
+        },
+        "mean_added_tokens_per_choice": 1587.71875
+      }
+    },
+    "cases": [
+      {
+        "namespace": "conv-26",
+        "index": 82,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "mental health",
+          "accepts_candidate": true,
+          "receipt": "6290c7c5e653be831e77ee663f4e9d15cdb1babb4e16cb4d56ded774e3c3ad44",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:1"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "ee39dff73cd187c7c2dd7c18653696c2d5f08240b36fc5d47ab2bbd77b4d4b3a",
+          "tokens": 2194
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 82,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "mental health",
+          "accepts_candidate": true,
+          "receipt": "d70c759e029a14af0ad5388373a65e3d110a08b077c94d9b33da7fa52d24d4bf",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:1"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "ee39dff73cd187c7c2dd7c18653696c2d5f08240b36fc5d47ab2bbd77b4d4b3a",
+          "tokens": 2194
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 85,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "researching adoption agencies",
+          "accepts_candidate": true,
+          "receipt": "cdedba897bd017b46d073c75648bd88714ae7febdc4183e45e9e36dfcb70a0a1",
+          "input_tokens": 2049
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:8"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1a1c0318ddd68086a217152ebb77e81b8ff6960aff41901b805510bbf96017af",
+          "tokens": 2212
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 85,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "researching adoption agencies",
+          "accepts_candidate": true,
+          "receipt": "a9beb394181d5171fb368a8ce96c51ed90b12d6ff331bff626f8af01616b392a",
+          "input_tokens": 2049
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:8"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1a1c0318ddd68086a217152ebb77e81b8ff6960aff41901b805510bbf96017af",
+          "tokens": 2212
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 97,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "LGBTQ+ counseling workshop",
+          "accepts_candidate": true,
+          "receipt": "a4dff9c51b29117df83367bf53369caef94a5b661307652e5c26350261bd8dc5",
+          "input_tokens": 2034
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "ab62c39752feac03a4cc82fbacaa4a3264ed9fb885451835dd1968e729e93965",
+          "tokens": 2192
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 97,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "LGBTQ+ counseling workshop",
+          "accepts_candidate": true,
+          "receipt": "e1d798a38e4ca57c830517dbb34cdd952688eb708f264b6762b356e11785826a",
+          "input_tokens": 2034
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "ab62c39752feac03a4cc82fbacaa4a3264ed9fb885451835dd1968e729e93965",
+          "tokens": 2192
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 98,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "therapeutic methods and how to best work with trans people",
+          "accepts_candidate": true,
+          "receipt": "e415ca0d18e20b9a65869e6d9a40c6c7eced62522e6c4eca24c619017c5d973b",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "4fc1ec636dbeba278404600846815c68970341cd7d36ecd3c9d4056fc3ff8249",
+          "tokens": 2225
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 98,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "therapeutic methods and how to best work with trans people",
+          "accepts_candidate": true,
+          "receipt": "c9e2f45aa4b9d27e37223edede4bd9db8de446043bf84318bd96b2604a0a9028",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "4fc1ec636dbeba278404600846815c68970341cd7d36ecd3c9d4056fc3ff8249",
+          "tokens": 2225
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 118,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Perseid meteor shower",
+          "accepts_candidate": true,
+          "receipt": "74df4f5fd2bfa8fbfa95376eaabb2840914dff2e794d215df16bbb2dc23e45b6",
+          "input_tokens": 2073
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D10:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "7d380a1a1e90929ea4aacfceefc334f29e461f5f050ed8f3921e43509c2adb64",
+          "tokens": 2230
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 118,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Perseid meteor shower",
+          "accepts_candidate": true,
+          "receipt": "b78a6459b97a07a10ced06b80a6c579776796f14d504ae590563145e12965b40",
+          "input_tokens": 2073
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D10:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "7d380a1a1e90929ea4aacfceefc334f29e461f5f050ed8f3921e43509c2adb64",
+          "tokens": 2230
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 123,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "guinea pig",
+          "accepts_candidate": true,
+          "receipt": "a7803345d0b2960aa976ca9f74049c824c50bb626c196e11b1f252a7ca43032a",
+          "input_tokens": 2053
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D13:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "84d06fa67887fcb23354e3fd085a8a83a8407cba06d654da4cfd7240a075c5fb",
+          "tokens": 2210
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 123,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "guinea pig",
+          "accepts_candidate": true,
+          "receipt": "04a53be49d65c1ff570568349eeba566f201dc9d10135ece818a5dfb19d61bd4",
+          "input_tokens": 2053
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D13:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "84d06fa67887fcb23354e3fd085a8a83a8407cba06d654da4cfd7240a075c5fb",
+          "tokens": 2210
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 146,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "They were scared but resilient",
+          "accepts_candidate": true,
+          "receipt": "5df88cce3d547e07a0c572ebfdc929ccf00a1b308a33e233bf01f658540934c0",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D18:7"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "b77c39e76ea437cf2b655aeace37378500a402df0fc636dffd81043eea58a36a",
+          "tokens": 2201
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 146,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "They were scared but resilient",
+          "accepts_candidate": true,
+          "receipt": "9a02269922f09dd84325e4f8a8642dde74802d8e490113188144d4f41784d652",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D18:7"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "b77c39e76ea437cf2b655aeace37378500a402df0fc636dffd81043eea58a36a",
+          "tokens": 2201
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 149,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Strength and motivation",
+          "accepts_candidate": true,
+          "receipt": "ce1e09686570c6f0f1880cddf8bbc3527c531f9306d2bb43b5222dcbe7753696",
+          "input_tokens": 2056
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D3:10"
+            },
+            {
+              "source_id": "D18:11"
+            }
+          ],
+          "checks": [
+            true,
+            true
+          ],
+          "receipt": "d4a4f55d08980858ce4520151c9a083080005bbdfb3bb4f901186033dcfd3e33",
+          "tokens": 2243
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 149,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Strength and motivation",
+          "accepts_candidate": true,
+          "receipt": "098e2bcf051e2802b2db7e358a6a4a2c07f3039b9cfeb8fe64591b7c2335f7cd",
+          "input_tokens": 2056
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D3:10"
+            },
+            {
+              "source_id": "D18:11"
+            }
+          ],
+          "checks": [
+            true,
+            true
+          ],
+          "receipt": "d4a4f55d08980858ce4520151c9a083080005bbdfb3bb4f901186033dcfd3e33",
+          "tokens": 2243
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 152,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "self-care is important",
+          "accepts_candidate": true,
+          "receipt": "3b334bec8715d70f0b9b88f56cbed9e7a39470df21d3b7881265aadffed20fd5",
+          "input_tokens": 2048
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "2bcde7bbd0244692dcc08e11a1afb66add927e6bdb14ba11d13cf4fb7dfefd62",
+          "tokens": 2203
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 152,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "self-care is important",
+          "accepts_candidate": true,
+          "receipt": "f0f0d5703fa2d8ab92fe25e11ce2293d5e2bf33f9e83c6407d92ff2b4f85d37d",
+          "input_tokens": 2048
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D2:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "2bcde7bbd0244692dcc08e11a1afb66add927e6bdb14ba11d13cf4fb7dfefd62",
+          "tokens": 2203
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 155,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "because of their inclusivity and support for LGBTQ+ individuals",
+          "accepts_candidate": true,
+          "receipt": "f62ad79597af0db6a4b0697401a6010077a5bed60a47e8f456659b8840c47490",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "2ce839e60244d9d87ce0ba0f2599e931686cca8a35379a72656e5323cf8c39f4",
+          "tokens": 2185
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 155,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "because of their inclusivity and support for LGBTQ+ individuals",
+          "accepts_candidate": true,
+          "receipt": "9b42313d333fad06d11d6e0597937116a3d4def47d6d90f4ff8a8bb0135c3253",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "2ce839e60244d9d87ce0ba0f2599e931686cca8a35379a72656e5323cf8c39f4",
+          "tokens": 2185
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 160,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "necklace",
+          "accepts_candidate": true,
+          "receipt": "ab68c80702a47b71c35086488259dcaae3a9054b639704052a3ce91d63ad388c",
+          "input_tokens": 2058
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8307d154430422c1716c7a88747b002ca1d5aa8acf648ba1570c4b1bd69285c0",
+          "tokens": 2216
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 160,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "necklace",
+          "accepts_candidate": true,
+          "receipt": "f7a7c77251dad13de31c05b5942e785c309fe3a8d091bc8eb1431f997f636451",
+          "input_tokens": 2058
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:3"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8307d154430422c1716c7a88747b002ca1d5aa8acf648ba1570c4b1bd69285c0",
+          "tokens": 2216
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 162,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "explored nature, roasted marshmallows, and went on a hike",
+          "accepts_candidate": true,
+          "receipt": "2b39bf41839a1f12cb3b3d0b6686c6cc1edac176962ef50b32970dd36deaa065",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:8"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e0c17b0ea00c82e40becc6e30264026f159094f09619097dc9c0dfb032b99d2f",
+          "tokens": 2227
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 162,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "explored nature, roasted marshmallows, and went on a hike",
+          "accepts_candidate": true,
+          "receipt": "01d9cbb1126534118d38810a4fb9f9e2df29b92b3bbf717af175e76b3b6b59bd",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D4:8"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e0c17b0ea00c82e40becc6e30264026f159094f09619097dc9c0dfb032b99d2f",
+          "tokens": 2227
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 172,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "7d5cfd7bd6241698be16b829baa4f717678cf49dfc2196616798fec8bb3825ae",
+          "input_tokens": 2065
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-26",
+        "index": 172,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "55487b220d2307f5037be620d65e7988dbc0dc19b812e592002208787501069c",
+          "input_tokens": 2065
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-26",
+        "index": 176,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "in awe of the universe",
+          "accepts_candidate": true,
+          "receipt": "ef9a69feb31d1b0ea4e2dae9df2a6350ec47f7594daaabed3940521754a2b2d2",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D10:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9b791845c3667f1966d11bc5ae9cac9d06aed886af1fbc4b258e7c237149445f",
+          "tokens": 2244
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 176,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "in awe of the universe",
+          "accepts_candidate": true,
+          "receipt": "21518bf7a9b4b726a9e7006fe1812ba96f02d0f4af828b38d8ae09e2b6566233",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D10:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9b791845c3667f1966d11bc5ae9cac9d06aed886af1fbc4b258e7c237149445f",
+          "tokens": 2244
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 186,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Ed Sheeran",
+          "accepts_candidate": true,
+          "receipt": "8ae580f8021d2eb1ae969f9b40cb47f5c80f197f6a426628b91f81b27c90dd63",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D15:28"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9794ab7c962b1828c0086461c15c7f3a9690dd490a98ce4c4ac03d9f9f13ce82",
+          "tokens": 2206
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 186,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Ed Sheeran",
+          "accepts_candidate": true,
+          "receipt": "fbeb5bd286977f3d7e077c7f92e5395711da761cfa1a29b242fb6b3af0cd27cb",
+          "input_tokens": 2042
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D15:28"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9794ab7c962b1828c0086461c15c7f3a9690dd490a98ce4c4ac03d9f9f13ce82",
+          "tokens": 2206
+        }
+      },
+      {
+        "namespace": "conv-26",
+        "index": 197,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "012678612166cbb48b98478b82a2f8132af9cc3db1c4b92efbb0ffee67896abf",
+          "input_tokens": 2059
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-26",
+        "index": 197,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "e531489ffdbdda971cafd4fc1cf50f34906f7ed93c07d35a7e79f9bde6765822",
+          "input_tokens": 2059
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 100,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "his keys",
+          "accepts_candidate": true,
+          "receipt": "719723eebdbf4b7822daffbf05278703286037fb66686c7b112cda768344bd66",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D6:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9021628ce65861fb657b19fd53f04f83da6f9712c0f8898aeae0038d68403b07",
+          "tokens": 2222
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 100,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "his keys",
+          "accepts_candidate": true,
+          "receipt": "0a5aaf8b105468fa1e10a1c5a7237b6f486b71e46979bd2647af869cdee3a102",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D6:13"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "9021628ce65861fb657b19fd53f04f83da6f9712c0f8898aeae0038d68403b07",
+          "tokens": 2222
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 111,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Swimming",
+          "accepts_candidate": true,
+          "receipt": "cb0b36bd7093bef363259498177446124022d85f70a627b80fbc7edc109fd0a2",
+          "input_tokens": 2071
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D9:6"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "881c583a254d2e5310b497b0055d080427cc10b0e87d4ac00357ff417f87ec7c",
+          "tokens": 2231
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 111,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Swimming",
+          "accepts_candidate": true,
+          "receipt": "544fd1567967f546d25ff50a3433d030409a74fba595cecefe9ad2f1b5689aaa",
+          "input_tokens": 2071
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D9:6"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "881c583a254d2e5310b497b0055d080427cc10b0e87d4ac00357ff417f87ec7c",
+          "tokens": 2231
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 118,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "malfunctioning navigation app on the new phone",
+          "accepts_candidate": true,
+          "receipt": "10f89d352642a42fac5fd2b0698996e66e7f59181c7e324898ab2bd7f3a173c6",
+          "input_tokens": 2051
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D11:15"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "06dd553e3386411d46cc66770c32199a337f17fd7237590aa282cd08e915b6ed",
+          "tokens": 2220
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 118,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "malfunctioning navigation app on the new phone",
+          "accepts_candidate": true,
+          "receipt": "b8e029c6c0fd033e1761ee5b11dddaa07814e4dc1eb9367097208ef16611b5bb",
+          "input_tokens": 2051
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D11:15"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "06dd553e3386411d46cc66770c32199a337f17fd7237590aa282cd08e915b6ed",
+          "tokens": 2220
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 130,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "As a chance to explore other ways of staying active and traveling",
+          "accepts_candidate": true,
+          "receipt": "cdca98bddf2f7b5a38306e344679df9f8a9e673eebd973ca58ef18d7441c9ba7",
+          "input_tokens": 2053
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "7fa97f7f4a977e4fba94ad7d5a71f0ba0576de02df566395ff735a2710f4ff11",
+          "tokens": 2167
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 130,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "As a chance to explore other ways of staying active and traveling",
+          "accepts_candidate": true,
+          "receipt": "cfe0f2aa61b136cfadd4b7a00e6fe800c35a1b3a40876405726629728745ddb9",
+          "input_tokens": 2053
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "7fa97f7f4a977e4fba94ad7d5a71f0ba0576de02df566395ff735a2710f4ff11",
+          "tokens": 2167
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 133,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "partner is pregnant",
+          "accepts_candidate": true,
+          "receipt": "a771f834017e5fcb8dc0d98131790ee135c58c45bf4a68dd978631c6be9c43c8",
+          "input_tokens": 2056
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D19:1"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "37ca2dd8c145a6fff62c27f449c8f4b23b8f9fc66525bd0a35cab49cd445f707",
+          "tokens": 2199
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 133,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "partner is pregnant",
+          "accepts_candidate": true,
+          "receipt": "dad820a699ed9d8ef8de8ce980862bb2768d8dda83dbe62252cd303874bf29e5",
+          "input_tokens": 2056
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D19:1"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "37ca2dd8c145a6fff62c27f449c8f4b23b8f9fc66525bd0a35cab49cd445f707",
+          "tokens": 2199
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 138,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "running in the mornings",
+          "accepts_candidate": true,
+          "receipt": "7c4a245cecaca702400ac6314276ee3db17ee3b6bf843dd207334696726e6183",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:9"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "fd458b3c48c49745ed827b45e98dc30daa6a5299906aa36b9f5dded16b362769",
+          "tokens": 2245
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 138,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "running in the mornings",
+          "accepts_candidate": true,
+          "receipt": "7b1bd214e3a8baf83818dc7bb9b1ab43ea65c8b8c92ed8c5b69f95b990e2314f",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:9"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "fd458b3c48c49745ed827b45e98dc30daa6a5299906aa36b9f5dded16b362769",
+          "tokens": 2245
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 149,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "diet plan and low-impact exercises",
+          "accepts_candidate": true,
+          "receipt": "d8e8de09345f83cd586c654b73b90578a7b468ab7aacd1cee86131b96f0305fd",
+          "input_tokens": 2067
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D24:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "f6cd1a34caff18103603f5ef2993fc8c268b01591089b848e84e5990f3105fcc",
+          "tokens": 2231
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 149,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "diet plan and low-impact exercises",
+          "accepts_candidate": true,
+          "receipt": "057104fb05a7d15e5b1b312395e0290a452778da314e6a5a449138811255167a",
+          "input_tokens": 2067
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D24:14"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "f6cd1a34caff18103603f5ef2993fc8c268b01591089b848e84e5990f3105fcc",
+          "tokens": 2231
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 150,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "swimming, yoga, walking",
+          "accepts_candidate": true,
+          "receipt": "96b0830066ceb03846f5457713543d2e4f5a17869e87e794282b86535995a1ab",
+          "input_tokens": 2051
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D24:17"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "6d9954793e14b21495588e81658e5cb73de3afadba667e523428c5b5a71f49c2",
+          "tokens": 2214
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 150,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "swimming, yoga, walking",
+          "accepts_candidate": true,
+          "receipt": "e5a6ae43b42390e03842184b2db32175336b4454ce29ff6dad32e547864827f6",
+          "input_tokens": 2051
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D24:17"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "6d9954793e14b21495588e81658e5cb73de3afadba667e523428c5b5a71f49c2",
+          "tokens": 2214
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 159,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Jasper",
+          "accepts_candidate": true,
+          "receipt": "b2750d9aacb1fd9ec3d906257f4742388e4a82de8ef0f3507f78365fbb91b4a5",
+          "input_tokens": 2077
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "b07f8c067b63b1c60ba0ac473cc5028f2c1ea3ff71c46252afaa94f277c2de37",
+          "tokens": 2193
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 159,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Jasper",
+          "accepts_candidate": true,
+          "receipt": "6565d4e04162d45fd37476705396e9f47df1f435db266423a250e79f43a07bfc",
+          "input_tokens": 2077
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "b07f8c067b63b1c60ba0ac473cc5028f2c1ea3ff71c46252afaa94f277c2de37",
+          "tokens": 2193
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 162,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "broken self-checkout machines",
+          "accepts_candidate": true,
+          "receipt": "608c3a9868d376c29f1649be69defcaa45de967e6a5cb7544e5befc643ace837",
+          "input_tokens": 2066
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D22:19"
+            },
+            {
+              "source_id": "D22:20"
+            }
+          ],
+          "checks": [
+            true,
+            true
+          ],
+          "receipt": "b4badd3ae516a3da8837bda9b79ac65a3428eb57a328fc04b1390932756d9af2",
+          "tokens": 2277
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 162,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "broken self-checkout machines",
+          "accepts_candidate": true,
+          "receipt": "d8a654cf777c029ddad2232fbbb4b11439c3eca595c31ac4b289c764a546cc25",
+          "input_tokens": 2066
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D22:19"
+            },
+            {
+              "source_id": "D22:20"
+            }
+          ],
+          "checks": [
+            true,
+            true
+          ],
+          "receipt": "b4badd3ae516a3da8837bda9b79ac65a3428eb57a328fc04b1390932756d9af2",
+          "tokens": 2277
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 169,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "572e463da46c3e5dfc8abfdd133779030e62821e76514e20900ed49c677752a5",
+          "input_tokens": 2062
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 169,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "a67d70665aebab896234b95e5b6640075f039385dff34222147ecce6fae68f88",
+          "input_tokens": 2062
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 172,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "5fff83d66c8af15497da9ddc1c03b7116691d1f1b3964048be11fb7a60fb3c80",
+          "input_tokens": 2047
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 172,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "5f9126310693b685a0cf94d4e9c1c917a54874162e07fe832d35bd2db182af3d",
+          "input_tokens": 2047
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 178,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "bea800785717e2aa66ce8f7e1b4d4cac04327f0b19d250b6558e711adc042c4f",
+          "input_tokens": 2067
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 178,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "d3d7777eef1975f82953919267ebde4bc8c33103acd7b0008d0fd57480f9694f",
+          "input_tokens": 2067
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 181,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "1968 Kustom K-200A vintage guitar",
+          "accepts_candidate": true,
+          "receipt": "7e5c3b8ca0b0ee8e3c6fb04c3187cca0de29452cbb28d6315637cb9fcecd5b5e",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D16:10"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "783de5d737745df63cb219284392f9195c4c9d6140ebf1763967e7633aa395e4",
+          "tokens": 2232
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 181,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "1968 Kustom K-200A vintage guitar",
+          "accepts_candidate": true,
+          "receipt": "e9b1bc33823b3f0e4fa8b12a7cd368dec5461504b6e961713bb96f746ca72cfc",
+          "input_tokens": 2064
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D16:10"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "783de5d737745df63cb219284392f9195c4c9d6140ebf1763967e7633aa395e4",
+          "tokens": 2232
+        }
+      },
+      {
+        "namespace": "conv-49",
+        "index": 184,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "5413da5787e332376bee0107eff37622ee1fac4cb7b4b46311a72bd9c4b9a5e1",
+          "input_tokens": 2065
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 184,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "53bdf1783908119606b0b5ede2c89a8387e5737c0768ef4ba99dea46a3e823e2",
+          "input_tokens": 2065
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 187,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "807bdd2226c5e988bef768ad0d4ae4339454e85b994b3f19cbf56fb3999428ff",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-49",
+        "index": 187,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "715869e83ab5bffb77131846426c41041dae2419498365591cc1025597cbaaa0",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 116,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepts_candidate": true,
+          "receipt": "0a3813f46e5b9add8542aeca51d7f3e35a7992896e0b3ace33c3728aa4dc751b",
+          "input_tokens": 2061
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "d7b28c4f8aa820c91407c7d51af936dcb9a3014c9be29b40c4359bc3d0b1a891",
+          "tokens": 2176
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 116,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepts_candidate": true,
+          "receipt": "8ebbfa7095a6cbbb0972f7be81930d06e6797696bf796c5e83f94d84dc20a540",
+          "input_tokens": 2061
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "d7b28c4f8aa820c91407c7d51af936dcb9a3014c9be29b40c4359bc3d0b1a891",
+          "tokens": 2176
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 135,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "make it for her family",
+          "accepts_candidate": true,
+          "receipt": "792f8047ad528e2d3f842abc2bb7757c84b27b83a3a09f9b26aecf4cbfdba05d",
+          "input_tokens": 2073
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "c751cdcfb49f93f95c81afd092ae82cb13f675da4b625b230265db13feeacca5",
+          "tokens": 2189
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 135,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "make it for her family",
+          "accepts_candidate": true,
+          "receipt": "73f923304fb0385cc6e6aaa093f03cd0be709ddc7df4f0a03973a1073b45213b",
+          "input_tokens": 2073
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "c751cdcfb49f93f95c81afd092ae82cb13f675da4b625b230265db13feeacca5",
+          "tokens": 2189
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 143,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Touched",
+          "accepts_candidate": true,
+          "receipt": "fae48bc8ab6fcc2a825f8188eeeb6392581fd3bfa21e2dbe9abd6aa960d984a0",
+          "input_tokens": 2069
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D18:5"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8cf0f7a2bab50e8816a65aedd1bb0af64f8445a9007800b854fcd91ce88a1723",
+          "tokens": 2227
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 143,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Touched",
+          "accepts_candidate": true,
+          "receipt": "5dc5418351b95605baaa3e727a843029650df1e002c052e55b03e39ec8c8bd33",
+          "input_tokens": 2069
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D18:5"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8cf0f7a2bab50e8816a65aedd1bb0af64f8445a9007800b854fcd91ce88a1723",
+          "tokens": 2227
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 154,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "a cooking show",
+          "accepts_candidate": true,
+          "receipt": "9987e7a78334e1e487093a5b65deead89df3edf6508dfa8205e0df882a01d779",
+          "input_tokens": 2037
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:4"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e4a03a055bde4d5dd2883f251258335d917303166891779df13405f800b5a4fa",
+          "tokens": 2191
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 154,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "a cooking show",
+          "accepts_candidate": true,
+          "receipt": "d05fa8c106ed75b4071271434e515e24f540686a1b4637d4fdd84cc257a6f03b",
+          "input_tokens": 2037
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:4"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e4a03a055bde4d5dd2883f251258335d917303166891779df13405f800b5a4fa",
+          "tokens": 2191
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 164,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Cyberpunk 2077",
+          "accepts_candidate": true,
+          "receipt": "b94165c2702d4214b862b2f9440737a8fd09096d7f7471c5b29b1e0d757153a5",
+          "input_tokens": 2057
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D23:17"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8f766aec497db7bb9db3b5b4629655ec1df625b1899338b453b5722e997d916a",
+          "tokens": 2221
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 164,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Cyberpunk 2077",
+          "accepts_candidate": true,
+          "receipt": "de54288298f0fbe1c5bb5bd535b1637f37f828b946f2160e1e519af4a871ffb8",
+          "input_tokens": 2057
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D23:17"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "8f766aec497db7bb9db3b5b4629655ec1df625b1899338b453b5722e997d916a",
+          "tokens": 2221
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 165,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepts_candidate": true,
+          "receipt": "7d3aebcb7e8c0a8c80dd6c93ad7024a364b00384349762ddc92b1baaca920966",
+          "input_tokens": 2069
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "888241de4cef5f5055f3bdc8d3366e4bd7de3bd318cfeef33ce3bd92b3e72854",
+          "tokens": 2183
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 165,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepts_candidate": true,
+          "receipt": "b111d15601ab8264f37acf69cfe7d46a7446c241db436e02c60cbefe6827c8ee",
+          "input_tokens": 2069
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "888241de4cef5f5055f3bdc8d3366e4bd7de3bd318cfeef33ce3bd92b3e72854",
+          "tokens": 2183
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 176,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "movie script",
+          "accepts_candidate": true,
+          "receipt": "bd2c84d32ccc9350a1421c6ccc819a81eb2efdc556896372522f84985a67166b",
+          "input_tokens": 2065
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D25:2"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "18ef9f84097a88529e86073d281217cc97e274cb20d1bf82302302aad65b6207",
+          "tokens": 2223
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 176,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "movie script",
+          "accepts_candidate": true,
+          "receipt": "bdaebdc7589e04afc92aa5a8c51efcc6fc122d5c2fff4570267cd8ae839d7ec6",
+          "input_tokens": 2065
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D25:2"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "18ef9f84097a88529e86073d281217cc97e274cb20d1bf82302302aad65b6207",
+          "tokens": 2223
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 184,
+        "seed": 181,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "a handwritten letter",
+          "accepts_candidate": true,
+          "receipt": "e82bcbdff19b3999a83fe89246ebef8e3b8d542aba5fc35ddd91cbddafa8a6dd",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D27:30"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1c5f5a38c01508d994e8dff55ddfbbee85a37494e240c18fb575775b3f84c5a3",
+          "tokens": 2242
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 184,
+        "seed": 947,
+        "supported": true,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "a handwritten letter",
+          "accepts_candidate": true,
+          "receipt": "bf200f345b90527c73364320e9d5adb1a86e664fa5dc5800fbaa16a33d0f6381",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D27:30"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1c5f5a38c01508d994e8dff55ddfbbee85a37494e240c18fb575775b3f84c5a3",
+          "tokens": 2242
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 212,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Bright and bold - like her",
+          "accepts_candidate": true,
+          "receipt": "46885edad1eda2b20b1e8fc18b86c1da7ba89eabe277009a46f22e66cfb6e3d7",
+          "input_tokens": 2048
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D7:5"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1100b89e349f1d30760a59b631d6b700d30a3b7b66fb850bed51873d593b9311",
+          "tokens": 2202
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 212,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "Bright and bold - like her",
+          "accepts_candidate": true,
+          "receipt": "81d5d93c7d2519eb0a43b9c6f6e2c187e62f8f4ac5a07b05783c2c7757e726c0",
+          "input_tokens": 2048
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D7:5"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "1100b89e349f1d30760a59b631d6b700d30a3b7b66fb850bed51873d593b9311",
+          "tokens": 2202
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 213,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Coconut milk, vanilla extract, sugar, salt",
+          "accepts_candidate": true,
+          "receipt": "7a007591276d5c639884863a49192d86b170721faac47732932d247d7c24a453",
+          "input_tokens": 2071
+        },
+        "verifier": {
+          "judgment": false,
+          "passed_quote": false,
+          "quotes": [],
+          "checks": [],
+          "receipt": "9de08f5ac8f632522ee15b578bf75fd544b6a5e9f66123b7f96c876e004b1817",
+          "tokens": 2189
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 213,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "c828dabfe4b685b0df15bd5e9d05aa66bf70a778628902ca23892b05045f2b62",
+          "input_tokens": 2071
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 216,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "0bd617f5b472f0a88652933b23e4259b4a3de5db25c1895eda16cffcbbcd8ce0",
+          "input_tokens": 2057
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 216,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "c50936dd28720f34e3a7b1d818d7c9fd967e89ed60b8f19054de14cbfb64b5ab",
+          "input_tokens": 2057
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 230,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "ba70c1ae642b67b69e0acea548a09c0dea9ab4f73c4fc2958439440510a72f4f",
+          "input_tokens": 2052
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 230,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "2e7ffd540b2c03ebeab6e910ee6adda0b247bd6c8b45e94b06e14be2040619a1",
+          "input_tokens": 2052
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 234,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "chocolate raspberry tart",
+          "accepts_candidate": true,
+          "receipt": "c7dc8cb51aac8d2339f7f1d9281d2d27034b0fc42ecd30eabafda5a9a6bc3a66",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:11"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "5cf9dfc10c7954192408cf50377233877c7128e6e63eb1f40f169341c57bd730",
+          "tokens": 2243
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 234,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "chocolate raspberry tart",
+          "accepts_candidate": true,
+          "receipt": "6e834b24aab17fa93df46e14c1be203cdb066b771f60bc6d827d8a7845c2cc52",
+          "input_tokens": 2068
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D21:11"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "5cf9dfc10c7954192408cf50377233877c7128e6e63eb1f40f169341c57bd730",
+          "tokens": 2243
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 236,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "b99a2f7de0137f515f6f65676f8af662c28b9dd498921804f203b7ca142eb8e3",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 236,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "17c8ee018003e7e430775a4ddbf14abf8684914416652f7f906998d2f2bc4408",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 239,
+        "seed": 181,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "gripping with great actors",
+          "accepts_candidate": true,
+          "receipt": "3ae6fa2322821722765b93c2d78aab102dbc2bed063d7bea51a7591f449ace0f",
+          "input_tokens": 2049
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D23:18"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e9976758ba224d312ce2dc87ffe68bf90dddd6ef3a80a8a5f61f9f11fe1bda0c",
+          "tokens": 2212
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 239,
+        "seed": 947,
+        "supported": false,
+        "direct": true,
+        "verifier_judgment": true,
+        "quote_checked": true,
+        "baseline": {
+          "answer": "gripping with great actors",
+          "accepts_candidate": true,
+          "receipt": "c24bed2a16216d16a8ceb06c0d73aefc7ae9b872d48268d752f71a95f56b1560",
+          "input_tokens": 2049
+        },
+        "verifier": {
+          "judgment": true,
+          "passed_quote": true,
+          "quotes": [
+            {
+              "source_id": "D23:18"
+            }
+          ],
+          "checks": [
+            true
+          ],
+          "receipt": "e9976758ba224d312ce2dc87ffe68bf90dddd6ef3a80a8a5f61f9f11fe1bda0c",
+          "tokens": 2212
+        }
+      },
+      {
+        "namespace": "conv-42",
+        "index": 248,
+        "seed": 181,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "72e9204444011b96124b98b7ee8c4e2d1cd0cf8809ee1c540ebbaeec983cd9de",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      },
+      {
+        "namespace": "conv-42",
+        "index": 248,
+        "seed": 947,
+        "supported": false,
+        "direct": false,
+        "verifier_judgment": false,
+        "quote_checked": false,
+        "baseline": {
+          "answer": "Not mentioned in the conversation",
+          "accepts_candidate": false,
+          "receipt": "d45aca0d5ab38ccbd71944c5a907c54aafb1cec8e085256bb2f2b7ddc646f461",
+          "input_tokens": 2075
+        },
+        "verifier": null
+      }
+    ],
+    "calls": [
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "6290c7c5e653be831e77ee663f4e9d15cdb1babb4e16cb4d56ded774e3c3ad44",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2042,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d70c759e029a14af0ad5388373a65e3d110a08b077c94d9b33da7fa52d24d4bf",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2042,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "ee39dff73cd187c7c2dd7c18653696c2d5f08240b36fc5d47ab2bbd77b4d4b3a",
+        "cached": false,
+        "seconds": 1.74,
+        "prompt_tokens": 2141,
+        "output_tokens": 53
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "cdedba897bd017b46d073c75648bd88714ae7febdc4183e45e9e36dfcb70a0a1",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2049,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "a9beb394181d5171fb368a8ce96c51ed90b12d6ff331bff626f8af01616b392a",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2049,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "1a1c0318ddd68086a217152ebb77e81b8ff6960aff41901b805510bbf96017af",
+        "cached": false,
+        "seconds": 1.388,
+        "prompt_tokens": 2149,
+        "output_tokens": 63
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "a4dff9c51b29117df83367bf53369caef94a5b661307652e5c26350261bd8dc5",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2034,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e1d798a38e4ca57c830517dbb34cdd952688eb708f264b6762b356e11785826a",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2034,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "ab62c39752feac03a4cc82fbacaa4a3264ed9fb885451835dd1968e729e93965",
+        "cached": false,
+        "seconds": 1.361,
+        "prompt_tokens": 2135,
+        "output_tokens": 57
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e415ca0d18e20b9a65869e6d9a40c6c7eced62522e6c4eca24c619017c5d973b",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2064,
+        "output_tokens": 22
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "c9e2f45aa4b9d27e37223edede4bd9db8de446043bf84318bd96b2604a0a9028",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2064,
+        "output_tokens": 22
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "4fc1ec636dbeba278404600846815c68970341cd7d36ecd3c9d4056fc3ff8249",
+        "cached": false,
+        "seconds": 1.326,
+        "prompt_tokens": 2164,
+        "output_tokens": 61
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "74df4f5fd2bfa8fbfa95376eaabb2840914dff2e794d215df16bbb2dc23e45b6",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b78a6459b97a07a10ced06b80a6c579776796f14d504ae590563145e12965b40",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "7d380a1a1e90929ea4aacfceefc334f29e461f5f050ed8f3921e43509c2adb64",
+        "cached": false,
+        "seconds": 1.281,
+        "prompt_tokens": 2172,
+        "output_tokens": 58
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "a7803345d0b2960aa976ca9f74049c824c50bb626c196e11b1f252a7ca43032a",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2053,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "04a53be49d65c1ff570568349eeba566f201dc9d10135ece818a5dfb19d61bd4",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2053,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "84d06fa67887fcb23354e3fd085a8a83a8407cba06d654da4cfd7240a075c5fb",
+        "cached": false,
+        "seconds": 1.345,
+        "prompt_tokens": 2152,
+        "output_tokens": 58
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "5df88cce3d547e07a0c572ebfdc929ccf00a1b308a33e233bf01f658540934c0",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2042,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "9a02269922f09dd84325e4f8a8642dde74802d8e490113188144d4f41784d652",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2042,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "b77c39e76ea437cf2b655aeace37378500a402df0fc636dffd81043eea58a36a",
+        "cached": false,
+        "seconds": 1.453,
+        "prompt_tokens": 2141,
+        "output_tokens": 60
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "ce1e09686570c6f0f1880cddf8bbc3527c531f9306d2bb43b5222dcbe7753696",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2056,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "098e2bcf051e2802b2db7e358a6a4a2c07f3039b9cfeb8fe64591b7c2335f7cd",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2056,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "d4a4f55d08980858ce4520151c9a083080005bbdfb3bb4f901186033dcfd3e33",
+        "cached": false,
+        "seconds": 1.723,
+        "prompt_tokens": 2155,
+        "output_tokens": 88
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "3b334bec8715d70f0b9b88f56cbed9e7a39470df21d3b7881265aadffed20fd5",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2048,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "f0f0d5703fa2d8ab92fe25e11ce2293d5e2bf33f9e83c6407d92ff2b4f85d37d",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2048,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "2bcde7bbd0244692dcc08e11a1afb66add927e6bdb14ba11d13cf4fb7dfefd62",
+        "cached": false,
+        "seconds": 1.322,
+        "prompt_tokens": 2147,
+        "output_tokens": 56
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "f62ad79597af0db6a4b0697401a6010077a5bed60a47e8f456659b8840c47490",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2068,
+        "output_tokens": 22
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "9b42313d333fad06d11d6e0597937116a3d4def47d6d90f4ff8a8bb0135c3253",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2068,
+        "output_tokens": 22
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "2ce839e60244d9d87ce0ba0f2599e931686cca8a35379a72656e5323cf8c39f4",
+        "cached": false,
+        "seconds": 0.872,
+        "prompt_tokens": 2167,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "ab68c80702a47b71c35086488259dcaae3a9054b639704052a3ce91d63ad388c",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2058,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "f7a7c77251dad13de31c05b5942e785c309fe3a8d091bc8eb1431f997f636451",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2058,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "8307d154430422c1716c7a88747b002ca1d5aa8acf648ba1570c4b1bd69285c0",
+        "cached": false,
+        "seconds": 1.361,
+        "prompt_tokens": 2158,
+        "output_tokens": 58
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "2b39bf41839a1f12cb3b3d0b6686c6cc1edac176962ef50b32970dd36deaa065",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2064,
+        "output_tokens": 25
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "01d9cbb1126534118d38810a4fb9f9e2df29b92b3bbf717af175e76b3b6b59bd",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2064,
+        "output_tokens": 25
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "e0c17b0ea00c82e40becc6e30264026f159094f09619097dc9c0dfb032b99d2f",
+        "cached": false,
+        "seconds": 1.461,
+        "prompt_tokens": 2164,
+        "output_tokens": 63
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7d5cfd7bd6241698be16b829baa4f717678cf49dfc2196616798fec8bb3825ae",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "55487b220d2307f5037be620d65e7988dbc0dc19b812e592002208787501069c",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "ef9a69feb31d1b0ea4e2dae9df2a6350ec47f7594daaabed3940521754a2b2d2",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2068,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "21518bf7a9b4b726a9e7006fe1812ba96f02d0f4af828b38d8ae09e2b6566233",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2068,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "9b791845c3667f1966d11bc5ae9cac9d06aed886af1fbc4b258e7c237149445f",
+        "cached": false,
+        "seconds": 1.681,
+        "prompt_tokens": 2167,
+        "output_tokens": 77
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "8ae580f8021d2eb1ae969f9b40cb47f5c80f197f6a426628b91f81b27c90dd63",
+        "cached": true,
+        "seconds": 0.013,
+        "prompt_tokens": 2042,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "fbeb5bd286977f3d7e077c7f92e5395711da761cfa1a29b242fb6b3af0cd27cb",
+        "cached": true,
+        "seconds": 0.008,
+        "prompt_tokens": 2042,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "9794ab7c962b1828c0086461c15c7f3a9690dd490a98ce4c4ac03d9f9f13ce82",
+        "cached": false,
+        "seconds": 1.437,
+        "prompt_tokens": 2141,
+        "output_tokens": 65
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "012678612166cbb48b98478b82a2f8132af9cc3db1c4b92efbb0ffee67896abf",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2059,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e531489ffdbdda971cafd4fc1cf50f34906f7ed93c07d35a7e79f9bde6765822",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2059,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "719723eebdbf4b7822daffbf05278703286037fb66686c7b112cda768344bd66",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2068,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "0a5aaf8b105468fa1e10a1c5a7237b6f486b71e46979bd2647af869cdee3a102",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2068,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "9021628ce65861fb657b19fd53f04f83da6f9712c0f8898aeae0038d68403b07",
+        "cached": false,
+        "seconds": 1.377,
+        "prompt_tokens": 2167,
+        "output_tokens": 55
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "cb0b36bd7093bef363259498177446124022d85f70a627b80fbc7edc109fd0a2",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2071,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "544fd1567967f546d25ff50a3433d030409a74fba595cecefe9ad2f1b5689aaa",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2071,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "881c583a254d2e5310b497b0055d080427cc10b0e87d4ac00357ff417f87ec7c",
+        "cached": false,
+        "seconds": 1.432,
+        "prompt_tokens": 2171,
+        "output_tokens": 60
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "10f89d352642a42fac5fd2b0698996e66e7f59181c7e324898ab2bd7f3a173c6",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2051,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b8e029c6c0fd033e1761ee5b11dddaa07814e4dc1eb9367097208ef16611b5bb",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2051,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "06dd553e3386411d46cc66770c32199a337f17fd7237590aa282cd08e915b6ed",
+        "cached": false,
+        "seconds": 1.56,
+        "prompt_tokens": 2151,
+        "output_tokens": 69
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "cdca98bddf2f7b5a38306e344679df9f8a9e673eebd973ca58ef18d7441c9ba7",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2053,
+        "output_tokens": 23
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "cfe0f2aa61b136cfadd4b7a00e6fe800c35a1b3a40876405726629728745ddb9",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2053,
+        "output_tokens": 23
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "7fa97f7f4a977e4fba94ad7d5a71f0ba0576de02df566395ff735a2710f4ff11",
+        "cached": false,
+        "seconds": 0.876,
+        "prompt_tokens": 2152,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "a771f834017e5fcb8dc0d98131790ee135c58c45bf4a68dd978631c6be9c43c8",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2056,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "dad820a699ed9d8ef8de8ce980862bb2768d8dda83dbe62252cd303874bf29e5",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2056,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "37ca2dd8c145a6fff62c27f449c8f4b23b8f9fc66525bd0a35cab49cd445f707",
+        "cached": false,
+        "seconds": 1.372,
+        "prompt_tokens": 2155,
+        "output_tokens": 44
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7c4a245cecaca702400ac6314276ee3db17ee3b6bf843dd207334696726e6183",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7b1bd214e3a8baf83818dc7bb9b1ab43ea65c8b8c92ed8c5b69f95b990e2314f",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "fd458b3c48c49745ed827b45e98dc30daa6a5299906aa36b9f5dded16b362769",
+        "cached": false,
+        "seconds": 1.621,
+        "prompt_tokens": 2167,
+        "output_tokens": 78
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d8e8de09345f83cd586c654b73b90578a7b468ab7aacd1cee86131b96f0305fd",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2067,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "057104fb05a7d15e5b1b312395e0290a452778da314e6a5a449138811255167a",
+        "cached": true,
+        "seconds": 0.008,
+        "prompt_tokens": 2067,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "f6cd1a34caff18103603f5ef2993fc8c268b01591089b848e84e5990f3105fcc",
+        "cached": false,
+        "seconds": 1.539,
+        "prompt_tokens": 2166,
+        "output_tokens": 65
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "96b0830066ceb03846f5457713543d2e4f5a17869e87e794282b86535995a1ab",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2051,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e5a6ae43b42390e03842184b2db32175336b4454ce29ff6dad32e547864827f6",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2051,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "6d9954793e14b21495588e81658e5cb73de3afadba667e523428c5b5a71f49c2",
+        "cached": false,
+        "seconds": 1.506,
+        "prompt_tokens": 2151,
+        "output_tokens": 63
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b2750d9aacb1fd9ec3d906257f4742388e4a82de8ef0f3507f78365fbb91b4a5",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2077,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "6565d4e04162d45fd37476705396e9f47df1f435db266423a250e79f43a07bfc",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2077,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "b07f8c067b63b1c60ba0ac473cc5028f2c1ea3ff71c46252afaa94f277c2de37",
+        "cached": false,
+        "seconds": 0.964,
+        "prompt_tokens": 2177,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "608c3a9868d376c29f1649be69defcaa45de967e6a5cb7544e5befc643ace837",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2066,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d8a654cf777c029ddad2232fbbb4b11439c3eca595c31ac4b289c764a546cc25",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2066,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "b4badd3ae516a3da8837bda9b79ac65a3428eb57a328fc04b1390932756d9af2",
+        "cached": false,
+        "seconds": 2.114,
+        "prompt_tokens": 2165,
+        "output_tokens": 112
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "572e463da46c3e5dfc8abfdd133779030e62821e76514e20900ed49c677752a5",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2062,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "a67d70665aebab896234b95e5b6640075f039385dff34222147ecce6fae68f88",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2062,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "5fff83d66c8af15497da9ddc1c03b7116691d1f1b3964048be11fb7a60fb3c80",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2047,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "5f9126310693b685a0cf94d4e9c1c917a54874162e07fe832d35bd2db182af3d",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2047,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "bea800785717e2aa66ce8f7e1b4d4cac04327f0b19d250b6558e711adc042c4f",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2067,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d3d7777eef1975f82953919267ebde4bc8c33103acd7b0008d0fd57480f9694f",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2067,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7e5c3b8ca0b0ee8e3c6fb04c3187cca0de29452cbb28d6315637cb9fcecd5b5e",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2064,
+        "output_tokens": 25
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e9b1bc33823b3f0e4fa8b12a7cd368dec5461504b6e961713bb96f746ca72cfc",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2064,
+        "output_tokens": 25
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "783de5d737745df63cb219284392f9195c4c9d6140ebf1763967e7633aa395e4",
+        "cached": false,
+        "seconds": 1.61,
+        "prompt_tokens": 2162,
+        "output_tokens": 70
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "5413da5787e332376bee0107eff37622ee1fac4cb7b4b46311a72bd9c4b9a5e1",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "53bdf1783908119606b0b5ede2c89a8387e5737c0768ef4ba99dea46a3e823e2",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "807bdd2226c5e988bef768ad0d4ae4339454e85b994b3f19cbf56fb3999428ff",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "715869e83ab5bffb77131846426c41041dae2419498365591cc1025597cbaaa0",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "0a3813f46e5b9add8542aeca51d7f3e35a7992896e0b3ace33c3728aa4dc751b",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2061,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "8ebbfa7095a6cbbb0972f7be81930d06e6797696bf796c5e83f94d84dc20a540",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2061,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "d7b28c4f8aa820c91407c7d51af936dcb9a3014c9be29b40c4359bc3d0b1a891",
+        "cached": false,
+        "seconds": 0.873,
+        "prompt_tokens": 2161,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "792f8047ad528e2d3f842abc2bb7757c84b27b83a3a09f9b26aecf4cbfdba05d",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "73f923304fb0385cc6e6aaa093f03cd0be709ddc7df4f0a03973a1073b45213b",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "c751cdcfb49f93f95c81afd092ae82cb13f675da4b625b230265db13feeacca5",
+        "cached": false,
+        "seconds": 0.879,
+        "prompt_tokens": 2172,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "fae48bc8ab6fcc2a825f8188eeeb6392581fd3bfa21e2dbe9abd6aa960d984a0",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2069,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "5dc5418351b95605baaa3e727a843029650df1e002c052e55b03e39ec8c8bd33",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2069,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "8cf0f7a2bab50e8816a65aedd1bb0af64f8445a9007800b854fcd91ce88a1723",
+        "cached": false,
+        "seconds": 1.373,
+        "prompt_tokens": 2168,
+        "output_tokens": 59
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "9987e7a78334e1e487093a5b65deead89df3edf6508dfa8205e0df882a01d779",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2037,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d05fa8c106ed75b4071271434e515e24f540686a1b4637d4fdd84cc257a6f03b",
+        "cached": true,
+        "seconds": 0.004,
+        "prompt_tokens": 2037,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "e4a03a055bde4d5dd2883f251258335d917303166891779df13405f800b5a4fa",
+        "cached": false,
+        "seconds": 1.362,
+        "prompt_tokens": 2136,
+        "output_tokens": 55
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b94165c2702d4214b862b2f9440737a8fd09096d7f7471c5b29b1e0d757153a5",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2057,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "de54288298f0fbe1c5bb5bd535b1637f37f828b946f2160e1e519af4a871ffb8",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2057,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "8f766aec497db7bb9db3b5b4629655ec1df625b1899338b453b5722e997d916a",
+        "cached": false,
+        "seconds": 1.448,
+        "prompt_tokens": 2157,
+        "output_tokens": 64
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7d3aebcb7e8c0a8c80dd6c93ad7024a364b00384349762ddc92b1baaca920966",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2069,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b111d15601ab8264f37acf69cfe7d46a7446c241db436e02c60cbefe6827c8ee",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2069,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "888241de4cef5f5055f3bdc8d3366e4bd7de3bd318cfeef33ce3bd92b3e72854",
+        "cached": false,
+        "seconds": 0.833,
+        "prompt_tokens": 2168,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "bd2c84d32ccc9350a1421c6ccc819a81eb2efdc556896372522f84985a67166b",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2065,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "bdaebdc7589e04afc92aa5a8c51efcc6fc122d5c2fff4570267cd8ae839d7ec6",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2065,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "18ef9f84097a88529e86073d281217cc97e274cb20d1bf82302302aad65b6207",
+        "cached": false,
+        "seconds": 1.45,
+        "prompt_tokens": 2164,
+        "output_tokens": 59
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "e82bcbdff19b3999a83fe89246ebef8e3b8d542aba5fc35ddd91cbddafa8a6dd",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2068,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "bf200f345b90527c73364320e9d5adb1a86e664fa5dc5800fbaa16a33d0f6381",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2068,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "1c5f5a38c01508d994e8dff55ddfbbee85a37494e240c18fb575775b3f84c5a3",
+        "cached": false,
+        "seconds": 1.724,
+        "prompt_tokens": 2167,
+        "output_tokens": 75
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "46885edad1eda2b20b1e8fc18b86c1da7ba89eabe277009a46f22e66cfb6e3d7",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2048,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "81d5d93c7d2519eb0a43b9c6f6e2c187e62f8f4ac5a07b05783c2c7757e726c0",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2048,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "1100b89e349f1d30760a59b631d6b700d30a3b7b66fb850bed51873d593b9311",
+        "cached": false,
+        "seconds": 1.436,
+        "prompt_tokens": 2147,
+        "output_tokens": 55
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "7a007591276d5c639884863a49192d86b170721faac47732932d247d7c24a453",
+        "cached": true,
+        "seconds": 0.008,
+        "prompt_tokens": 2071,
+        "output_tokens": 21
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "c828dabfe4b685b0df15bd5e9d05aa66bf70a778628902ca23892b05045f2b62",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2071,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "9de08f5ac8f632522ee15b578bf75fd544b6a5e9f66123b7f96c876e004b1817",
+        "cached": false,
+        "seconds": 0.974,
+        "prompt_tokens": 2171,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "0bd617f5b472f0a88652933b23e4259b4a3de5db25c1895eda16cffcbbcd8ce0",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2057,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "c50936dd28720f34e3a7b1d818d7c9fd967e89ed60b8f19054de14cbfb64b5ab",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2057,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "ba70c1ae642b67b69e0acea548a09c0dea9ab4f73c4fc2958439440510a72f4f",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2052,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "2e7ffd540b2c03ebeab6e910ee6adda0b247bd6c8b45e94b06e14be2040619a1",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2052,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "c7dc8cb51aac8d2339f7f1d9281d2d27034b0fc42ecd30eabafda5a9a6bc3a66",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "6e834b24aab17fa93df46e14c1be203cdb066b771f60bc6d827d8a7845c2cc52",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "5cf9dfc10c7954192408cf50377233877c7128e6e63eb1f40f169341c57bd730",
+        "cached": false,
+        "seconds": 1.673,
+        "prompt_tokens": 2168,
+        "output_tokens": 75
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "b99a2f7de0137f515f6f65676f8af662c28b9dd498921804f203b7ca142eb8e3",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "17c8ee018003e7e430775a4ddbf14abf8684914416652f7f906998d2f2bc4408",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "3ae6fa2322821722765b93c2d78aab102dbc2bed063d7bea51a7591f449ace0f",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2049,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "c24bed2a16216d16a8ceb06c0d73aefc7ae9b872d48268d752f71a95f56b1560",
+        "cached": true,
+        "seconds": 0.005,
+        "prompt_tokens": 2049,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_quote_verifier",
+        "key": "e9976758ba224d312ce2dc87ffe68bf90dddd6ef3a80a8a5f61f9f11fe1bda0c",
+        "cached": false,
+        "seconds": 1.55,
+        "prompt_tokens": 2150,
+        "output_tokens": 62
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "72e9204444011b96124b98b7ee8c4e2d1cd0cf8809ee1c540ebbaeec983cd9de",
+        "cached": true,
+        "seconds": 0.007,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_evidence_erasure",
+        "key": "d45aca0d5ab38ccbd71944c5a907c54aafb1cec8e085256bb2f2b7ddc646f461",
+        "cached": true,
+        "seconds": 0.006,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      }
+    ],
+    "cloud_calls": 0
+  }
+}

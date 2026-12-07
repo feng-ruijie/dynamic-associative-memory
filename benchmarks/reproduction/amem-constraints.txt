@@ -1,0 +1,12 @@
+# Recorded benchmark versions. A platform-specific Torch build is allowed.
+huggingface-hub==1.5.0
+litellm==1.109.1
+nltk==3.10.4
+numpy==2.3.3
+openai==3.52.0
+rank-bm25==0.2.2
+scikit-learn==1.8.0
+sentence-transformers==6.3.0
+tokenizers==0.22.2
+torch==2.10.0
+transformers==5.2.0

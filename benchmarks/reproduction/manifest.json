@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "primary_questions": 120,
+  "primary_model_answers": 360,
+  "files": {
+    "benchmarks/locomo/conv-26.json": "7f3934a7be5108e3e8289ab92fa06240799051cd783a96e7e00ab03884dda427",
+    "benchmarks/locomo/conv-42.json": "c864d2d87a64a0eaad90b2e666e22a29d888fa07759f1a140108f1237e69c7a4",
+    "benchmarks/locomo/conv-49.json": "fbd33a769f5619560f5c03334593ff282a410b1befc458619952e25f4a30f46c",
+    "benchmarks/locomo/three_dialogues.json": "ddc99d53fe3b6e7d6f049cae12a73e28f6c4071191760671e6b7ff51a8983df9",
+    "benchmarks/reproduction/amem-constraints.txt": "36cc758f2c895085867bea1f518e465362effe0500da3140bd39618e5e9301f7",
+    "benchmarks/reproduction/conv-26/configuration.json": "57a8aeccaba4503a1bb4a9df9e1f948ba71f87c936863bc1be55ed8de6703acc",
+    "benchmarks/reproduction/conv-26/memory_graph.json": "73906fd732bd3684ef0c0e6ceb99007fb012dadf026d0cb7c4764d197837652b",
+    "benchmarks/reproduction/conv-26/questions.json": "62ed3613a24c2dda3c2af81280735e34a0d9f40c35be79db248ccfe9194e4f00",
+    "benchmarks/reproduction/conv-42/configuration.json": "8bcff1e26c52ef0b7c4a838ef0bb95d1e8203f04e7486453873e619c253b94d4",
+    "benchmarks/reproduction/conv-42/memory_graph.json": "04a8db8974a883e6e554970e1b839de94606d31eac457f3287dd370f0127acac",
+    "benchmarks/reproduction/conv-42/questions.json": "8320a6dbab125f880a61dfe709eec32005996994b7ff5a8bbcf102a809fe7405",
+    "benchmarks/reproduction/conv-49/configuration.json": "5bef4fbf271d939209301fdaa2cc1b251b728246255278cdc7f872fccf3cbf87",
+    "benchmarks/reproduction/conv-49/memory_graph.json": "7f4872897b2f02319664412ecfc6c01ad734f07c91edaebeba101f473b84c10d",
+    "benchmarks/reproduction/conv-49/questions.json": "074e82851ca1d295e5ab5df5847efe27a3fe86e23e11dc473e4691f1e617fc61",
+    "benchmarks/reproduction/environment.json": "ca971abd57e49f02db632bd174197de240d4b1012d5d18fe3b87ba1a71d2f688",
+    "benchmarks/reproduction/experiments/chinese-usage.json": "68fe8d89ba76b8f8a56f9903a27da03cd521677fe1a2210d171a14b66337c693",
+    "benchmarks/reproduction/experiments/choice-format.json": "42129ec980ea6976cbfcb8a7dd5190c00ca89bd0e40258be51a1737d83744d96",
+    "benchmarks/reproduction/experiments/choice-quote-gate.json": "c9b501b8a8889f8727ac6cbc490834465e436c95ef47dfa0e90422d55d1f7e80",
+    "benchmarks/reproduction/experiments/cited-feedback-opportunity.json": "337fb5a02ea452a0b4714d58c32d03e16793d7ac05ff4bd49a075f5ad381c211",
+    "benchmarks/reproduction/experiments/cited-feedback.json": "ca6d9fa685c1e11cea6ccae2b547f1dca5f4d254b297f4e50fdc98a38d460d41",
+    "benchmarks/reproduction/experiments/cold-content-links.json": "abd525367fe7736f39f88c53b2e0ea84ca7ee3bd10187bb75a95ea254ef6239f",
+    "benchmarks/reproduction/experiments/content-link-screen.json": "06e2464c6b52e39bb891f4e67c0da138be67b8797613065042af1fe89a262425",
+    "benchmarks/reproduction/experiments/history-candidate-answers.json": "2217c41ad2ebbd39237f2cc6c3612d4189bbabb183b07d6ba5e6339161781bab",
+    "benchmarks/reproduction/experiments/screened-graph-cold.json": "b5e512400dc5cd9badf60df3e02f57c449cda9e9fd6e045bc23613a7670c0221",
+    "benchmarks/reproduction/test_results.txt": "cee5bcf3354a3e31710e51cf00b2f124b4533e23543786896aa5f083eb0c1415"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "original_sha256": "81a912b97d94d593bc6c1dae46796a2fa283fa7ea55a3709a0ef415b107840df",
+  "result": {
+    "recall_sha256": "965d5c1ed17e061a306f5538b4abe24f7c75b4fa90f849743f599c21d89f6b06",
+    "scores_sha256": "7132cd5007b76a6cdbf9379c6515e2cd6d260fe929238f138a414088a70b658e",
+    "summary": {
+      "affected_questions": 6,
+      "missed_source_instances": 8,
+      "source_coverage": {
+        "actual_citations": 0,
+        "shown_in_support": 4,
+        "annotated_support_diagnostic": 2
+      },
+      "distinct_support_sources": {
+        "actual_citations": 24,
+        "shown_in_support": 318,
+        "annotated_support_diagnostic": 34
+      }
+    },
+    "cases": [
+      {
+        "index": 40,
+        "missed": [
+          "D20:6"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [],
+          "annotated_support_diagnostic": [
+            "D20:6"
+          ]
+        }
+      },
+      {
+        "index": 45,
+        "missed": [
+          "D21:3",
+          "D21:4"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [
+            "D21:3",
+            "D21:4"
+          ],
+          "annotated_support_diagnostic": [
+            "D21:4"
+          ]
+        }
+      },
+      {
+        "index": 57,
+        "missed": [
+          "D27:2"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [
+            "D27:2"
+          ],
+          "annotated_support_diagnostic": []
+        }
+      },
+      {
+        "index": 63,
+        "missed": [
+          "D16:13",
+          "D16:4"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [
+            "D16:13"
+          ],
+          "annotated_support_diagnostic": []
+        }
+      },
+      {
+        "index": 118,
+        "missed": [
+          "D21:15"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [],
+          "annotated_support_diagnostic": []
+        }
+      },
+      {
+        "index": 124,
+        "missed": [
+          "D23:11"
+        ],
+        "overlaps": {
+          "actual_citations": [],
+          "shown_in_support": [],
+          "annotated_support_diagnostic": []
+        }
+      }
+    ],
+    "scope": "Optimistic per-occurrence exposure before query gating, ranking or context packing. Annotated support evidence is used only in this diagnostic."
+  }
+}

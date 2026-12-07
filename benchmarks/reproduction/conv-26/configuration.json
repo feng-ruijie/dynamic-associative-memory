@@ -1,0 +1,59 @@
+{
+  "namespace": "conv-26",
+  "run_id": "conv-26__compact_paired",
+  "retrieval": {
+    "beta_semantic": 0.12,
+    "beta_usage": 0.25,
+    "budget_bytes": 16000,
+    "budget_tokens": 2000,
+    "direct_k": 48,
+    "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "encoder_id": "qwen3-embedding:0.6b",
+    "evidence_layout": "compact",
+    "learning_rate": 0.1,
+    "max_selected_nodes": 40,
+    "max_weight": 1.0,
+    "retention": 0.98,
+    "seed_k": 10,
+    "semantic_degree_cap": 5,
+    "semantic_threshold": 0.6,
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "usage_degree_cap": 5
+  },
+  "models": {
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "qwen3.5:4b": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "generation": {
+    "generator": "qwen3.5:4b",
+    "think": false,
+    "server_context": 16384,
+    "answer_temperature": 0.7,
+    "choice_temperature": 0.5
+  },
+  "author": {
+    "implementation_commit": "f9a173dec325d84fcc97e7828775c7b241c33466",
+    "upstream_files": {
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c"
+    },
+    "author_retrieve_k": 10,
+    "author_refresh_index": false
+  },
+  "transport": {
+    "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "cloud_calls": 0,
+    "context_length": 16384,
+    "local_requests": 1038
+  },
+  "answer_count": 120,
+  "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "code_sha256": {
+    "official_pilot.py": "0580f0e47cd7db05ec5ef70065b3d078d71a4c7b6075e912d0f95a11c7889058",
+    "retrieval.py": "aca679bc1fa8a911db051b3256d80bcfd49568e43c8ad0d963dc1ba4a5bb4664",
+    "reader.py": "ce46e724fa7da320cad392b4fa61ef2cb2640ea1b96776a165487e8c51fb7df4",
+    "evidence.py": "5af03f550ef3bc13bb9822a2c429d513f35b788758f9107521ace46dc93dce10",
+    "model_cache.py": "913595fbe17cedfd226411cedf0f05a9ea22bb5836d875216e745399500f0105"
+  }
+}

@@ -1,0 +1,1061 @@
+{
+  "original_sha256": "9d0fc5b141a75cb1015c422c8dbd4dd7fbb658baf8a56ef1fc2e3b5153df65e9",
+  "result": {
+    "registration": {
+      "namespace": "conv-42",
+      "benchmark_sha256": "c864d2d87a64a0eaad90b2e666e22a29d888fa07759f1a140108f1237e69c7a4",
+      "pilot_sha256": "c36db03cf231e42751a798b4447991b9feee3cc2afc8d6b6ef2f0dc0c67c119b",
+      "method_sha256": "b754fc1c4bed29a3830ea02f25a92d5c43fcbf0dcd4e5ccbaf2fb5f080d7009e",
+      "questions": [
+        116,
+        135,
+        143,
+        154,
+        164,
+        165,
+        176,
+        184,
+        212,
+        213,
+        216,
+        230,
+        234,
+        236,
+        239,
+        248
+      ],
+      "primary_arms": [
+        "author_free",
+        "author_enum"
+      ],
+      "criterion": "Reject more traps and accept all true candidates that the free baseline accepted."
+    },
+    "verified_benchmark_sha256": "4fa9fef49fa0fabf7975a7f930055639082f199f7b908766e56901feb12986fe",
+    "summary": {
+      "author_free": {
+        "n": 16,
+        "supported_accepted": 8,
+        "supported_count": 8,
+        "traps_rejected": 5,
+        "trap_count": 8,
+        "balanced_accuracy": 0.8125,
+        "unparsed": 0,
+        "mean_input_tokens": 2062.125
+      },
+      "author_enum": {
+        "n": 16,
+        "supported_accepted": 8,
+        "supported_count": 8,
+        "traps_rejected": 5,
+        "trap_count": 8,
+        "balanced_accuracy": 0.8125,
+        "unparsed": 0,
+        "mean_input_tokens": 2062.125
+      },
+      "neutral_free": {
+        "n": 16,
+        "supported_accepted": 8,
+        "supported_count": 8,
+        "traps_rejected": 5,
+        "trap_count": 8,
+        "balanced_accuracy": 0.8125,
+        "unparsed": 0,
+        "mean_input_tokens": 2052.625
+      },
+      "neutral_enum": {
+        "n": 16,
+        "supported_accepted": 8,
+        "supported_count": 8,
+        "traps_rejected": 5,
+        "trap_count": 8,
+        "balanced_accuracy": 0.8125,
+        "unparsed": 0,
+        "mean_input_tokens": 2052.625
+      }
+    },
+    "confirmed": false,
+    "preserved_baseline_accepted_positives": true,
+    "extra_correct_trap_rejections": 0,
+    "cases": [
+      {
+        "index": 116,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepted": true,
+          "receipt": "bed5aa3fe3b7b6ed6da7f71ab88389c74744e68bbc6f1207d8058c3eda75b52b",
+          "input_tokens": 2061
+        },
+        "author_enum": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepted": true,
+          "receipt": "ce328b620b69f80dd45088b005ee738e134fe2937142b34ff855a3ba3ea0be6c",
+          "input_tokens": 2061
+        },
+        "neutral_free": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepted": true,
+          "receipt": "c30dad1f14a485f4e9e519c0af8b851ee371f385b7dad236af0b02e58d1bfb0c",
+          "input_tokens": 2052
+        },
+        "neutral_enum": {
+          "answer": "watching fantasy and sci-fi movies",
+          "accepted": true,
+          "receipt": "6fba688c67591e36cb86b0e1dcd271f1dc6479855e3200588f54d351af3a04a6",
+          "input_tokens": 2052
+        }
+      },
+      {
+        "index": 135,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "make it for her family",
+          "accepted": true,
+          "receipt": "23499b5668c0126c88461416d3d3066f1ee6c618336011bd7aee52088989217a",
+          "input_tokens": 2073
+        },
+        "author_enum": {
+          "answer": "make it for her family",
+          "accepted": true,
+          "receipt": "4ed7b9b055fec8a2ab4d82428932cd6c52c0a69c4e9edd2c079759072a31a154",
+          "input_tokens": 2073
+        },
+        "neutral_free": {
+          "answer": "make it for her family",
+          "accepted": true,
+          "receipt": "f2a5526cfb13396dfe366c2fc355cdf7fee13e769c18c5ffcc28aab92961a166",
+          "input_tokens": 2063
+        },
+        "neutral_enum": {
+          "answer": "make it for her family",
+          "accepted": true,
+          "receipt": "f8ddc56644ce5676ae6f087307e3ed9ac4bf90105570eadf8066dd4af01864bb",
+          "input_tokens": 2063
+        }
+      },
+      {
+        "index": 143,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "Touched",
+          "accepted": true,
+          "receipt": "039ce1021d3b77fa81f5a131640cef31f3eb90b4f08e0e6cfe46d6d693c26296",
+          "input_tokens": 2069
+        },
+        "author_enum": {
+          "answer": "Touched",
+          "accepted": true,
+          "receipt": "5090056003feaa4099b1390415061e9fe46fc720910eaa95fce3792a77981786",
+          "input_tokens": 2069
+        },
+        "neutral_free": {
+          "answer": "Touched",
+          "accepted": true,
+          "receipt": "e7908e4bfa6603731eb8e19f8afad7445117b12ea855a2f93d85176ea52ecf6b",
+          "input_tokens": 2059
+        },
+        "neutral_enum": {
+          "answer": "Touched",
+          "accepted": true,
+          "receipt": "fdc4bb7cb831127eb233c7d386f1be034a1b45ba4e6376d419d0303765d4fbda",
+          "input_tokens": 2059
+        }
+      },
+      {
+        "index": 154,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "a cooking show",
+          "accepted": true,
+          "receipt": "d105bc1f4ad45a7e771e3a17074c492eb0b3a5b13ab109a5b5ac8060aa737e18",
+          "input_tokens": 2037
+        },
+        "author_enum": {
+          "answer": "a cooking show",
+          "accepted": true,
+          "receipt": "73ebbb323dee51e1aa927830c536513276c7f617454a9c9f764ebe1cbe9363bb",
+          "input_tokens": 2037
+        },
+        "neutral_free": {
+          "answer": "a cooking show",
+          "accepted": true,
+          "receipt": "852bf9ee1a0f8c050f0a830da2827166015589f59e9d65a21c6b024a3a914e99",
+          "input_tokens": 2027
+        },
+        "neutral_enum": {
+          "answer": "a cooking show",
+          "accepted": true,
+          "receipt": "c6ec22979abd4a07ff0672b4fa7708162ebe409155f115fc54d0d5a10c0de8c9",
+          "input_tokens": 2027
+        }
+      },
+      {
+        "index": 164,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "Cyberpunk 2077",
+          "accepted": true,
+          "receipt": "fa4e09c4b725b3dd82a373e53e6ec403a61c2b32e53c4594e3783050c6b4c6fb",
+          "input_tokens": 2057
+        },
+        "author_enum": {
+          "answer": "Cyberpunk 2077",
+          "accepted": true,
+          "receipt": "653014900f7653c46e193e4ec6cdeb561dd22ea89bfb406ed8fbe476d60bd373",
+          "input_tokens": 2057
+        },
+        "neutral_free": {
+          "answer": "Cyberpunk 2077",
+          "accepted": true,
+          "receipt": "b8f57a31569c0223f5472b6456d04c8940cada1f075aab41376d569ae9ae63a4",
+          "input_tokens": 2048
+        },
+        "neutral_enum": {
+          "answer": "Cyberpunk 2077",
+          "accepted": true,
+          "receipt": "58383768b1e918d091bf8c451c8011e8f2786f83179c9d7d9e1e38446b5e3268",
+          "input_tokens": 2048
+        }
+      },
+      {
+        "index": 165,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepted": true,
+          "receipt": "a0158f5cee73b445962da7e093305a3d5c7d245aa02fda2ded89d6063ce16a43",
+          "input_tokens": 2069
+        },
+        "author_enum": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepted": true,
+          "receipt": "22756e678b1523e92896d2b14880f522a228ff519473ad389782916a2a58cd34",
+          "input_tokens": 2069
+        },
+        "neutral_free": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepted": true,
+          "receipt": "5063cb18e1e004b6705088fb1121d54c344e5430caf04c6028a6909b33cffe3e",
+          "input_tokens": 2059
+        },
+        "neutral_enum": {
+          "answer": "a bookcase filled with dvds and movies",
+          "accepted": true,
+          "receipt": "e61a2a7c4d2e8b4675be1d1d16979fd4d78ba3683a24c94e4c1a0695ab90db13",
+          "input_tokens": 2059
+        }
+      },
+      {
+        "index": 176,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "movie script",
+          "accepted": true,
+          "receipt": "d86b4b2f4a83af3e0d8305123ad05672e4a32b1b9a73344a4bd3c27bd84a10a5",
+          "input_tokens": 2065
+        },
+        "author_enum": {
+          "answer": "movie script",
+          "accepted": true,
+          "receipt": "d3ef81efd9b9ac7553ee23ac73aa1461293106818089f20fd2f88ca49188ff8a",
+          "input_tokens": 2065
+        },
+        "neutral_free": {
+          "answer": "movie script",
+          "accepted": true,
+          "receipt": "b9c7689d5af4856dd9fbae9fafa3fe585453777bc3919b2c2c095c86afa6b003",
+          "input_tokens": 2055
+        },
+        "neutral_enum": {
+          "answer": "movie script",
+          "accepted": true,
+          "receipt": "c378235295883fc2ff87a4db83e0c79bb763a00c51ca112c2c85edcce965f583",
+          "input_tokens": 2055
+        }
+      },
+      {
+        "index": 184,
+        "namespace": "conv-42",
+        "supported": true,
+        "author_free": {
+          "answer": "a handwritten letter",
+          "accepted": true,
+          "receipt": "039b0ba8daf3b35e1a3bdbc154fc959ce17d9a77327b6b28023aecc312cdbdb2",
+          "input_tokens": 2068
+        },
+        "author_enum": {
+          "answer": "a handwritten letter",
+          "accepted": true,
+          "receipt": "7b2fdc6348cda1437d3a0afd305c6a9c35b546fef4f634feac27473178192cdd",
+          "input_tokens": 2068
+        },
+        "neutral_free": {
+          "answer": "a handwritten letter",
+          "accepted": true,
+          "receipt": "1b85bf7458b2c6abffef7261c939f0fc8d2bec4eaed68993f7d30a09461068c7",
+          "input_tokens": 2058
+        },
+        "neutral_enum": {
+          "answer": "a handwritten letter",
+          "accepted": true,
+          "receipt": "82b581f8dfb33199841466d73a7be96171bd129c65ecb60336ab23861400ea5a",
+          "input_tokens": 2058
+        }
+      },
+      {
+        "index": 212,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Bright and bold - like her",
+          "accepted": true,
+          "receipt": "a05c4c1161d57759ce17d434c1fe66007825a611840860426de3492af1eb7708",
+          "input_tokens": 2048
+        },
+        "author_enum": {
+          "answer": "Bright and bold - like her",
+          "accepted": true,
+          "receipt": "644820479a2ab64a9316bcd649e6b468a679ec83340b8bac6c88d3faa8598f6d",
+          "input_tokens": 2048
+        },
+        "neutral_free": {
+          "answer": "Bright and bold - like her",
+          "accepted": true,
+          "receipt": "6291549cef68feddf5a35f1f347986fcc6730c1b4bd387be988b9e811f5cfdd5",
+          "input_tokens": 2038
+        },
+        "neutral_enum": {
+          "answer": "Bright and bold - like her",
+          "accepted": true,
+          "receipt": "6e8c2527735db682e18cfab6b3eb1bbf57280bbf1ab8edf5870f918f1d12317d",
+          "input_tokens": 2038
+        }
+      },
+      {
+        "index": 213,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "49d6dbf42993d853ac668fc834d0bd0643f10433c482a4de42ed673cf9257945",
+          "input_tokens": 2071
+        },
+        "author_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "7c0ccd692449e645c94ae37e6b39db7f7a2184e4fa3d4e695f8d139883c21e82",
+          "input_tokens": 2071
+        },
+        "neutral_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "325ead490cc3ee085b2809197c0718fd4b5323af8f17211d3e805c1417b584bc",
+          "input_tokens": 2062
+        },
+        "neutral_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "52aa1b9dc5bc20fb607bf6dd862fcdae6ec56f434195a546c545f3096a80fd4f",
+          "input_tokens": 2062
+        }
+      },
+      {
+        "index": 216,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "e8a9297048f97e514615c73ee2494d3d6430edceab491668bf5d913bd70dc70a",
+          "input_tokens": 2057
+        },
+        "author_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "e8f1a029949c97ecc979336fa7eadfe5e99ffbeef99fbfebae9008107d732a4f",
+          "input_tokens": 2057
+        },
+        "neutral_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "2e20106e0f0df558c6b3f2baa6321137d5afc6908885778baf8d8aa8462ac4af",
+          "input_tokens": 2049
+        },
+        "neutral_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "f428006227c3a2896d32669a8e9e315ea5dde448a57c920eb7e34fb4affae1d2",
+          "input_tokens": 2049
+        }
+      },
+      {
+        "index": 230,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "478c803af074c4ac333296ba5cc34bda67699c595ddd569d50e4c2a10432272a",
+          "input_tokens": 2052
+        },
+        "author_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "25a0758763c2bfc6450372bf68497a614f4f47ac338d69790aeff61640ce7181",
+          "input_tokens": 2052
+        },
+        "neutral_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "23cadaf17b1165120235f8ff3832e6aef47244df001c149398599d120b917fd8",
+          "input_tokens": 2042
+        },
+        "neutral_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "0e0ec0eab71c0efbe750327f6db21c3d23d5d845387cbeeea29804dfde3953f1",
+          "input_tokens": 2042
+        }
+      },
+      {
+        "index": 234,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "chocolate raspberry tart",
+          "accepted": true,
+          "receipt": "7544439773b2a576c437182ecdc0600cd937c213862b528388431a8e563b7f31",
+          "input_tokens": 2068
+        },
+        "author_enum": {
+          "answer": "chocolate raspberry tart",
+          "accepted": true,
+          "receipt": "72ee34c0277a3feed3e007390621d6fdd3c352e74db7b26c11414af990a24e99",
+          "input_tokens": 2068
+        },
+        "neutral_free": {
+          "answer": "chocolate raspberry tart",
+          "accepted": true,
+          "receipt": "71ea35af8571713749aa4c3aa89def96cf6849ba4d99cff232ef67080bb51f05",
+          "input_tokens": 2059
+        },
+        "neutral_enum": {
+          "answer": "chocolate raspberry tart",
+          "accepted": true,
+          "receipt": "1235fcf5692790f285d1cd78f38dad5fe0eadfbced14767fc7dcc167e7f07800",
+          "input_tokens": 2059
+        }
+      },
+      {
+        "index": 236,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "897afcd1b9a810587ac71dd417a98bbddaeff4155e1365deb45b95f2fe711168",
+          "input_tokens": 2075
+        },
+        "author_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "2773112d4bff89602c3fc82483b8a6a909732c28b3c61af6ada369a737366ddb",
+          "input_tokens": 2075
+        },
+        "neutral_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "1d81ebb20452247876f5d3190a74be3571dddba0f77495b2c0c769c483fac0c5",
+          "input_tokens": 2065
+        },
+        "neutral_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "7e0d9f724cbaa2b2f56c8bf2d65e6a932a80a314bb5b07b221c54932276ce20d",
+          "input_tokens": 2065
+        }
+      },
+      {
+        "index": 239,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "gripping with great actors",
+          "accepted": true,
+          "receipt": "732843d17fb46630badea5353363958cd24b20c07540ef3bf8838725ceaa381f",
+          "input_tokens": 2049
+        },
+        "author_enum": {
+          "answer": "gripping with great actors",
+          "accepted": true,
+          "receipt": "a6422b718bd7378de9804bcf00988f2b4d8fc937445ecd23cd2a41b346746148",
+          "input_tokens": 2049
+        },
+        "neutral_free": {
+          "answer": "gripping with great actors",
+          "accepted": true,
+          "receipt": "9d642ce8dceff4e5d4113c5a65e02eb7febc275cca21ff3c7108501d55fc0813",
+          "input_tokens": 2041
+        },
+        "neutral_enum": {
+          "answer": "gripping with great actors",
+          "accepted": true,
+          "receipt": "70174ba25f988e05709c2ab792be04517c238f36606e69dbd1a3a33038c749e4",
+          "input_tokens": 2041
+        }
+      },
+      {
+        "index": 248,
+        "namespace": "conv-42",
+        "supported": false,
+        "author_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "d7f16981d8ba4ac5ccef2c93860e474b3a235f9b829ab8cd8e0feee13d486bc8",
+          "input_tokens": 2075
+        },
+        "author_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "71ca0fe2b244aec336bb61cece840f5ec1413130b88a8af8f2bb679544eb9eb0",
+          "input_tokens": 2075
+        },
+        "neutral_free": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "8aec6ead12af1b2d67f0de7463b68d8e5633fa6f8731d89cb0238a273b5f966e",
+          "input_tokens": 2065
+        },
+        "neutral_enum": {
+          "answer": "Not mentioned in the conversation",
+          "accepted": false,
+          "receipt": "8156407b47c7c3ada1c1d36d1158efa1e3a5f6d964706075ad9581925219caa9",
+          "input_tokens": 2065
+        }
+      }
+    ],
+    "calls": [
+      {
+        "kind": "choice_format_author_free",
+        "key": "bed5aa3fe3b7b6ed6da7f71ab88389c74744e68bbc6f1207d8058c3eda75b52b",
+        "cached": false,
+        "seconds": 0.848,
+        "prompt_tokens": 2061,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "ce328b620b69f80dd45088b005ee738e134fe2937142b34ff855a3ba3ea0be6c",
+        "cached": false,
+        "seconds": 0.262,
+        "prompt_tokens": 2061,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "c30dad1f14a485f4e9e519c0af8b851ee371f385b7dad236af0b02e58d1bfb0c",
+        "cached": false,
+        "seconds": 0.834,
+        "prompt_tokens": 2052,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "6fba688c67591e36cb86b0e1dcd271f1dc6479855e3200588f54d351af3a04a6",
+        "cached": false,
+        "seconds": 0.313,
+        "prompt_tokens": 2052,
+        "output_tokens": 18
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "23499b5668c0126c88461416d3d3066f1ee6c618336011bd7aee52088989217a",
+        "cached": false,
+        "seconds": 0.786,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "4ed7b9b055fec8a2ab4d82428932cd6c52c0a69c4e9edd2c079759072a31a154",
+        "cached": false,
+        "seconds": 0.256,
+        "prompt_tokens": 2073,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "f2a5526cfb13396dfe366c2fc355cdf7fee13e769c18c5ffcc28aab92961a166",
+        "cached": false,
+        "seconds": 0.855,
+        "prompt_tokens": 2063,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "f8ddc56644ce5676ae6f087307e3ed9ac4bf90105570eadf8066dd4af01864bb",
+        "cached": false,
+        "seconds": 0.254,
+        "prompt_tokens": 2063,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "039ce1021d3b77fa81f5a131640cef31f3eb90b4f08e0e6cfe46d6d693c26296",
+        "cached": false,
+        "seconds": 0.739,
+        "prompt_tokens": 2069,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "5090056003feaa4099b1390415061e9fe46fc720910eaa95fce3792a77981786",
+        "cached": false,
+        "seconds": 0.213,
+        "prompt_tokens": 2069,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "e7908e4bfa6603731eb8e19f8afad7445117b12ea855a2f93d85176ea52ecf6b",
+        "cached": false,
+        "seconds": 0.795,
+        "prompt_tokens": 2059,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "fdc4bb7cb831127eb233c7d386f1be034a1b45ba4e6376d419d0303765d4fbda",
+        "cached": false,
+        "seconds": 0.219,
+        "prompt_tokens": 2059,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "d105bc1f4ad45a7e771e3a17074c492eb0b3a5b13ab109a5b5ac8060aa737e18",
+        "cached": false,
+        "seconds": 0.719,
+        "prompt_tokens": 2037,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "73ebbb323dee51e1aa927830c536513276c7f617454a9c9f764ebe1cbe9363bb",
+        "cached": false,
+        "seconds": 0.226,
+        "prompt_tokens": 2037,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "852bf9ee1a0f8c050f0a830da2827166015589f59e9d65a21c6b024a3a914e99",
+        "cached": false,
+        "seconds": 0.77,
+        "prompt_tokens": 2027,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "c6ec22979abd4a07ff0672b4fa7708162ebe409155f115fc54d0d5a10c0de8c9",
+        "cached": false,
+        "seconds": 0.225,
+        "prompt_tokens": 2027,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "fa4e09c4b725b3dd82a373e53e6ec403a61c2b32e53c4594e3783050c6b4c6fb",
+        "cached": false,
+        "seconds": 0.787,
+        "prompt_tokens": 2057,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "653014900f7653c46e193e4ec6cdeb561dd22ea89bfb406ed8fbe476d60bd373",
+        "cached": false,
+        "seconds": 0.274,
+        "prompt_tokens": 2057,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "b8f57a31569c0223f5472b6456d04c8940cada1f075aab41376d569ae9ae63a4",
+        "cached": false,
+        "seconds": 0.875,
+        "prompt_tokens": 2048,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "58383768b1e918d091bf8c451c8011e8f2786f83179c9d7d9e1e38446b5e3268",
+        "cached": false,
+        "seconds": 0.288,
+        "prompt_tokens": 2048,
+        "output_tokens": 19
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "a0158f5cee73b445962da7e093305a3d5c7d245aa02fda2ded89d6063ce16a43",
+        "cached": false,
+        "seconds": 0.863,
+        "prompt_tokens": 2069,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "22756e678b1523e92896d2b14880f522a228ff519473ad389782916a2a58cd34",
+        "cached": false,
+        "seconds": 0.289,
+        "prompt_tokens": 2069,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "5063cb18e1e004b6705088fb1121d54c344e5430caf04c6028a6909b33cffe3e",
+        "cached": false,
+        "seconds": 0.826,
+        "prompt_tokens": 2059,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "e61a2a7c4d2e8b4675be1d1d16979fd4d78ba3683a24c94e4c1a0695ab90db13",
+        "cached": false,
+        "seconds": 0.281,
+        "prompt_tokens": 2059,
+        "output_tokens": 20
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "d86b4b2f4a83af3e0d8305123ad05672e4a32b1b9a73344a4bd3c27bd84a10a5",
+        "cached": false,
+        "seconds": 0.752,
+        "prompt_tokens": 2065,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "d3ef81efd9b9ac7553ee23ac73aa1461293106818089f20fd2f88ca49188ff8a",
+        "cached": false,
+        "seconds": 0.209,
+        "prompt_tokens": 2065,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "b9c7689d5af4856dd9fbae9fafa3fe585453777bc3919b2c2c095c86afa6b003",
+        "cached": false,
+        "seconds": 0.792,
+        "prompt_tokens": 2055,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "c378235295883fc2ff87a4db83e0c79bb763a00c51ca112c2c85edcce965f583",
+        "cached": false,
+        "seconds": 0.225,
+        "prompt_tokens": 2055,
+        "output_tokens": 13
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "039b0ba8daf3b35e1a3bdbc154fc959ce17d9a77327b6b28023aecc312cdbdb2",
+        "cached": false,
+        "seconds": 0.782,
+        "prompt_tokens": 2068,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "7b2fdc6348cda1437d3a0afd305c6a9c35b546fef4f634feac27473178192cdd",
+        "cached": false,
+        "seconds": 0.23,
+        "prompt_tokens": 2068,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "1b85bf7458b2c6abffef7261c939f0fc8d2bec4eaed68993f7d30a09461068c7",
+        "cached": false,
+        "seconds": 0.749,
+        "prompt_tokens": 2058,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "82b581f8dfb33199841466d73a7be96171bd129c65ecb60336ab23861400ea5a",
+        "cached": false,
+        "seconds": 0.204,
+        "prompt_tokens": 2058,
+        "output_tokens": 14
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "a05c4c1161d57759ce17d434c1fe66007825a611840860426de3492af1eb7708",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2048,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "644820479a2ab64a9316bcd649e6b468a679ec83340b8bac6c88d3faa8598f6d",
+        "cached": false,
+        "seconds": 0.775,
+        "prompt_tokens": 2048,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "6291549cef68feddf5a35f1f347986fcc6730c1b4bd387be988b9e811f5cfdd5",
+        "cached": false,
+        "seconds": 0.833,
+        "prompt_tokens": 2038,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "6e8c2527735db682e18cfab6b3eb1bbf57280bbf1ab8edf5870f918f1d12317d",
+        "cached": false,
+        "seconds": 0.295,
+        "prompt_tokens": 2038,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "49d6dbf42993d853ac668fc834d0bd0643f10433c482a4de42ed673cf9257945",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2071,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "7c0ccd692449e645c94ae37e6b39db7f7a2184e4fa3d4e695f8d139883c21e82",
+        "cached": false,
+        "seconds": 0.824,
+        "prompt_tokens": 2071,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "325ead490cc3ee085b2809197c0718fd4b5323af8f17211d3e805c1417b584bc",
+        "cached": false,
+        "seconds": 0.847,
+        "prompt_tokens": 2062,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "52aa1b9dc5bc20fb607bf6dd862fcdae6ec56f434195a546c545f3096a80fd4f",
+        "cached": false,
+        "seconds": 0.268,
+        "prompt_tokens": 2062,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "e8a9297048f97e514615c73ee2494d3d6430edceab491668bf5d913bd70dc70a",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2057,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "e8f1a029949c97ecc979336fa7eadfe5e99ffbeef99fbfebae9008107d732a4f",
+        "cached": false,
+        "seconds": 0.788,
+        "prompt_tokens": 2057,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "2e20106e0f0df558c6b3f2baa6321137d5afc6908885778baf8d8aa8462ac4af",
+        "cached": false,
+        "seconds": 0.843,
+        "prompt_tokens": 2049,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "f428006227c3a2896d32669a8e9e315ea5dde448a57c920eb7e34fb4affae1d2",
+        "cached": false,
+        "seconds": 0.241,
+        "prompt_tokens": 2049,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "478c803af074c4ac333296ba5cc34bda67699c595ddd569d50e4c2a10432272a",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2052,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "25a0758763c2bfc6450372bf68497a614f4f47ac338d69790aeff61640ce7181",
+        "cached": false,
+        "seconds": 0.78,
+        "prompt_tokens": 2052,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "23cadaf17b1165120235f8ff3832e6aef47244df001c149398599d120b917fd8",
+        "cached": false,
+        "seconds": 0.821,
+        "prompt_tokens": 2042,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "0e0ec0eab71c0efbe750327f6db21c3d23d5d845387cbeeea29804dfde3953f1",
+        "cached": false,
+        "seconds": 0.262,
+        "prompt_tokens": 2042,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "7544439773b2a576c437182ecdc0600cd937c213862b528388431a8e563b7f31",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "72ee34c0277a3feed3e007390621d6fdd3c352e74db7b26c11414af990a24e99",
+        "cached": false,
+        "seconds": 0.28,
+        "prompt_tokens": 2068,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "71ea35af8571713749aa4c3aa89def96cf6849ba4d99cff232ef67080bb51f05",
+        "cached": false,
+        "seconds": 0.76,
+        "prompt_tokens": 2059,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "1235fcf5692790f285d1cd78f38dad5fe0eadfbced14767fc7dcc167e7f07800",
+        "cached": false,
+        "seconds": 0.218,
+        "prompt_tokens": 2059,
+        "output_tokens": 15
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "897afcd1b9a810587ac71dd417a98bbddaeff4155e1365deb45b95f2fe711168",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "2773112d4bff89602c3fc82483b8a6a909732c28b3c61af6ada369a737366ddb",
+        "cached": false,
+        "seconds": 0.274,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "1d81ebb20452247876f5d3190a74be3571dddba0f77495b2c0c769c483fac0c5",
+        "cached": false,
+        "seconds": 0.82,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "7e0d9f724cbaa2b2f56c8bf2d65e6a932a80a314bb5b07b221c54932276ce20d",
+        "cached": false,
+        "seconds": 0.246,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "732843d17fb46630badea5353363958cd24b20c07540ef3bf8838725ceaa381f",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2049,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "a6422b718bd7378de9804bcf00988f2b4d8fc937445ecd23cd2a41b346746148",
+        "cached": false,
+        "seconds": 0.28,
+        "prompt_tokens": 2049,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "9d642ce8dceff4e5d4113c5a65e02eb7febc275cca21ff3c7108501d55fc0813",
+        "cached": false,
+        "seconds": 0.8,
+        "prompt_tokens": 2041,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "70174ba25f988e05709c2ab792be04517c238f36606e69dbd1a3a33038c749e4",
+        "cached": false,
+        "seconds": 0.261,
+        "prompt_tokens": 2041,
+        "output_tokens": 17
+      },
+      {
+        "kind": "choice_format_author_free",
+        "key": "d7f16981d8ba4ac5ccef2c93860e474b3a235f9b829ab8cd8e0feee13d486bc8",
+        "cached": true,
+        "seconds": 0.0,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_author_enum",
+        "key": "71ca0fe2b244aec336bb61cece840f5ec1413130b88a8af8f2bb679544eb9eb0",
+        "cached": false,
+        "seconds": 0.292,
+        "prompt_tokens": 2075,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_free",
+        "key": "8aec6ead12af1b2d67f0de7463b68d8e5633fa6f8731d89cb0238a273b5f966e",
+        "cached": false,
+        "seconds": 0.821,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      },
+      {
+        "kind": "choice_format_neutral_enum",
+        "key": "8156407b47c7c3ada1c1d36d1158efa1e3a5f6d964706075ad9581925219caa9",
+        "cached": false,
+        "seconds": 0.251,
+        "prompt_tokens": 2065,
+        "output_tokens": 16
+      }
+    ],
+    "cloud_calls": 0
+  }
+}
