@@ -1,0 +1,247 @@
+{
+  "status": "complete offline estimate only, no paid run or scoring",
+  "as_of": "2026-12-12T23:50:20.290783+08:00",
+  "scope": "LoCoMo 3 full dialogues, 1557 turns. Same 96 category 1-4 questions per method, 288 answers, one separate semantic judge request per answer. From scratch including metadata, links, evolution, update, keyword expansion where applicable.",
+  "provider": "DeepSeek public API, DeepSeek-V4.1-Flash-1017 (deepseek-flash), thinking explicitly disabled for all roles",
+  "sources": [
+    "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/"
+  ],
+  "rates_cny_per_million": {
+    "off_peak": {
+      "input_miss": 1,
+      "input_hit": 0.02,
+      "output": 4
+    },
+    "peak": {
+      "input_miss": 2,
+      "input_hit": 0.04,
+      "output": 8
+    }
+  },
+  "period": "Beijing peak 09-12 and 14-18, Mon-Fri except public holidays. Otherwise off peak. Actual charges can mix rates.",
+  "assumptions": [
+    "No API prefix cache hits, no added retries. Historical logical request quantities from Qwen3.5-4B. Difference in model tokenization, extraction output and subsequent requests creates uncertainty. No conversion based on token ceilings. Model API only, excludes local vectors, compression, infrastructure and elapsed time on existing hardware.",
+    "Project and A-MEM estimated from matched local Q4_K_M runs on project-normalized turns. LightMem uses remote BF16 first pass and includes its length-capped answer. Excludes earlier alternate/retry runs. Judge estimate scales the 96 LightMem 4B semantic judge calls to all arms, not a finalized rubric. Same-model semantic judging not independent.",
+    "Whole-dataset estimate scales writing by turns and QA/judging by question count, not a measurement. Old A-MEM 120 scenario is build and QA only including 24 category 5 cases.",
+    "BF16 sensitivity uses 1557 analyses and extrapolates the first 81 BF16 evolutions including 2 length stops. No completed A-MEM BF16 run assumed. Output-doubling case changes only output length. These are scenarios, not price caps."
+  ],
+  "by_method_96": {
+    "ours": {
+      "build": {
+        "input_tokens": 1929443,
+        "output_tokens": 188052,
+        "logical_calls": 1945,
+        "off_peak": 2.681651,
+        "peak": 5.363302
+      },
+      "qa": {
+        "input_tokens": 207160,
+        "output_tokens": 3400,
+        "logical_calls": 96,
+        "off_peak": 0.22076,
+        "peak": 0.44152
+      },
+      "judge_proxy": {
+        "input_tokens": 44783,
+        "output_tokens": 808,
+        "logical_calls": 96,
+        "off_peak": 0.048015,
+        "peak": 0.09603
+      },
+      "system_only": {
+        "input_tokens": 2136603,
+        "output_tokens": 191452,
+        "logical_calls": 2041,
+        "off_peak": 2.902411,
+        "peak": 5.804822
+      },
+      "including_judge": {
+        "input_tokens": 2181386,
+        "output_tokens": 192260,
+        "logical_calls": 2137,
+        "off_peak": 2.950426,
+        "peak": 5.900852
+      }
+    },
+    "amem": {
+      "build": {
+        "input_tokens": 2530448,
+        "output_tokens": 1020858,
+        "logical_calls": 3114,
+        "off_peak": 6.61388,
+        "peak": 13.22776
+      },
+      "qa": {
+        "input_tokens": 474584,
+        "output_tokens": 2659,
+        "logical_calls": 192,
+        "off_peak": 0.48522,
+        "peak": 0.97044
+      },
+      "judge_proxy": {
+        "input_tokens": 44783,
+        "output_tokens": 808,
+        "logical_calls": 96,
+        "off_peak": 0.048015,
+        "peak": 0.09603
+      },
+      "system_only": {
+        "input_tokens": 3005032,
+        "output_tokens": 1023517,
+        "logical_calls": 3306,
+        "off_peak": 7.0991,
+        "peak": 14.1982
+      },
+      "including_judge": {
+        "input_tokens": 3049815,
+        "output_tokens": 1024325,
+        "logical_calls": 3402,
+        "off_peak": 7.147115,
+        "peak": 14.29423
+      }
+    },
+    "lightmem_separate_bf16": {
+      "build": {
+        "input_tokens": 256762,
+        "output_tokens": 93189,
+        "logical_calls": 160,
+        "off_peak": 0.629518,
+        "peak": 1.259036
+      },
+      "qa": {
+        "input_tokens": 246822,
+        "output_tokens": 5129,
+        "logical_calls": 96,
+        "off_peak": 0.267338,
+        "peak": 0.534676
+      },
+      "judge_proxy": {
+        "input_tokens": 44783,
+        "output_tokens": 808,
+        "logical_calls": 96,
+        "off_peak": 0.048015,
+        "peak": 0.09603
+      },
+      "system_only": {
+        "input_tokens": 503584,
+        "output_tokens": 98318,
+        "logical_calls": 256,
+        "off_peak": 0.896856,
+        "peak": 1.793712
+      },
+      "including_judge": {
+        "input_tokens": 548367,
+        "output_tokens": 99126,
+        "logical_calls": 352,
+        "off_peak": 0.944871,
+        "peak": 1.889742
+      }
+    }
+  },
+  "three_systems_96": {
+    "build": {
+      "input_tokens": 4716653,
+      "output_tokens": 1302099,
+      "logical_calls": 5219,
+      "off_peak": 9.925049,
+      "peak": 19.850098
+    },
+    "qa": {
+      "input_tokens": 928566,
+      "output_tokens": 11188,
+      "logical_calls": 384,
+      "off_peak": 0.973318,
+      "peak": 1.946636
+    },
+    "judge": {
+      "input_tokens": 134349,
+      "output_tokens": 2424,
+      "logical_calls": 288,
+      "off_peak": 0.144045,
+      "peak": 0.28809
+    },
+    "qa_plus_judge": {
+      "input_tokens": 1062915,
+      "output_tokens": 13612,
+      "logical_calls": 672,
+      "off_peak": 1.117363,
+      "peak": 2.234726
+    },
+    "no_judge": {
+      "input_tokens": 5645219,
+      "output_tokens": 1313287,
+      "logical_calls": 5603,
+      "off_peak": 10.898367,
+      "peak": 21.796734
+    },
+    "total": {
+      "input_tokens": 5779568,
+      "output_tokens": 1315711,
+      "logical_calls": 5891,
+      "off_peak": 11.042412,
+      "peak": 22.084824
+    }
+  },
+  "amem_only_120_without_judge": {
+    "input_tokens": 3131860,
+    "output_tokens": 1024334,
+    "logical_calls": 3354,
+    "off_peak": 7.229196,
+    "peak": 14.458392
+  },
+  "amem_evolve_only": {
+    "input_tokens": 2083402,
+    "output_tokens": 869032,
+    "logical_calls": 1557,
+    "off_peak": 5.55953,
+    "peak": 11.11906
+  },
+  "sensitivity_all_96": {
+    "double_output": {
+      "input_tokens": 5779568,
+      "output_tokens": 2631422,
+      "logical_calls": 5891,
+      "off_peak": 16.305256,
+      "peak": 32.610512
+    },
+    "bf16_amem_early_extrapolation": {
+      "input_tokens": 5539619.555555556,
+      "output_tokens": 1392200.222222222,
+      "logical_calls": 5891.0,
+      "off_peak": 11.10842,
+      "peak": 22.216841
+    }
+  },
+  "whole_dataset": {
+    "dialogues": 10,
+    "turns": 5882,
+    "questions_per_method": 1540,
+    "estimated": {
+      "input_tokens": 34869395.01388889,
+      "output_tokens": 5137399.833333334,
+      "logical_calls": 30496.222222222223,
+      "off_peak": 55.418994,
+      "peak": 110.837989
+    }
+  },
+  "actual_new_cost": {
+    "api_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "index_build_seconds": 0,
+    "amount_cny": 0,
+    "local_calculation_seconds": 0.027908299998671282
+  },
+  "sha256": {
+    "benchmarks/reproduction/experiments/locomo-cost-audit-20261212.json": "51f0302330522110595a5f0c155c5307dac28f23d66ecb6eeb6b3f724587405a",
+    "benchmarks/reproduction/experiments/locomo-lightmem-score-audit-20261212.json": "b800fa925766bfd65f008def00ecef49d5c5dda8fb0a40dc95c3b907ede21b54",
+    "benchmarks/reproduction/experiments/amem-locomo-integrity-20261212.json": "795b4090871fb23708e2514e8cf862e3b3153566e2ec7ee51eac8d8fbe7f40cf",
+    "benchmarks/reproduction/experiments/locomo-lightmem-4b-first-20261212.json": "60dc734b8ab3f0192eb7053b28a76f4b48d4ed12781338a92c4d03b37186982e",
+    "benchmarks/reproduction/experiments/locomo-amem-status-20261212-232944.json": "c8f39ea6664cd2ac08c23bdd16313a5bc41a7e4e8964cd2dace390cde6a53193",
+    "data/locomo/locomo10.json": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4"
+  },
+  "artifacts": {
+    "runs/locomo-deepseek-estimate-20261212/estimate.json": "096add536ca3c384d7b65902d4150a76d258159d53932578ed425aca56234626"
+  }
+}

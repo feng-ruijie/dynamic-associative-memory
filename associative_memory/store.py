@@ -456,6 +456,26 @@ class Store:
         return [json.loads(row["payload"]) for row in self.conn.execute(
             "SELECT payload FROM retrieval_events WHERE run_id=? ORDER BY sequence", (run_id,))]
 
+    def support_selections(self, run_id):
+        """Project only committed history into the ranker, never test or debug events."""
+        with self.read_snapshot():
+            run = self.get_run(run_id)
+            rows = self.conn.execute("""
+                SELECT event_id, json_extract(payload,'$.query') AS query,
+                       json_extract(payload,'$.activated_ids') AS nodes,
+                       json_extract(payload,'$.post_step') AS step
+                FROM retrieval_events WHERE run_id=?
+                    AND json_extract(payload,'$.phase')='support'
+                    AND json_extract(payload,'$.update_applied')=1
+                ORDER BY sequence
+            """, (run_id,))
+            history = [(r['event_id'], r['query'], tuple(json.loads(r['nodes'])), r['step'])
+                       for r in rows]
+            if len(history) != run['support_step'] or any(
+                    step != i for i, (_, _, _, step) in enumerate(history, 1)):
+                raise ValueError('Inconsistent support history')
+            return history
+
     def export_state(self, namespace_id, run_id=None):
         with self.read_snapshot():
             result = {"schema_version": 1, "namespace_id": namespace_id,

@@ -1,0 +1,1344 @@
+{
+  "status": "Complete descriptive audit only; no training, retrieval run or scoring",
+  "recorded": "2026-12-14T19:11:37.923194+08:00",
+  "source_commit": "0b34dc1b39ca23236f381df03de7fe20f77f8c15",
+  "versions": {
+    "hf": {
+      "repo": "THUIR/MemoryBench",
+      "revision": "3acd60a4bd35b43b408f0e6db4c5f1e88df5e96d",
+      "non_locomo_catalog": {
+        "DialSim-bigbang": {
+          "train": 66,
+          "test": 17
+        },
+        "DialSim-friends": {
+          "train": 66,
+          "test": 17
+        },
+        "DialSim-theoffice": {
+          "train": 67,
+          "test": 17
+        },
+        "HelloBench-Academic&Knowledge-QA": {
+          "train": 170,
+          "test": 43
+        },
+        "HelloBench-Academic&Knowledge-Writing": {
+          "train": 65,
+          "test": 17
+        },
+        "HelloBench-Creative&Design": {
+          "train": 181,
+          "test": 47
+        },
+        "IdeaBench": {
+          "train": 200,
+          "test": 50
+        },
+        "JRE-L": {
+          "train": 200,
+          "test": 50
+        },
+        "JuDGE": {
+          "train": 200,
+          "test": 50
+        },
+        "LexEval-Judge": {
+          "train": 200,
+          "test": 50
+        },
+        "LexEval-QA": {
+          "train": 200,
+          "test": 50
+        },
+        "LexEval-Summarization": {
+          "train": 200,
+          "test": 50
+        },
+        "LimitGen-Syn": {
+          "train": 200,
+          "test": 50
+        },
+        "NFCats": {
+          "train": 200,
+          "test": 50
+        },
+        "WritingBench-Academic&Engineering": {
+          "train": 133,
+          "test": 34
+        },
+        "WritingBench-Creative&Design": {
+          "train": 336,
+          "test": 86
+        },
+        "WritingBench-Politics&Law": {
+          "train": 160,
+          "test": 41
+        },
+        "WritingPrompts": {
+          "train": 200,
+          "test": 50
+        }
+      },
+      "dialsim": {
+        "DialSim-bigbang": {
+          "train": 66,
+          "test": 17,
+          "train_bodies": 44,
+          "test_bodies": 16,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 12,
+          "repeated_normalized_body": 12,
+          "train_same_body": 15,
+          "train_duplicate": 18,
+          "train_filtered": 33,
+          "test_new_body_rows": 5,
+          "test_new_bodies": 5,
+          "sessions": 805,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 482,
+                "repeated": 125,
+                "at_least_three": 42,
+                "maximum": 6
+              },
+              "filtered": {
+                "unique": 318,
+                "repeated": 10,
+                "at_least_three": 2,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 234,
+                "repeated": 5,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "filtered_positive_n": 24,
+              "first_round_actions": {
+                "none": 60,
+                "dislike": 1,
+                "like": 5
+              },
+              "train_rounds": {
+                "1": 47,
+                "3": 16,
+                "2": 3
+              },
+              "max_logged_first_input_characters": 2138
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 461,
+                "repeated": 108,
+                "at_least_three": 41,
+                "maximum": 12
+              },
+              "filtered": {
+                "unique": 275,
+                "repeated": 29,
+                "at_least_three": 13,
+                "maximum": 8
+              },
+              "positive_filtered": {
+                "unique": 202,
+                "repeated": 16,
+                "at_least_three": 8,
+                "maximum": 5
+              },
+              "filtered_positive_n": 23,
+              "first_round_actions": {
+                "none": 61,
+                "like": 5
+              },
+              "train_rounds": {
+                "3": 14,
+                "1": 45,
+                "2": 7
+              },
+              "max_logged_first_input_characters": 2449
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 469,
+                "repeated": 124,
+                "at_least_three": 42,
+                "maximum": 9
+              },
+              "filtered": {
+                "unique": 311,
+                "repeated": 16,
+                "at_least_three": 3,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 271,
+                "repeated": 16,
+                "at_least_three": 3,
+                "maximum": 3
+              },
+              "filtered_positive_n": 29,
+              "first_round_actions": {
+                "none": 61,
+                "like": 5
+              },
+              "train_rounds": {
+                "1": 56,
+                "2": 3,
+                "3": 7
+              },
+              "max_logged_first_input_characters": 2427
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 442,
+                "repeated": 140,
+                "at_least_three": 58,
+                "maximum": 8
+              },
+              "filtered": {
+                "unique": 312,
+                "repeated": 17,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 193,
+                "repeated": 6,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "filtered_positive_n": 20,
+              "first_round_actions": {
+                "none": 61,
+                "like": 5
+              },
+              "train_rounds": {
+                "1": 39,
+                "3": 23,
+                "2": 4
+              },
+              "max_logged_first_input_characters": 33250
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 304,
+                "repeated": 104,
+                "at_least_three": 57,
+                "maximum": 33
+              },
+              "filtered": {
+                "unique": 215,
+                "repeated": 44,
+                "at_least_three": 26,
+                "maximum": 13
+              },
+              "positive_filtered": {
+                "unique": 152,
+                "repeated": 28,
+                "at_least_three": 11,
+                "maximum": 9
+              },
+              "filtered_positive_n": 21,
+              "first_round_actions": {
+                "none": 61,
+                "like": 5
+              },
+              "train_rounds": {
+                "1": 44,
+                "3": 20,
+                "2": 2
+              },
+              "max_logged_first_input_characters": 19068
+            }
+          }
+        },
+        "DialSim-friends": {
+          "train": 66,
+          "test": 17,
+          "train_bodies": 53,
+          "test_bodies": 17,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 2,
+          "repeated_normalized_body": 2,
+          "train_same_body": 3,
+          "train_duplicate": 12,
+          "train_filtered": 51,
+          "test_new_body_rows": 15,
+          "test_new_bodies": 15,
+          "sessions": 788,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 576,
+                "repeated": 75,
+                "at_least_three": 6,
+                "maximum": 4
+              },
+              "filtered": {
+                "unique": 487,
+                "repeated": 22,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 270,
+                "repeated": 0,
+                "at_least_three": 0,
+                "maximum": 1
+              },
+              "filtered_positive_n": 27,
+              "first_round_actions": {
+                "like": 1,
+                "none": 64,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 38,
+                "2": 7,
+                "3": 21
+              },
+              "max_logged_first_input_characters": 2232
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 560,
+                "repeated": 65,
+                "at_least_three": 19,
+                "maximum": 7
+              },
+              "filtered": {
+                "unique": 470,
+                "repeated": 27,
+                "at_least_three": 6,
+                "maximum": 7
+              },
+              "positive_filtered": {
+                "unique": 327,
+                "repeated": 16,
+                "at_least_three": 4,
+                "maximum": 5
+              },
+              "filtered_positive_n": 35,
+              "first_round_actions": {
+                "none": 60,
+                "like": 6
+              },
+              "train_rounds": {
+                "1": 47,
+                "2": 5,
+                "3": 14
+              },
+              "max_logged_first_input_characters": 4656
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 484,
+                "repeated": 101,
+                "at_least_three": 42,
+                "maximum": 10
+              },
+              "filtered": {
+                "unique": 437,
+                "repeated": 52,
+                "at_least_three": 12,
+                "maximum": 9
+              },
+              "positive_filtered": {
+                "unique": 348,
+                "repeated": 30,
+                "at_least_three": 5,
+                "maximum": 9
+              },
+              "filtered_positive_n": 39,
+              "first_round_actions": {
+                "none": 66
+              },
+              "train_rounds": {
+                "1": 51,
+                "2": 7,
+                "3": 8
+              },
+              "max_logged_first_input_characters": 2143
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 507,
+                "repeated": 110,
+                "at_least_three": 27,
+                "maximum": 7
+              },
+              "filtered": {
+                "unique": 457,
+                "repeated": 41,
+                "at_least_three": 10,
+                "maximum": 4
+              },
+              "positive_filtered": {
+                "unique": 374,
+                "repeated": 32,
+                "at_least_three": 4,
+                "maximum": 3
+              },
+              "filtered_positive_n": 41,
+              "first_round_actions": {
+                "none": 62,
+                "like": 4
+              },
+              "train_rounds": {
+                "1": 51,
+                "3": 10,
+                "2": 5
+              },
+              "max_logged_first_input_characters": 27665
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 441,
+                "repeated": 121,
+                "at_least_three": 48,
+                "maximum": 15
+              },
+              "filtered": {
+                "unique": 401,
+                "repeated": 64,
+                "at_least_three": 27,
+                "maximum": 13
+              },
+              "positive_filtered": {
+                "unique": 308,
+                "repeated": 47,
+                "at_least_three": 15,
+                "maximum": 9
+              },
+              "filtered_positive_n": 38,
+              "first_round_actions": {
+                "none": 58,
+                "like": 7,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "2": 8,
+                "1": 50,
+                "3": 8
+              },
+              "max_logged_first_input_characters": 29889
+            }
+          }
+        },
+        "DialSim-theoffice": {
+          "train": 67,
+          "test": 17,
+          "train_bodies": 39,
+          "test_bodies": 15,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 12,
+          "repeated_normalized_body": 12,
+          "train_same_body": 19,
+          "train_duplicate": 20,
+          "train_filtered": 28,
+          "test_new_body_rows": 5,
+          "test_new_bodies": 4,
+          "sessions": 2347,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 492,
+                "repeated": 154,
+                "at_least_three": 18,
+                "maximum": 4
+              },
+              "filtered": {
+                "unique": 280,
+                "repeated": 0,
+                "at_least_three": 0,
+                "maximum": 1
+              },
+              "positive_filtered": {
+                "unique": 230,
+                "repeated": 0,
+                "at_least_three": 0,
+                "maximum": 1
+              },
+              "filtered_positive_n": 23,
+              "first_round_actions": {
+                "none": 60,
+                "like": 6,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 51,
+                "3": 12,
+                "2": 4
+              },
+              "max_logged_first_input_characters": 2252
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 453,
+                "repeated": 103,
+                "at_least_three": 42,
+                "maximum": 25
+              },
+              "filtered": {
+                "unique": 232,
+                "repeated": 21,
+                "at_least_three": 11,
+                "maximum": 11
+              },
+              "positive_filtered": {
+                "unique": 159,
+                "repeated": 15,
+                "at_least_three": 7,
+                "maximum": 7
+              },
+              "filtered_positive_n": 19,
+              "first_round_actions": {
+                "like": 5,
+                "none": 61,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 48,
+                "3": 14,
+                "2": 5
+              },
+              "max_logged_first_input_characters": 2545
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 428,
+                "repeated": 149,
+                "at_least_three": 52,
+                "maximum": 8
+              },
+              "filtered": {
+                "unique": 260,
+                "repeated": 16,
+                "at_least_three": 3,
+                "maximum": 4
+              },
+              "positive_filtered": {
+                "unique": 244,
+                "repeated": 12,
+                "at_least_three": 3,
+                "maximum": 4
+              },
+              "filtered_positive_n": 26,
+              "first_round_actions": {
+                "none": 65,
+                "like": 2
+              },
+              "train_rounds": {
+                "1": 60,
+                "3": 4,
+                "2": 3
+              },
+              "max_logged_first_input_characters": 2904
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 440,
+                "repeated": 189,
+                "at_least_three": 35,
+                "maximum": 4
+              },
+              "filtered": {
+                "unique": 271,
+                "repeated": 8,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 216,
+                "repeated": 4,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "filtered_positive_n": 22,
+              "first_round_actions": {
+                "none": 57,
+                "like": 9,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 53,
+                "3": 11,
+                "2": 3
+              },
+              "max_logged_first_input_characters": 9264
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 286,
+                "repeated": 123,
+                "at_least_three": 67,
+                "maximum": 37
+              },
+              "filtered": {
+                "unique": 183,
+                "repeated": 38,
+                "at_least_three": 14,
+                "maximum": 15
+              },
+              "positive_filtered": {
+                "unique": 128,
+                "repeated": 23,
+                "at_least_three": 12,
+                "maximum": 10
+              },
+              "filtered_positive_n": 18,
+              "first_round_actions": {
+                "none": 63,
+                "like": 4
+              },
+              "train_rounds": {
+                "1": 51,
+                "3": 13,
+                "2": 3
+              },
+              "max_logged_first_input_characters": 11749
+            }
+          }
+        }
+      },
+      "totals": {
+        "train": 199,
+        "test": 51,
+        "train_bodies": 136,
+        "test_bodies": 48,
+        "repeated_full_prompt": 0,
+        "repeated_exact_body": 26,
+        "repeated_normalized_body": 26,
+        "train_same_body": 37,
+        "train_duplicate": 50,
+        "train_filtered": 112,
+        "test_new_body_rows": 25,
+        "test_new_bodies": 24,
+        "sessions": 3940
+      }
+    },
+    "full": {
+      "repo": "THUIR/MemoryBench-Full",
+      "revision": "ff445ac92148b04d6ba15f16a267239838de1ee8",
+      "non_locomo_catalog": {
+        "DialSim-bigbang": {
+          "train": 239,
+          "test": 61
+        },
+        "DialSim-friends": {
+          "train": 239,
+          "test": 61
+        },
+        "DialSim-theoffice": {
+          "train": 240,
+          "test": 60
+        },
+        "HelloBench-Academic&Knowledge-QA": {
+          "train": 170,
+          "test": 43
+        },
+        "HelloBench-Academic&Knowledge-Writing": {
+          "train": 65,
+          "test": 17
+        },
+        "HelloBench-Creative&Design": {
+          "train": 181,
+          "test": 47
+        },
+        "IdeaBench": {
+          "train": 1900,
+          "test": 474
+        },
+        "JRE-L": {
+          "train": 800,
+          "test": 200
+        },
+        "JuDGE": {
+          "train": 2004,
+          "test": 501
+        },
+        "LexEval-Judge": {
+          "train": 800,
+          "test": 200
+        },
+        "LexEval-QA": {
+          "train": 400,
+          "test": 100
+        },
+        "LexEval-Summarization": {
+          "train": 800,
+          "test": 200
+        },
+        "LimitGen-Syn": {
+          "train": 800,
+          "test": 200
+        },
+        "NFCats": {
+          "train": 1918,
+          "test": 479
+        },
+        "WritingBench-Academic&Engineering": {
+          "train": 133,
+          "test": 34
+        },
+        "WritingBench-Creative&Design": {
+          "train": 336,
+          "test": 86
+        },
+        "WritingBench-Politics&Law": {
+          "train": 160,
+          "test": 41
+        },
+        "WritingPrompts": {
+          "train": 1600,
+          "test": 400
+        }
+      },
+      "dialsim": {
+        "DialSim-bigbang": {
+          "train": 239,
+          "test": 61,
+          "train_bodies": 66,
+          "test_bodies": 42,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 57,
+          "repeated_normalized_body": 57,
+          "train_same_body": 157,
+          "train_duplicate": 55,
+          "train_filtered": 27,
+          "test_new_body_rows": 4,
+          "test_new_bodies": 3,
+          "sessions": 805,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 949,
+                "repeated": 527,
+                "at_least_three": 323,
+                "maximum": 21
+              },
+              "filtered": {
+                "unique": 263,
+                "repeated": 7,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "positive_filtered": {
+                "unique": 168,
+                "repeated": 2,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "filtered_positive_n": 17,
+              "first_round_actions": {
+                "none": 221,
+                "dislike": 1,
+                "like": 17
+              },
+              "train_rounds": {
+                "1": 163,
+                "3": 61,
+                "2": 15
+              },
+              "max_logged_first_input_characters": 2143
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1146,
+                "repeated": 386,
+                "at_least_three": 224,
+                "maximum": 46
+              },
+              "filtered": {
+                "unique": 232,
+                "repeated": 21,
+                "at_least_three": 8,
+                "maximum": 8
+              },
+              "positive_filtered": {
+                "unique": 182,
+                "repeated": 11,
+                "at_least_three": 4,
+                "maximum": 5
+              },
+              "filtered_positive_n": 20,
+              "first_round_actions": {
+                "none": 221,
+                "like": 18
+              },
+              "train_rounds": {
+                "3": 48,
+                "1": 164,
+                "2": 27
+              },
+              "max_logged_first_input_characters": 2449
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 978,
+                "repeated": 498,
+                "at_least_three": 296,
+                "maximum": 28
+              },
+              "filtered": {
+                "unique": 261,
+                "repeated": 9,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "positive_filtered": {
+                "unique": 241,
+                "repeated": 9,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "filtered_positive_n": 25,
+              "first_round_actions": {
+                "none": 216,
+                "like": 21,
+                "dislike": 2
+              },
+              "train_rounds": {
+                "1": 195,
+                "2": 13,
+                "3": 31
+              },
+              "max_logged_first_input_characters": 2428
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 748,
+                "repeated": 534,
+                "at_least_three": 344,
+                "maximum": 26
+              },
+              "filtered": {
+                "unique": 259,
+                "repeated": 10,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 164,
+                "repeated": 5,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "filtered_positive_n": 17,
+              "first_round_actions": {
+                "none": 222,
+                "like": 16,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 158,
+                "3": 61,
+                "2": 20
+              },
+              "max_logged_first_input_characters": 33253
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 608,
+                "repeated": 320,
+                "at_least_three": 203,
+                "maximum": 113
+              },
+              "filtered": {
+                "unique": 182,
+                "repeated": 41,
+                "at_least_three": 17,
+                "maximum": 12
+              },
+              "positive_filtered": {
+                "unique": 154,
+                "repeated": 29,
+                "at_least_three": 12,
+                "maximum": 9
+              },
+              "filtered_positive_n": 21,
+              "first_round_actions": {
+                "none": 221,
+                "like": 16,
+                "dislike": 2
+              },
+              "train_rounds": {
+                "1": 163,
+                "3": 56,
+                "2": 20
+              },
+              "max_logged_first_input_characters": 25491
+            }
+          }
+        },
+        "DialSim-friends": {
+          "train": 239,
+          "test": 61,
+          "train_bodies": 160,
+          "test_bodies": 57,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 35,
+          "repeated_normalized_body": 35,
+          "train_same_body": 50,
+          "train_duplicate": 62,
+          "train_filtered": 127,
+          "test_new_body_rows": 26,
+          "test_new_bodies": 24,
+          "sessions": 788,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1857,
+                "repeated": 344,
+                "at_least_three": 121,
+                "maximum": 11
+              },
+              "filtered": {
+                "unique": 1181,
+                "repeated": 68,
+                "at_least_three": 14,
+                "maximum": 7
+              },
+              "positive_filtered": {
+                "unique": 788,
+                "repeated": 35,
+                "at_least_three": 5,
+                "maximum": 5
+              },
+              "filtered_positive_n": 83,
+              "first_round_actions": {
+                "like": 21,
+                "none": 216,
+                "dislike": 2
+              },
+              "train_rounds": {
+                "1": 169,
+                "2": 19,
+                "3": 51
+              },
+              "max_logged_first_input_characters": 2232
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1774,
+                "repeated": 319,
+                "at_least_three": 113,
+                "maximum": 23
+              },
+              "filtered": {
+                "unique": 1111,
+                "repeated": 82,
+                "at_least_three": 28,
+                "maximum": 16
+              },
+              "positive_filtered": {
+                "unique": 818,
+                "repeated": 54,
+                "at_least_three": 19,
+                "maximum": 12
+              },
+              "filtered_positive_n": 92,
+              "first_round_actions": {
+                "none": 222,
+                "like": 17
+              },
+              "train_rounds": {
+                "1": 185,
+                "2": 16,
+                "3": 38
+              },
+              "max_logged_first_input_characters": 4656
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1278,
+                "repeated": 443,
+                "at_least_three": 204,
+                "maximum": 33
+              },
+              "filtered": {
+                "unique": 902,
+                "repeated": 180,
+                "at_least_three": 76,
+                "maximum": 18
+              },
+              "positive_filtered": {
+                "unique": 748,
+                "repeated": 128,
+                "at_least_three": 56,
+                "maximum": 17
+              },
+              "filtered_positive_n": 101,
+              "first_round_actions": {
+                "none": 226,
+                "like": 13
+              },
+              "train_rounds": {
+                "1": 185,
+                "2": 33,
+                "3": 21
+              },
+              "max_logged_first_input_characters": 2386
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 1447,
+                "repeated": 481,
+                "at_least_three": 213,
+                "maximum": 15
+              },
+              "filtered": {
+                "unique": 1038,
+                "repeated": 142,
+                "at_least_three": 49,
+                "maximum": 9
+              },
+              "positive_filtered": {
+                "unique": 833,
+                "repeated": 96,
+                "at_least_three": 35,
+                "maximum": 7
+              },
+              "filtered_positive_n": 98,
+              "first_round_actions": {
+                "none": 230,
+                "like": 8,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 180,
+                "3": 42,
+                "2": 17
+              },
+              "max_logged_first_input_characters": 30156
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 1238,
+                "repeated": 425,
+                "at_least_three": 227,
+                "maximum": 26
+              },
+              "filtered": {
+                "unique": 901,
+                "repeated": 194,
+                "at_least_three": 81,
+                "maximum": 14
+              },
+              "positive_filtered": {
+                "unique": 696,
+                "repeated": 128,
+                "at_least_three": 48,
+                "maximum": 9
+              },
+              "filtered_positive_n": 92,
+              "first_round_actions": {
+                "none": 218,
+                "like": 20,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "2": 24,
+                "1": 181,
+                "3": 34
+              },
+              "max_logged_first_input_characters": 29889
+            }
+          }
+        },
+        "DialSim-theoffice": {
+          "train": 240,
+          "test": 60,
+          "train_bodies": 59,
+          "test_bodies": 37,
+          "repeated_full_prompt": 0,
+          "repeated_exact_body": 60,
+          "repeated_normalized_body": 60,
+          "train_same_body": 173,
+          "train_duplicate": 45,
+          "train_filtered": 22,
+          "test_new_body_rows": 0,
+          "test_new_bodies": 0,
+          "sessions": 2347,
+          "channels": {
+            "embedder": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1000,
+                "repeated": 547,
+                "at_least_three": 346,
+                "maximum": 10
+              },
+              "filtered": {
+                "unique": 216,
+                "repeated": 4,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "positive_filtered": {
+                "unique": 186,
+                "repeated": 4,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "filtered_positive_n": 19,
+              "first_round_actions": {
+                "none": 222,
+                "like": 15,
+                "dislike": 3
+              },
+              "train_rounds": {
+                "1": 169,
+                "3": 55,
+                "2": 16
+              },
+              "max_logged_first_input_characters": 2252
+            },
+            "bm25": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 1029,
+                "repeated": 426,
+                "at_least_three": 243,
+                "maximum": 82
+              },
+              "filtered": {
+                "unique": 195,
+                "repeated": 15,
+                "at_least_three": 3,
+                "maximum": 8
+              },
+              "positive_filtered": {
+                "unique": 119,
+                "repeated": 9,
+                "at_least_three": 2,
+                "maximum": 3
+              },
+              "filtered_positive_n": 13,
+              "first_round_actions": {
+                "like": 15,
+                "none": 222,
+                "dislike": 3
+              },
+              "train_rounds": {
+                "1": 171,
+                "3": 53,
+                "2": 16
+              },
+              "max_logged_first_input_characters": 2588
+            },
+            "a_mem": {
+              "unit": "turn",
+              "all_training": {
+                "unique": 859,
+                "repeated": 461,
+                "at_least_three": 316,
+                "maximum": 27
+              },
+              "filtered": {
+                "unique": 195,
+                "repeated": 19,
+                "at_least_three": 5,
+                "maximum": 4
+              },
+              "positive_filtered": {
+                "unique": 178,
+                "repeated": 16,
+                "at_least_three": 5,
+                "maximum": 4
+              },
+              "filtered_positive_n": 20,
+              "first_round_actions": {
+                "none": 225,
+                "like": 15
+              },
+              "train_rounds": {
+                "1": 198,
+                "3": 24,
+                "2": 18
+              },
+              "max_logged_first_input_characters": 2904
+            },
+            "embedder_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 778,
+                "repeated": 553,
+                "at_least_three": 390,
+                "maximum": 17
+              },
+              "filtered": {
+                "unique": 212,
+                "repeated": 7,
+                "at_least_three": 1,
+                "maximum": 3
+              },
+              "positive_filtered": {
+                "unique": 149,
+                "repeated": 1,
+                "at_least_three": 0,
+                "maximum": 2
+              },
+              "filtered_positive_n": 15,
+              "first_round_actions": {
+                "none": 212,
+                "like": 27,
+                "dislike": 1
+              },
+              "train_rounds": {
+                "1": 187,
+                "3": 45,
+                "2": 8
+              },
+              "max_logged_first_input_characters": 9264
+            },
+            "bm25_dialog": {
+              "unit": "session",
+              "all_training": {
+                "unique": 608,
+                "repeated": 337,
+                "at_least_three": 239,
+                "maximum": 137
+              },
+              "filtered": {
+                "unique": 159,
+                "repeated": 31,
+                "at_least_three": 14,
+                "maximum": 8
+              },
+              "positive_filtered": {
+                "unique": 123,
+                "repeated": 27,
+                "at_least_three": 12,
+                "maximum": 6
+              },
+              "filtered_positive_n": 17,
+              "first_round_actions": {
+                "none": 222,
+                "like": 18
+              },
+              "train_rounds": {
+                "1": 171,
+                "3": 54,
+                "2": 15
+              },
+              "max_logged_first_input_characters": 11751
+            }
+          }
+        }
+      },
+      "totals": {
+        "train": 718,
+        "test": 182,
+        "train_bodies": 285,
+        "test_bodies": 136,
+        "repeated_full_prompt": 0,
+        "repeated_exact_body": 152,
+        "repeated_normalized_body": 152,
+        "train_same_body": 380,
+        "train_duplicate": 162,
+        "train_filtered": 176,
+        "test_new_body_rows": 30,
+        "test_new_bodies": 27,
+        "sessions": 3940
+      }
+    }
+  },
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "pyarrow": "24.0.0",
+  "script_sha256": "777a7889550ba4823e07d0740a3baa130ece2a010cb610dbd7cd33c1115ac78c",
+  "verification_note": "Initial offline comparison compared tuples to JSON lists. Export explicit lists; all 13 existing artifacts were re-checked without changes.",
+  "rule": "Within each show, split the prompt at the last [Question] then [Answer]. Keep the original dates inside the question body. Exclude training rows matching any test body after NFKC, case folding and word tokenization. Keep the first remaining train row per normalized body in Arrow order. Do not edit test prompts or remove tests. Versions are alternatives, never pooled.",
+  "unit": "For each training row use only the first user message of one published method. Count each unordered pair of its five different shown items once, within show, version and method. Repeated means at least two rows. Filtered counts require distinct question bodies. Positive means first simulated satisfaction=9 for that published action, not a label for individual edges.",
+  "limitations": [
+    "Official time contexts can differ for the same question text. No semantic deduplication. No gold source pairs in the DialSim info schema. Exposure does not establish usefulness.",
+    "Some public test trace formats and structural repetition counts were inspected during research. The manifest generator reads test IDs and prompts only. Never feed test dialogs, feedback or answer metadata to training or prediction. Proposed filtered cohort is a custom ablation.",
+    "Other 15 tasks are catalog-level counts only. Full uses txt corpora, current loader expects jsonl."
+  ],
+  "costs": {
+    "answers": 0,
+    "retrieval_calls": 0,
+    "new_model_input_tokens": 0,
+    "new_model_output_tokens": 0,
+    "model_api_yuan": 0,
+    "graph_builds": 0,
+    "audit_seconds": 0.707303199999842
+  },
+  "sources": {
+    "runs/memorybench-study-20261214/metadata.json": "b07a7f02d8cb7333d02bf75a70c3a054022958b739b91e812262e7d5b8993eed",
+    "runs/memorybench-study-20261214/sizes-hf.json": "52e771a2a6519d76fba92d15e098398934ed6b3b7bb71cda7b9fe3f8e8e124f6",
+    "runs/memorybench-study-20261214/hf/corpus/DialSim-bigbang.jsonl": "cccf6488c8c518d1f48707176103c956b9b88a60cc8f13de516f92835e6db881",
+    "runs/memorybench-study-20261214/hf/corpus/DialSim-friends.jsonl": "0499a353900a9cc3ce3bf01726a679443e12faa7c6a0873ba2d68e820b637f5e",
+    "runs/memorybench-study-20261214/hf/corpus/DialSim-theoffice.jsonl": "96857f239d48c01155778a77edfb5f1ba8e33cce27e1ed1f12ac0b7653cf4f81",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-bigbang/test/data-00000-of-00001.arrow": "29a6b48e0fa813158b6803b4a88ca657086ff0db170db95b9fbb5014a1b24f2e",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-bigbang/train/data-00000-of-00001.arrow": "92f47dc0ec6dfac733c1d469217309962c0bd458edc7e5d52ce46ba7e64dae50",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-friends/test/data-00000-of-00001.arrow": "4d086580969a971d3b4e2d933c761179e5112beaa26199b3ab32cb888a2402ac",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-friends/train/data-00000-of-00001.arrow": "e4e34a3a33bc5711c3b0bfb9e08cf084cf9755fe0e402540632f1aa824562446",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-theoffice/test/data-00000-of-00001.arrow": "eaafa9ac0fb4d26fbbb55d2dcd92dc2884cf3e3b5480aa3c003e51f5265dd023",
+    "runs/memorybench-study-20261214/hf/dataset/DialSim-theoffice/train/data-00000-of-00001.arrow": "e3b63dfd1e0ab3cb8db703c356c45921eb73720d866693057d895b6ffd6d7019",
+    "runs/memorybench-study-20261214/meta-full.json": "1771aa979a5273de4bbfbfcf803bbfd1c43e3f16b256bba3dff7e4c8496b9036",
+    "runs/memorybench-study-20261214/sizes-full.json": "fca462b3350f34761e5e557495fc09ea8a28a524a32427da9e2bef1c677fa24b",
+    "runs/memorybench-study-20261214/full/corpus/DialSim-bigbang.txt": "24f918f2da803e3ceaeef4786a3cbb1978dbf778498e3cbcd92f2af2438713d0",
+    "runs/memorybench-study-20261214/full/corpus/DialSim-friends.txt": "e195360e52f3443f5b9aa8cc53421ff30c3e4088436547c69a7c798db9ab8bb2",
+    "runs/memorybench-study-20261214/full/corpus/DialSim-theoffice.txt": "bcf6dc0ef27a3161630e3a3a03f9f1ae247a4cd54b3b176a8315593edf678a54",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-bigbang/test/data-00000-of-00001.arrow": "5f077c0941e6eecb47db12ee4269bc1cec39e8af7d95312bbeda6eddf958960d",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-bigbang/train/data-00000-of-00001.arrow": "4bc53c8e292b76f6f4d3c8534e30deff6eb4586dbf4bae12edd6acc81d5ebee3",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-friends/test/data-00000-of-00001.arrow": "bb032ec49e92fdaf16b6d7aa954088f91bfcb0cb2698adfb3d975e0bdba36d3b",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-friends/train/data-00000-of-00001.arrow": "2e0c4a7992549ac9801cd55a0bb77967bfe87343610ceb5ec752b514ed0b688b",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-theoffice/test/data-00000-of-00001.arrow": "c15510f0c4fcb3654a32dee22a18008056ef8720bd264fe69c69646ccd90241a",
+    "runs/memorybench-study-20261214/full/dataset/DialSim-theoffice/train/data-00000-of-00001.arrow": "60e0443ed40ba276acd838715f26b7669aa221d8528098e4748e5a58eb5c5516",
+    "runs/memorybench-study-20261214/tree.json": "e3f0510ae4c6a221715d31073da36b118e90abc51c537912d7f23144bea360d4",
+    "runs/memorybench-study-20261214/github/stepwise_off-policy.py": "e189f515274c1a49ac0049a5c28a1ae0b1362c4487a7c4405c6f6e61abc57089",
+    "runs/memorybench-study-20261214/github/off-policy.py": "fed698cbd581db1c945582c99564c549d65c21cf70dd12d27bd1c10259ac7111",
+    "runs/memorybench-study-20261214/github/src/on-policy.py": "b11c675ea96039275b63f97bb52a8d8b86954b1a39e0a7ef447ae34a210ccf60",
+    "runs/memorybench-study-20261214/github/src/dataset/DialSim.py": "8c38eb3a8f4e942d8dcdabc5fdaeb14cf9349547ca5d55452e94ef15c79d1c8f",
+    "runs/memorybench-study-20261214/github/src/dataset/utils.py": "f958f68f3342369f836354498e1baaedf38b67cf8ef2c2816cb7ba45e80b93e5",
+    "runs/memorybench-study-20261214/github/src/memory_systems.py": "9a6f76f50e251f71d175c7806987d53bb8430eedafc622f738ba67efeff6d6bf",
+    "runs/memorybench-study-20261214/github/src/solver/base.py": "15e68dfb6499506a0ab6b50bd93f7cc5d504b6ec58086017afd9f5bfcfe71378",
+    "runs/memorybench-study-20261214/github/src/dataset/LexEval.py": "94c5be749b53d8560742f8d26334d0c878cc75ade8d1c4251015fd973e5cbc6f",
+    "runs/memorybench-study-20261214/github/README.md": "4d0b809d64e13d9d3030622e89c376ba378579c6382ffdff2b19bdc9b35ea672",
+    "runs/memorybench-study-20261214/github/configs/datasets/domain.json": "393ffb02292d1dfa5920df9965f97142f2293a1888a43734b72e8c7f99f99c4c"
+  },
+  "artifacts": {
+    "runs/memorybench-study-20261214/hf-DialSim-bigbang-filtered-training-traces.json": "34e310e26c5d1291f21433a4f9a8200e9df909a3c72dfa7f5c403ac2d75ff045",
+    "runs/memorybench-study-20261214/hf-DialSim-bigbang-test-prompts-only.json": "a429fcb30fd7db359f127c8e8dcbbb075a5bd00fe5f03db9e249cd855151af81",
+    "runs/memorybench-study-20261214/hf-DialSim-friends-filtered-training-traces.json": "097776e2b179687530a5a4b4f10baab7f22ea60382a014afab3a3e049378abda",
+    "runs/memorybench-study-20261214/hf-DialSim-friends-test-prompts-only.json": "46da3787966ed53a474e4f4027c9e4a4b5780b709e39b50b7132b91c3223414f",
+    "runs/memorybench-study-20261214/hf-DialSim-theoffice-filtered-training-traces.json": "2f12bd5657102d2855e3965799b7d9dd62e27aa1a5e380968d43403810cb5168",
+    "runs/memorybench-study-20261214/hf-DialSim-theoffice-test-prompts-only.json": "52f591989aaa03583ea2e476db48f733d94658ef0efd005bee310e2a286a4a8a",
+    "runs/memorybench-study-20261214/full-DialSim-bigbang-filtered-training-traces.json": "8edf58dceff8d4043171527c5a201332200bb193a899ed2d606651de53058cf9",
+    "runs/memorybench-study-20261214/full-DialSim-bigbang-test-prompts-only.json": "6dde22b89c44b42c73a0fd921470455d0c6221d393a65b417e179f40fa4bbe66",
+    "runs/memorybench-study-20261214/full-DialSim-friends-filtered-training-traces.json": "617416031fb5e09f071a153aae2d93c79aea8fa538b25ed38d3a5397df7e5f11",
+    "runs/memorybench-study-20261214/full-DialSim-friends-test-prompts-only.json": "d7883d9c22516c60d8711e0b1598b5c4c82e8c9a4d9e0fce3ee9cabfcd5590d4",
+    "runs/memorybench-study-20261214/full-DialSim-theoffice-filtered-training-traces.json": "d76eb6d761ed50b20272b31665690e4118379a5806d2c87d7fe995b96727f8e6",
+    "runs/memorybench-study-20261214/full-DialSim-theoffice-test-prompts-only.json": "4f6608e0d31f45dcc195f448f802f5f512dba462fe62d03000e0049cd3bcb2e1",
+    "runs/memorybench-study-20261214/dialsim-disjoint.json": "66976c91cf61f4619aa2a0e3812c7259ec1ddbb13c5cbe7691cf1d1ba3aff27c"
+  }
+}

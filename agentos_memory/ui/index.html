@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>AgentOS · 记忆回放台</title>
+<link rel="icon" href="data:,">
+<style><!-- main.css --></style>
+</head>
+<body>
+<header><div class="wrap topline">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#124b42"/><path d="M9 23C9 15 18 23 24 10M10 10C17 10 13 23 24 23" stroke="#e2f5e1" stroke-width="1.8" fill="none"/><g fill="#e2f5e1"><circle cx="9" cy="23" r="3"/><circle cx="10" cy="10" r="3"/><circle cx="24" cy="23" r="3"/></g><circle cx="24" cy="10" r="3.5" fill="#ffbd77"/></svg>
+  AgentOS <span class="ver">V1</span><span class="divider"></span><span class="sub">记忆回放台</span></div>
+  <div class="row"><span id="mode" class="mode"></span><button type="button" id="help">使用说明</button></div>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div><div class="overline">ASSOCIATIVE MEMORY &nbsp; / &nbsp; <span id="num">01</span></div>
+    <h1 id="title">同一句话，能接上哪项工作？</h1>
+    <p id="subtitle"></p></div>
+    <nav id="nav" aria-label="回放场景"></nav>
+  </section>
+  <section class="control" aria-label="历史位置">
+    <div class="clock"><span class="date" id="date"></span><span>回到这一天</span></div>
+    <div id="steps"></div>
+    <button id="reset" class="iconbutton" title="重置当前场景">重置</button>
+  </section>
+  <div id="error" role="alert" hidden></div>
+  <div class="grid">
+    <section class="panel history">
+      <div class="panelhead"><h2>历史记录</h2><span class="count" id="count"></span></div>
+      <div id="legend"></div><div id="feed" tabindex="0" aria-label="从近到远的记录"></div>
+    </section>
+    <section class="middle">
+      <div class="panel prompt">
+        <div class="panelhead"><h2 id="querytitle">当前请求</h2><div class="tag" id="tags"></div></div>
+        <form id="form">
+          <div id="query"></div>
+          <div id="examples"></div>
+        </form>
+        <button id="reverse" type="button" aria-pressed="false">交换历史配对</button>
+        <span id="changed"></span>
+      </div>
+      <article id="result" aria-live="polite"></article>
+    </section>
+    <section class="panel explain">
+      <div class="panelhead"><h2 id="evidenceTitle">候选支持度</h2><button id="inspect">查看 JSON</button></div>
+      <div id="ranking"></div>
+      <div id="basis"></div>
+      <div id="methods"></div>
+    </section>
+  </div>
+  <footer><span>演示用虚构工作记录 · 本地词项匹配 · 仅预览，不执行任务</span><span>AGENTOS &nbsp; / &nbsp; 01.00</span></footer>
+</main>
+<dialog id="modal"><form method="dialog" class="panelhead"><h2 id="modalTitle"></h2><button aria-label="关闭" value="close">关闭 ×</button></form><div id="body"></div></dialog>
+<script id="config" type="application/json"><!-- data --></script>
+<script><!-- main.js --></script>
+</body>
+</html>

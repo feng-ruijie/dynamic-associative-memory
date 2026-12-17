@@ -1,0 +1,1648 @@
+{
+  "recorded_at": "2026-12-12T18:34:15.336683+08:00",
+  "status": "complete offline paired-input audit. Original-loader rerun stopped on the first different request. No new answers.",
+  "question": "Did the LoCoMo project wrapper change A-MEM behavior, and how reliable is the local baseline?",
+  "protocol": {
+    "start": "2026-12-12T18:28:34.562817+08:00",
+    "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "cohorts": {
+      "conv-26": {
+        "run": "official_pilot_40",
+        "profile": 0,
+        "indices": [
+          1,
+          2,
+          3,
+          17,
+          19,
+          23,
+          26,
+          28,
+          30,
+          38,
+          42,
+          46,
+          50,
+          55,
+          58,
+          59,
+          60,
+          61,
+          63,
+          64,
+          67,
+          69,
+          75,
+          80,
+          82,
+          85,
+          97,
+          98,
+          118,
+          123,
+          146,
+          149,
+          152,
+          155,
+          160,
+          162,
+          172,
+          176,
+          186,
+          197
+        ]
+      },
+      "conv-42": {
+        "run": "official_replication_42",
+        "profile": 3,
+        "indices": [
+          3,
+          4,
+          10,
+          11,
+          12,
+          14,
+          18,
+          24,
+          31,
+          36,
+          40,
+          45,
+          49,
+          52,
+          59,
+          60,
+          65,
+          67,
+          68,
+          73,
+          79,
+          83,
+          84,
+          87,
+          116,
+          135,
+          143,
+          154,
+          164,
+          165,
+          176,
+          184,
+          212,
+          213,
+          216,
+          230,
+          234,
+          236,
+          239,
+          248
+        ]
+      },
+      "conv-49": {
+        "run": "official_replication_49",
+        "profile": 8,
+        "indices": [
+          2,
+          3,
+          9,
+          19,
+          21,
+          24,
+          27,
+          29,
+          31,
+          35,
+          37,
+          38,
+          41,
+          43,
+          46,
+          47,
+          49,
+          57,
+          60,
+          63,
+          65,
+          72,
+          75,
+          82,
+          100,
+          111,
+          118,
+          130,
+          133,
+          138,
+          149,
+          150,
+          159,
+          162,
+          169,
+          172,
+          178,
+          181,
+          184,
+          187
+        ]
+      }
+    },
+    "commit": "f9a173dec325d84fcc97e7828775c7b241c33466",
+    "files": {
+      "load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c"
+    },
+    "script": "c6b2851e80d050f962923ab649bf01f654689513a3b4383f62666d14424e1cf1",
+    "model": {
+      "ollama_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "quantization": "Q4_K_M",
+      "weight_blob_sha256": "a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "tokenizer_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    "encoder": {
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "model_safetensors_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "device": "cpu"
+    },
+    "settings": {
+      "backend": "ollama",
+      "k": 10,
+      "seed": 42,
+      "refresh_index": false,
+      "legacy_c5_reference": false,
+      "temperature_c5": 0.5,
+      "temperature": 0.7,
+      "context": 16384,
+      "max_output": 2048,
+      "thinking": false
+    },
+    "scope": "Original evaluate_dataset, F1, memory construction, ranking, question expansion, and prompt logic. Adapt author loader output to frozen paired turn text. Filter original sample and QA indices. Windows-safe log and cache directory name. Original MiniLM weights recompute on CPU. Local text transport returns only exact-key receipts. Downloads and expensive auxiliary metrics disabled. No new language model decoding."
+  },
+  "original_source": "data/locomo/locomo10.json",
+  "replay_sources": "runs/amem-integrity-20261212/paired/upstream",
+  "historical_sources": "runs/amem-integrity-20261212/audit/input_sha256.json",
+  "qualifications": [
+    "The historical driver loaded the author memory code and advancedMemAgent class. Project turn normalization, sampling, transport and F1-only reporting were local.",
+    "The paired audit runs test_advanced.evaluate_dataset with immutable source files, an in-process filter for original sample and QA indices, project turn text, Windows-safe cache names, offline MiniLM and response lookup by exact request key. Nonessential metrics are disabled.",
+    "Agreement tests requests and scoring under the same responses. It cannot test fresh stochastic decoding or the counterfactual with the unmodified loader. This is a local subset, not the paper protocol.",
+    "Only 3 conversations. Retrieval variants are exploratory, with frozen edges. No significance claim and no answer score inferred from recall."
+  ],
+  "attempts": [
+    {
+      "folder": "runs/amem-integrity-20261212/replay",
+      "timing": {
+        "start": "2026-12-12T18:24:18.750542+08:00",
+        "end": "2026-12-12T18:24:40.445414+08:00",
+        "seconds": 21.69489089999979,
+        "matched": 0
+      },
+      "error": "Windows error 267, colon in model-specific cache directory. No requests."
+    },
+    {
+      "folder": "runs/amem-integrity-20261212/attempt2",
+      "timing": {
+        "start": "2026-12-12T18:27:10.340926+08:00",
+        "end": "2026-12-12T18:27:31.460689+08:00",
+        "seconds": 21.119785800000045,
+        "matched": 8
+      },
+      "error": "Stock turn format diverges at D1:5. Read-only transport stopped without using an unmatched receipt.",
+      "difference": {
+        "ns": "conv-26",
+        "idx": 4,
+        "phase": "analyze",
+        "expected": "6209b78a2570fb6c09440ff125c20371271ec5b07a8a5566ee37579b0e581f8d",
+        "actual": "56114f362b53ae45834f55c8634f151d6dc7dd58ae4c78a1d5b403cc726262c0"
+      }
+    },
+    {
+      "folder": "runs/amem-integrity-20261212/paired",
+      "timing": {
+        "start": "2026-12-12T18:28:34.562817+08:00",
+        "end": "2026-12-12T18:30:37.263022+08:00",
+        "seconds": 122.70022629999994,
+        "matched": 3354
+      },
+      "result": "Paired turn texts, original F1, 3354 exact keys, 120 identical predictions and per-question scores, 120 full contexts verified.",
+      "failures": {
+        "invalid_link": 3
+      },
+      "parse_errors": 0
+    },
+    {
+      "folder": "runs/amem-integrity-20261212/audit",
+      "timing": {
+        "start": "2026-12-12T18:31:21.762584+08:00",
+        "end": "2026-12-12T18:32:19.634426+08:00",
+        "seconds": 57.8718259000002,
+        "torch": "2.10.0+cu130",
+        "numpy": "2.3.3",
+        "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+        "device": "cpu",
+        "threads": 2
+      },
+      "result": "Index and prompt checks, exploratory retrieval and source coverage, completed."
+    }
+  ],
+  "workload": {
+    "historical_local_qwen": {
+      "build": {
+        "n": 3114,
+        "input_tokens": 2530448,
+        "output_tokens": 1020858,
+        "old_request_seconds": 14018.4,
+        "old_cached": 0
+      },
+      "qa": {
+        "n": 240,
+        "input_tokens": 601412,
+        "output_tokens": 3476,
+        "old_request_seconds": 228.404,
+        "old_cached": 0
+      },
+      "analyze": {
+        "n": 1557,
+        "input_tokens": 447046,
+        "output_tokens": 151826,
+        "old_request_seconds": 2389.335,
+        "old_cached": 0
+      },
+      "evolve": {
+        "n": 1557,
+        "input_tokens": 2083402,
+        "output_tokens": 869032,
+        "old_request_seconds": 11629.065,
+        "old_cached": 0
+      },
+      "query": {
+        "n": 120,
+        "input_tokens": 11989,
+        "output_tokens": 2051,
+        "old_request_seconds": 42.099,
+        "old_cached": 0
+      },
+      "answer": {
+        "n": 120,
+        "input_tokens": 589423,
+        "output_tokens": 1425,
+        "old_request_seconds": 186.305,
+        "old_cached": 0
+      }
+    },
+    "unit": "Original request-seconds summed without indexing, CPU overhead or waiting. Logical token counts from original responses, verified against inference logs.",
+    "new_text_requests": 0,
+    "new_input_tokens": 0,
+    "new_output_tokens": 0,
+    "new_remote_calls": 0,
+    "local_compute": "CPU MiniLM. Regenerated original embeddings and rank order, encoded alternate retrieval inputs. No paid calls."
+  },
+  "metric_notes": {
+    "answers": "A-MEM utils.score_prediction token-set F1 x 100, 96 answerable, 120 with corrected C5. Output 0 can reflect tokenization.",
+    "coverage": "91 non-adversarial questions with non-empty valid evidence IDs. Mean per-question annotated ID recall x 100. Two empty, three malformed annotations excluded. Does not measure all valid evidence.",
+    "notes": "mismatch counts active neighbor updates with at least one unexpected list length. Short and long can overlap. stale compares stored search text with latest values in its original document format. Context edits are not inherently erroneous.",
+    "inputs": "243 image captions moved from the start to the end and relabeled. 84 caption strings also appended without img_url. The same transformed dialogue was used for all project arms.",
+    "expanded": "MiniLM cosine top 10 plus their fixed historical outgoing links, no deduplication. Duplicate occurrences are counted within question by turn ID. Direct top 10 shown separately. Better, tie, worse compare with replay_keywords under the corresponding expansion mode.",
+    "variants": "keywords uses original generated keywords and question uses the natural question. replay uses historical index, sync_final only re-embeds stale rows, initial restores first metadata before evolution, raw encodes paired content only, raw_upstream encodes stock text only. None reconstructs a different evolution history or yields new F1.",
+    "support": "Groups condition on observed recall and are descriptive. These groups can have different difficulty and different membership for each arm."
+  },
+  "notes": {
+    "n": 1557,
+    "evolve": 1555,
+    "update": 492,
+    "mismatch": 58,
+    "too_short": 46,
+    "too_long": 13,
+    "updated_slots_skipped": 82,
+    "context_changed": 660,
+    "context_repeated": 108,
+    "metadata_empty": 0,
+    "stale": 77,
+    "caption": {
+      "none": 1230,
+      "moved": 243,
+      "added": 84
+    },
+    "links": 3021
+  },
+  "questions": {
+    "questions": 120,
+    "valid": 91,
+    "occurrences": 3501,
+    "duplicates": 831,
+    "duplicate_pct": 23.736075,
+    "with_duplicates": 120,
+    "unresolved_lines": 13,
+    "source_set_diff": 5,
+    "archived_recall_changes": 0,
+    "changed_caption_gold": 44,
+    "added_caption_gold": 6,
+    "author_f1_by_support": {
+      "none": {
+        "n": 42,
+        "f1": 5.092593,
+        "mean_tokens": 4528.9,
+        "zero_f1": 35,
+        "perfect_f1": 0
+      },
+      "partial": {
+        "n": 18,
+        "f1": 19.810106,
+        "mean_tokens": 4953.22,
+        "zero_f1": 8,
+        "perfect_f1": 0
+      },
+      "full": {
+        "n": 31,
+        "f1": 40.198393,
+        "mean_tokens": 4790.23,
+        "zero_f1": 11,
+        "perfect_f1": 5
+      }
+    },
+    "archived_recall": {
+      "author": 41.767042,
+      "shared_reader": 70.681224,
+      "ours": 79.042862
+    },
+    "expanded": {
+      "replay_keywords": {
+        "n": 91,
+        "mean_pct": 41.767042,
+        "complete": 31,
+        "miss_all": 42,
+        "better": 0,
+        "tie": 91,
+        "worse": 0
+      },
+      "sync_final_keywords": {
+        "n": 91,
+        "mean_pct": 40.118691,
+        "complete": 30,
+        "miss_all": 44,
+        "better": 0,
+        "tie": 89,
+        "worse": 2
+      },
+      "initial_keywords": {
+        "n": 91,
+        "mean_pct": 44.084725,
+        "complete": 34,
+        "miss_all": 42,
+        "better": 11,
+        "tie": 73,
+        "worse": 7
+      },
+      "raw_keywords": {
+        "n": 91,
+        "mean_pct": 34.76238,
+        "complete": 26,
+        "miss_all": 50,
+        "better": 6,
+        "tie": 70,
+        "worse": 15
+      },
+      "raw_upstream_keywords": {
+        "n": 91,
+        "mean_pct": 32.930879,
+        "complete": 26,
+        "miss_all": 53,
+        "better": 5,
+        "tie": 69,
+        "worse": 17
+      },
+      "replay_question": {
+        "n": 91,
+        "mean_pct": 43.014604,
+        "complete": 32,
+        "miss_all": 42,
+        "better": 9,
+        "tie": 73,
+        "worse": 9
+      },
+      "sync_final_question": {
+        "n": 91,
+        "mean_pct": 42.465154,
+        "complete": 31,
+        "miss_all": 42,
+        "better": 9,
+        "tie": 72,
+        "worse": 10
+      },
+      "initial_question": {
+        "n": 91,
+        "mean_pct": 45.818943,
+        "complete": 36,
+        "miss_all": 42,
+        "better": 14,
+        "tie": 66,
+        "worse": 11
+      },
+      "raw_question": {
+        "n": 91,
+        "mean_pct": 31.083678,
+        "complete": 21,
+        "miss_all": 52,
+        "better": 11,
+        "tie": 58,
+        "worse": 22
+      },
+      "raw_upstream_question": {
+        "n": 91,
+        "mean_pct": 32.182579,
+        "complete": 22,
+        "miss_all": 51,
+        "better": 10,
+        "tie": 60,
+        "worse": 21
+      }
+    },
+    "direct_top10": {
+      "replay_keywords": {
+        "n": 91,
+        "mean_pct": 34.239094,
+        "complete": 25,
+        "miss_all": 50,
+        "better": 0,
+        "tie": 91,
+        "worse": 0
+      },
+      "sync_final_keywords": {
+        "n": 91,
+        "mean_pct": 33.140193,
+        "complete": 24,
+        "miss_all": 51,
+        "better": 0,
+        "tie": 90,
+        "worse": 1
+      },
+      "initial_keywords": {
+        "n": 91,
+        "mean_pct": 35.154845,
+        "complete": 28,
+        "miss_all": 52,
+        "better": 9,
+        "tie": 75,
+        "worse": 7
+      },
+      "raw_keywords": {
+        "n": 91,
+        "mean_pct": 25.860806,
+        "complete": 21,
+        "miss_all": 63,
+        "better": 4,
+        "tie": 71,
+        "worse": 16
+      },
+      "raw_upstream_keywords": {
+        "n": 91,
+        "mean_pct": 24.212454,
+        "complete": 19,
+        "miss_all": 64,
+        "better": 4,
+        "tie": 70,
+        "worse": 17
+      },
+      "replay_question": {
+        "n": 91,
+        "mean_pct": 37.619048,
+        "complete": 28,
+        "miss_all": 48,
+        "better": 9,
+        "tie": 77,
+        "worse": 5
+      },
+      "sync_final_question": {
+        "n": 91,
+        "mean_pct": 37.069597,
+        "complete": 27,
+        "miss_all": 48,
+        "better": 9,
+        "tie": 76,
+        "worse": 6
+      },
+      "initial_question": {
+        "n": 91,
+        "mean_pct": 40.889587,
+        "complete": 32,
+        "miss_all": 46,
+        "better": 15,
+        "tie": 67,
+        "worse": 9
+      },
+      "raw_question": {
+        "n": 91,
+        "mean_pct": 24.918891,
+        "complete": 19,
+        "miss_all": 62,
+        "better": 9,
+        "tie": 61,
+        "worse": 21
+      },
+      "raw_upstream_question": {
+        "n": 91,
+        "mean_pct": 26.174778,
+        "complete": 20,
+        "miss_all": 61,
+        "better": 9,
+        "tie": 62,
+        "worse": 20
+      }
+    },
+    "answerable": {
+      "author": {
+        "n": 96,
+        "f1": 19.78536,
+        "mean_tokens": 4765.42,
+        "zero_f1": 55,
+        "perfect_f1": 5
+      },
+      "shared_reader": {
+        "n": 96,
+        "f1": 31.002859,
+        "mean_tokens": 2319.64,
+        "zero_f1": 44,
+        "perfect_f1": 11
+      },
+      "ours": {
+        "n": 96,
+        "f1": 42.210182,
+        "mean_tokens": 1987.34,
+        "zero_f1": 29,
+        "perfect_f1": 17
+      }
+    },
+    "all": {
+      "author": {
+        "n": 120,
+        "f1": 24.494955,
+        "mean_tokens": 4834.43,
+        "zero_f1": 68,
+        "perfect_f1": 15
+      },
+      "shared_reader": {
+        "n": 120,
+        "f1": 34.802288,
+        "mean_tokens": 2333.53,
+        "zero_f1": 56,
+        "perfect_f1": 23
+      },
+      "ours": {
+        "n": 120,
+        "f1": 41.601479,
+        "mean_tokens": 1987.73,
+        "zero_f1": 43,
+        "perfect_f1": 26
+      }
+    }
+  },
+  "by_dialogue": {
+    "conv-26": {
+      "notes": {
+        "n": 419,
+        "evolve": 419,
+        "update": 112,
+        "mismatch": 20,
+        "too_short": 15,
+        "too_long": 5,
+        "updated_slots_skipped": 19,
+        "context_changed": 165,
+        "context_repeated": 22,
+        "metadata_empty": 0,
+        "stale": 22,
+        "caption": {
+          "none": 303,
+          "moved": 77,
+          "added": 39
+        },
+        "links": 903
+      },
+      "questions": {
+        "questions": 40,
+        "valid": 30,
+        "occurrences": 1207,
+        "duplicates": 277,
+        "duplicate_pct": 22.949461,
+        "with_duplicates": 40,
+        "unresolved_lines": 0,
+        "source_set_diff": 0,
+        "archived_recall_changes": 0,
+        "changed_caption_gold": 13,
+        "added_caption_gold": 3,
+        "author_f1_by_support": {
+          "none": {
+            "n": 15,
+            "f1": 3.888889,
+            "mean_tokens": 5079.2,
+            "zero_f1": 13,
+            "perfect_f1": 0
+          },
+          "partial": {
+            "n": 4,
+            "f1": 19.404762,
+            "mean_tokens": 4818.75,
+            "zero_f1": 1,
+            "perfect_f1": 0
+          },
+          "full": {
+            "n": 11,
+            "f1": 27.645688,
+            "mean_tokens": 5371.91,
+            "zero_f1": 6,
+            "perfect_f1": 1
+          }
+        },
+        "archived_recall": {
+          "author": 42.222222,
+          "shared_reader": 73.888889,
+          "ours": 67.777778
+        },
+        "expanded": {
+          "replay_keywords": {
+            "n": 30,
+            "mean_pct": 42.222222,
+            "complete": 11,
+            "miss_all": 15,
+            "better": 0,
+            "tie": 30,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 30,
+            "mean_pct": 42.222222,
+            "complete": 11,
+            "miss_all": 15,
+            "better": 0,
+            "tie": 30,
+            "worse": 0
+          },
+          "initial_keywords": {
+            "n": 30,
+            "mean_pct": 45.0,
+            "complete": 12,
+            "miss_all": 15,
+            "better": 3,
+            "tie": 26,
+            "worse": 1
+          },
+          "raw_keywords": {
+            "n": 30,
+            "mean_pct": 36.111111,
+            "complete": 9,
+            "miss_all": 17,
+            "better": 2,
+            "tie": 24,
+            "worse": 4
+          },
+          "raw_upstream_keywords": {
+            "n": 30,
+            "mean_pct": 39.444444,
+            "complete": 11,
+            "miss_all": 17,
+            "better": 2,
+            "tie": 25,
+            "worse": 3
+          },
+          "replay_question": {
+            "n": 30,
+            "mean_pct": 47.222222,
+            "complete": 13,
+            "miss_all": 14,
+            "better": 2,
+            "tie": 27,
+            "worse": 1
+          },
+          "sync_final_question": {
+            "n": 30,
+            "mean_pct": 47.222222,
+            "complete": 13,
+            "miss_all": 14,
+            "better": 2,
+            "tie": 27,
+            "worse": 1
+          },
+          "initial_question": {
+            "n": 30,
+            "mean_pct": 51.111111,
+            "complete": 14,
+            "miss_all": 13,
+            "better": 5,
+            "tie": 24,
+            "worse": 1
+          },
+          "raw_question": {
+            "n": 30,
+            "mean_pct": 34.444444,
+            "complete": 8,
+            "miss_all": 17,
+            "better": 5,
+            "tie": 19,
+            "worse": 6
+          },
+          "raw_upstream_question": {
+            "n": 30,
+            "mean_pct": 37.777778,
+            "complete": 9,
+            "miss_all": 16,
+            "better": 4,
+            "tie": 21,
+            "worse": 5
+          }
+        },
+        "direct_top10": {
+          "replay_keywords": {
+            "n": 30,
+            "mean_pct": 38.888889,
+            "complete": 10,
+            "miss_all": 16,
+            "better": 0,
+            "tie": 30,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 30,
+            "mean_pct": 38.888889,
+            "complete": 10,
+            "miss_all": 16,
+            "better": 0,
+            "tie": 30,
+            "worse": 0
+          },
+          "initial_keywords": {
+            "n": 30,
+            "mean_pct": 40.555556,
+            "complete": 11,
+            "miss_all": 16,
+            "better": 2,
+            "tie": 27,
+            "worse": 1
+          },
+          "raw_keywords": {
+            "n": 30,
+            "mean_pct": 30.0,
+            "complete": 8,
+            "miss_all": 20,
+            "better": 1,
+            "tie": 24,
+            "worse": 5
+          },
+          "raw_upstream_keywords": {
+            "n": 30,
+            "mean_pct": 31.666667,
+            "complete": 8,
+            "miss_all": 19,
+            "better": 1,
+            "tie": 25,
+            "worse": 4
+          },
+          "replay_question": {
+            "n": 30,
+            "mean_pct": 42.222222,
+            "complete": 11,
+            "miss_all": 15,
+            "better": 1,
+            "tie": 29,
+            "worse": 0
+          },
+          "sync_final_question": {
+            "n": 30,
+            "mean_pct": 42.222222,
+            "complete": 11,
+            "miss_all": 15,
+            "better": 1,
+            "tie": 29,
+            "worse": 0
+          },
+          "initial_question": {
+            "n": 30,
+            "mean_pct": 45.555556,
+            "complete": 12,
+            "miss_all": 14,
+            "better": 3,
+            "tie": 26,
+            "worse": 1
+          },
+          "raw_question": {
+            "n": 30,
+            "mean_pct": 28.333333,
+            "complete": 7,
+            "miss_all": 20,
+            "better": 2,
+            "tie": 22,
+            "worse": 6
+          },
+          "raw_upstream_question": {
+            "n": 30,
+            "mean_pct": 31.666667,
+            "complete": 8,
+            "miss_all": 19,
+            "better": 2,
+            "tie": 23,
+            "worse": 5
+          }
+        },
+        "answerable": {
+          "author": {
+            "n": 32,
+            "f1": 15.001717,
+            "mean_tokens": 5199.94,
+            "zero_f1": 21,
+            "perfect_f1": 1
+          },
+          "shared_reader": {
+            "n": 32,
+            "f1": 33.632288,
+            "mean_tokens": 2438.34,
+            "zero_f1": 14,
+            "perfect_f1": 5
+          },
+          "ours": {
+            "n": 32,
+            "f1": 33.757937,
+            "mean_tokens": 1987.25,
+            "zero_f1": 15,
+            "perfect_f1": 5
+          }
+        },
+        "all": {
+          "author": {
+            "n": 40,
+            "f1": 15.501374,
+            "mean_tokens": 5233.05,
+            "zero_f1": 27,
+            "perfect_f1": 2
+          },
+          "shared_reader": {
+            "n": 40,
+            "f1": 31.90583,
+            "mean_tokens": 2443.18,
+            "zero_f1": 20,
+            "perfect_f1": 7
+          },
+          "ours": {
+            "n": 40,
+            "f1": 30.506349,
+            "mean_tokens": 1987.45,
+            "zero_f1": 21,
+            "perfect_f1": 6
+          }
+        }
+      }
+    },
+    "conv-42": {
+      "notes": {
+        "n": 629,
+        "evolve": 628,
+        "update": 185,
+        "mismatch": 25,
+        "too_short": 20,
+        "too_long": 5,
+        "updated_slots_skipped": 41,
+        "context_changed": 240,
+        "context_repeated": 50,
+        "metadata_empty": 0,
+        "stale": 40,
+        "caption": {
+          "none": 510,
+          "moved": 80,
+          "added": 39
+        },
+        "links": 1107
+      },
+      "questions": {
+        "questions": 40,
+        "valid": 32,
+        "occurrences": 1099,
+        "duplicates": 291,
+        "duplicate_pct": 26.478617,
+        "with_duplicates": 40,
+        "unresolved_lines": 9,
+        "source_set_diff": 3,
+        "archived_recall_changes": 0,
+        "changed_caption_gold": 15,
+        "added_caption_gold": 3,
+        "author_f1_by_support": {
+          "none": {
+            "n": 17,
+            "f1": 6.895425,
+            "mean_tokens": 4034.18,
+            "zero_f1": 14,
+            "perfect_f1": 0
+          },
+          "partial": {
+            "n": 6,
+            "f1": 16.742081,
+            "mean_tokens": 4020.33,
+            "zero_f1": 4,
+            "perfect_f1": 0
+          },
+          "full": {
+            "n": 9,
+            "f1": 45.227513,
+            "mean_tokens": 4309.22,
+            "zero_f1": 1,
+            "perfect_f1": 2
+          }
+        },
+        "archived_recall": {
+          "author": 35.989583,
+          "shared_reader": 68.958333,
+          "ours": 87.291667
+        },
+        "expanded": {
+          "replay_keywords": {
+            "n": 32,
+            "mean_pct": 35.989583,
+            "complete": 9,
+            "miss_all": 17,
+            "better": 0,
+            "tie": 32,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 32,
+            "mean_pct": 31.302083,
+            "complete": 8,
+            "miss_all": 19,
+            "better": 0,
+            "tie": 30,
+            "worse": 2
+          },
+          "initial_keywords": {
+            "n": 32,
+            "mean_pct": 41.302083,
+            "complete": 11,
+            "miss_all": 16,
+            "better": 5,
+            "tie": 25,
+            "worse": 2
+          },
+          "raw_keywords": {
+            "n": 32,
+            "mean_pct": 29.895833,
+            "complete": 8,
+            "miss_all": 20,
+            "better": 3,
+            "tie": 23,
+            "worse": 6
+          },
+          "raw_upstream_keywords": {
+            "n": 32,
+            "mean_pct": 29.895833,
+            "complete": 8,
+            "miss_all": 20,
+            "better": 3,
+            "tie": 23,
+            "worse": 6
+          },
+          "replay_question": {
+            "n": 32,
+            "mean_pct": 39.895833,
+            "complete": 10,
+            "miss_all": 17,
+            "better": 5,
+            "tie": 23,
+            "worse": 4
+          },
+          "sync_final_question": {
+            "n": 32,
+            "mean_pct": 38.333333,
+            "complete": 9,
+            "miss_all": 17,
+            "better": 5,
+            "tie": 22,
+            "worse": 5
+          },
+          "initial_question": {
+            "n": 32,
+            "mean_pct": 39.375,
+            "complete": 11,
+            "miss_all": 18,
+            "better": 5,
+            "tie": 21,
+            "worse": 6
+          },
+          "raw_question": {
+            "n": 32,
+            "mean_pct": 31.041667,
+            "complete": 8,
+            "miss_all": 20,
+            "better": 4,
+            "tie": 22,
+            "worse": 6
+          },
+          "raw_upstream_question": {
+            "n": 32,
+            "mean_pct": 31.041667,
+            "complete": 8,
+            "miss_all": 20,
+            "better": 4,
+            "tie": 22,
+            "worse": 6
+          }
+        },
+        "direct_top10": {
+          "replay_keywords": {
+            "n": 32,
+            "mean_pct": 26.770833,
+            "complete": 7,
+            "miss_all": 21,
+            "better": 0,
+            "tie": 32,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 32,
+            "mean_pct": 23.645833,
+            "complete": 6,
+            "miss_all": 22,
+            "better": 0,
+            "tie": 31,
+            "worse": 1
+          },
+          "initial_keywords": {
+            "n": 32,
+            "mean_pct": 30.416667,
+            "complete": 9,
+            "miss_all": 21,
+            "better": 3,
+            "tie": 27,
+            "worse": 2
+          },
+          "raw_keywords": {
+            "n": 32,
+            "mean_pct": 20.416667,
+            "complete": 6,
+            "miss_all": 24,
+            "better": 2,
+            "tie": 25,
+            "worse": 5
+          },
+          "raw_upstream_keywords": {
+            "n": 32,
+            "mean_pct": 17.291667,
+            "complete": 5,
+            "miss_all": 25,
+            "better": 2,
+            "tie": 24,
+            "worse": 6
+          },
+          "replay_question": {
+            "n": 32,
+            "mean_pct": 34.583333,
+            "complete": 9,
+            "miss_all": 19,
+            "better": 5,
+            "tie": 25,
+            "worse": 2
+          },
+          "sync_final_question": {
+            "n": 32,
+            "mean_pct": 33.020833,
+            "complete": 8,
+            "miss_all": 19,
+            "better": 5,
+            "tie": 24,
+            "worse": 3
+          },
+          "initial_question": {
+            "n": 32,
+            "mean_pct": 38.75,
+            "complete": 11,
+            "miss_all": 18,
+            "better": 7,
+            "tie": 21,
+            "worse": 4
+          },
+          "raw_question": {
+            "n": 32,
+            "mean_pct": 22.5,
+            "complete": 7,
+            "miss_all": 24,
+            "better": 3,
+            "tie": 23,
+            "worse": 6
+          },
+          "raw_upstream_question": {
+            "n": 32,
+            "mean_pct": 22.5,
+            "complete": 7,
+            "miss_all": 24,
+            "better": 3,
+            "tie": 23,
+            "worse": 6
+          }
+        },
+        "answerable": {
+          "author": {
+            "n": 32,
+            "f1": 19.522573,
+            "mean_tokens": 4108.94,
+            "zero_f1": 19,
+            "perfect_f1": 2
+          },
+          "shared_reader": {
+            "n": 32,
+            "f1": 29.104281,
+            "mean_tokens": 2192.97,
+            "zero_f1": 15,
+            "perfect_f1": 4
+          },
+          "ours": {
+            "n": 32,
+            "f1": 42.001463,
+            "mean_tokens": 1989.5,
+            "zero_f1": 8,
+            "perfect_f1": 6
+          }
+        },
+        "all": {
+          "author": {
+            "n": 40,
+            "f1": 28.118058,
+            "mean_tokens": 4221.07,
+            "zero_f1": 22,
+            "perfect_f1": 7
+          },
+          "shared_reader": {
+            "n": 40,
+            "f1": 35.783425,
+            "mean_tokens": 2218.78,
+            "zero_f1": 18,
+            "perfect_f1": 9
+          },
+          "ours": {
+            "n": 40,
+            "f1": 46.10117,
+            "mean_tokens": 1989.17,
+            "zero_f1": 11,
+            "perfect_f1": 11
+          }
+        }
+      }
+    },
+    "conv-49": {
+      "notes": {
+        "n": 509,
+        "evolve": 508,
+        "update": 195,
+        "mismatch": 13,
+        "too_short": 11,
+        "too_long": 3,
+        "updated_slots_skipped": 22,
+        "context_changed": 255,
+        "context_repeated": 36,
+        "metadata_empty": 0,
+        "stale": 15,
+        "caption": {
+          "none": 417,
+          "added": 6,
+          "moved": 86
+        },
+        "links": 1011
+      },
+      "questions": {
+        "questions": 40,
+        "valid": 29,
+        "occurrences": 1195,
+        "duplicates": 263,
+        "duplicate_pct": 22.008368,
+        "with_duplicates": 40,
+        "unresolved_lines": 4,
+        "source_set_diff": 2,
+        "archived_recall_changes": 0,
+        "changed_caption_gold": 16,
+        "added_caption_gold": 0,
+        "author_f1_by_support": {
+          "none": {
+            "n": 10,
+            "f1": 3.833333,
+            "mean_tokens": 4544.5,
+            "zero_f1": 8,
+            "perfect_f1": 0
+          },
+          "partial": {
+            "n": 8,
+            "f1": 22.313797,
+            "mean_tokens": 5720.12,
+            "zero_f1": 3,
+            "perfect_f1": 0
+          },
+          "full": {
+            "n": 11,
+            "f1": 48.636364,
+            "mean_tokens": 4602.09,
+            "zero_f1": 4,
+            "perfect_f1": 2
+          }
+        },
+        "archived_recall": {
+          "author": 47.671294,
+          "shared_reader": 69.264069,
+          "ours": 81.594268
+        },
+        "expanded": {
+          "replay_keywords": {
+            "n": 29,
+            "mean_pct": 47.671294,
+            "complete": 11,
+            "miss_all": 10,
+            "better": 0,
+            "tie": 29,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 29,
+            "mean_pct": 47.671294,
+            "complete": 11,
+            "miss_all": 10,
+            "better": 0,
+            "tie": 29,
+            "worse": 0
+          },
+          "initial_keywords": {
+            "n": 29,
+            "mean_pct": 46.208389,
+            "complete": 11,
+            "miss_all": 11,
+            "better": 3,
+            "tie": 22,
+            "worse": 4
+          },
+          "raw_keywords": {
+            "n": 29,
+            "mean_pct": 38.737125,
+            "complete": 9,
+            "miss_all": 13,
+            "better": 1,
+            "tie": 23,
+            "worse": 5
+          },
+          "raw_upstream_keywords": {
+            "n": 29,
+            "mean_pct": 29.541723,
+            "complete": 7,
+            "miss_all": 16,
+            "better": 0,
+            "tie": 21,
+            "worse": 8
+          },
+          "replay_question": {
+            "n": 29,
+            "mean_pct": 42.103299,
+            "complete": 9,
+            "miss_all": 11,
+            "better": 2,
+            "tie": 23,
+            "worse": 4
+          },
+          "sync_final_question": {
+            "n": 29,
+            "mean_pct": 42.103299,
+            "complete": 9,
+            "miss_all": 11,
+            "better": 2,
+            "tie": 23,
+            "worse": 4
+          },
+          "initial_question": {
+            "n": 29,
+            "mean_pct": 47.454844,
+            "complete": 11,
+            "miss_all": 11,
+            "better": 4,
+            "tie": 21,
+            "worse": 4
+          },
+          "raw_question": {
+            "n": 29,
+            "mean_pct": 27.653381,
+            "complete": 5,
+            "miss_all": 15,
+            "better": 2,
+            "tie": 17,
+            "worse": 10
+          },
+          "raw_upstream_question": {
+            "n": 29,
+            "mean_pct": 27.653381,
+            "complete": 5,
+            "miss_all": 15,
+            "better": 2,
+            "tie": 17,
+            "worse": 10
+          }
+        },
+        "direct_top10": {
+          "replay_keywords": {
+            "n": 29,
+            "mean_pct": 37.669801,
+            "complete": 8,
+            "miss_all": 13,
+            "better": 0,
+            "tie": 29,
+            "worse": 0
+          },
+          "sync_final_keywords": {
+            "n": 29,
+            "mean_pct": 37.669801,
+            "complete": 8,
+            "miss_all": 13,
+            "better": 0,
+            "tie": 29,
+            "worse": 0
+          },
+          "initial_keywords": {
+            "n": 29,
+            "mean_pct": 34.796238,
+            "complete": 8,
+            "miss_all": 15,
+            "better": 4,
+            "tie": 21,
+            "worse": 4
+          },
+          "raw_keywords": {
+            "n": 29,
+            "mean_pct": 27.586207,
+            "complete": 7,
+            "miss_all": 19,
+            "better": 1,
+            "tie": 22,
+            "worse": 6
+          },
+          "raw_upstream_keywords": {
+            "n": 29,
+            "mean_pct": 24.137931,
+            "complete": 6,
+            "miss_all": 20,
+            "better": 1,
+            "tie": 21,
+            "worse": 7
+          },
+          "replay_question": {
+            "n": 29,
+            "mean_pct": 36.206897,
+            "complete": 8,
+            "miss_all": 14,
+            "better": 3,
+            "tie": 23,
+            "worse": 3
+          },
+          "sync_final_question": {
+            "n": 29,
+            "mean_pct": 36.206897,
+            "complete": 8,
+            "miss_all": 14,
+            "better": 3,
+            "tie": 23,
+            "worse": 3
+          },
+          "initial_question": {
+            "n": 29,
+            "mean_pct": 38.423645,
+            "complete": 9,
+            "miss_all": 14,
+            "better": 5,
+            "tie": 20,
+            "worse": 4
+          },
+          "raw_question": {
+            "n": 29,
+            "mean_pct": 24.055829,
+            "complete": 5,
+            "miss_all": 18,
+            "better": 4,
+            "tie": 16,
+            "worse": 9
+          },
+          "raw_upstream_question": {
+            "n": 29,
+            "mean_pct": 24.54844,
+            "complete": 5,
+            "miss_all": 18,
+            "better": 4,
+            "tie": 16,
+            "worse": 9
+          }
+        },
+        "answerable": {
+          "author": {
+            "n": 32,
+            "f1": 24.831791,
+            "mean_tokens": 4987.38,
+            "zero_f1": 15,
+            "perfect_f1": 2
+          },
+          "shared_reader": {
+            "n": 32,
+            "f1": 30.272009,
+            "mean_tokens": 2327.59,
+            "zero_f1": 15,
+            "perfect_f1": 2
+          },
+          "ours": {
+            "n": 32,
+            "f1": 50.871148,
+            "mean_tokens": 1985.28,
+            "zero_f1": 6,
+            "perfect_f1": 6
+          }
+        },
+        "all": {
+          "author": {
+            "n": 40,
+            "f1": 29.865433,
+            "mean_tokens": 5049.18,
+            "zero_f1": 19,
+            "perfect_f1": 6
+          },
+          "shared_reader": {
+            "n": 40,
+            "f1": 36.717607,
+            "mean_tokens": 2338.65,
+            "zero_f1": 18,
+            "perfect_f1": 7
+          },
+          "ours": {
+            "n": 40,
+            "f1": 48.196918,
+            "mean_tokens": 1986.58,
+            "zero_f1": 11,
+            "perfect_f1": 9
+          }
+        }
+      }
+    }
+  },
+  "by_support": {
+    "author": {
+      "full": {
+        "n": 31,
+        "f1": 40.198393,
+        "mean_tokens": 4790.23,
+        "zero_f1": 11,
+        "perfect_f1": 5
+      },
+      "partial": {
+        "n": 18,
+        "f1": 19.810106,
+        "mean_tokens": 4953.22,
+        "zero_f1": 8,
+        "perfect_f1": 0
+      },
+      "none": {
+        "n": 42,
+        "f1": 5.092593,
+        "mean_tokens": 4528.9,
+        "zero_f1": 35,
+        "perfect_f1": 0
+      }
+    },
+    "ours": {
+      "full": {
+        "n": 64,
+        "f1": 56.182629,
+        "mean_tokens": 1987.44,
+        "zero_f1": 12,
+        "perfect_f1": 17
+      },
+      "partial": {
+        "n": 15,
+        "f1": 17.239057,
+        "mean_tokens": 1987.47,
+        "zero_f1": 8,
+        "perfect_f1": 0
+      },
+      "none": {
+        "n": 12,
+        "f1": 10.365942,
+        "mean_tokens": 1988.17,
+        "zero_f1": 7,
+        "perfect_f1": 0
+      }
+    },
+    "shared_reader": {
+      "full": {
+        "n": 56,
+        "f1": 44.628288,
+        "mean_tokens": 2347.3,
+        "zero_f1": 16,
+        "perfect_f1": 10
+      },
+      "partial": {
+        "n": 17,
+        "f1": 15.750916,
+        "mean_tokens": 2382.94,
+        "zero_f1": 13,
+        "perfect_f1": 1
+      },
+      "none": {
+        "n": 18,
+        "f1": 4.919753,
+        "mean_tokens": 2105.5,
+        "zero_f1": 14,
+        "perfect_f1": 0
+      }
+    }
+  },
+  "identical_full_support_subset": {
+    "author": {
+      "n": 29,
+      "f1": 40.90173,
+      "mean_tokens": 4747.31,
+      "zero_f1": 10,
+      "perfect_f1": 5
+    },
+    "shared_reader": {
+      "n": 29,
+      "f1": 44.766613,
+      "mean_tokens": 2397,
+      "zero_f1": 7,
+      "perfect_f1": 6
+    },
+    "ours": {
+      "n": 29,
+      "f1": 51.007136,
+      "mean_tokens": 1988.86,
+      "zero_f1": 7,
+      "perfect_f1": 7
+    }
+  },
+  "example": "conv-26 D1:1 greeting. First context describes a greeting. Final context describes biking and a sunset. One verified example of drift. No population error rate estimated.",
+  "project_error_review": {
+    "scope": "All 12 zero F1 answers with complete annotated support in project arm. Qualitative check by the assistant, no score corrections or independent adjudication.",
+    "groups": {
+      "expression": 4,
+      "abstention": 2,
+      "answer_mismatch": 4,
+      "questionable_reference": 2
+    },
+    "records": "runs/amem-integrity-20261212/audit/project-full-evidence-zero-f1.json"
+  },
+  "independent_aborted_memconflict": {
+    "source": "benchmarks/reproduction/experiments/memconflict-nonchange-input-cost.json",
+    "status": "stopped_by_user",
+    "invalid": 214,
+    "returned": 248,
+    "answers": 0,
+    "limit": {
+      "first_pass": 384,
+      "constrained_retry": 384
+    },
+    "included_in_locomo": false
+  },
+  "sha256": {
+    "runs/amem-integrity-20261212/analyze.py": "50505fdab9e2af0bd7ffd183ba195e75beb94e26fd8bda2b7f1e11cf3b5e6ff8",
+    "runs/amem-integrity-20261212/driver.py": "c6b2851e80d050f962923ab649bf01f654689513a3b4383f62666d14424e1cf1",
+    "runs/amem-integrity-20261212/summary.py": "4cebf9f908ed76115edd0f3c37c50bc38689f613b4f26bd188cd3d71ac9bbea1",
+    "runs/amem-integrity-20261212/attempt2.log": "e5ae80060e20f7e8dabac177ca54657a9d6083f8929d3451e9bbef453a6e409e",
+    "runs/amem-integrity-20261212/audit.log": "9e4eeac2bb923a91df8a90de9b511a8d835e5a4c4c70d4504b30fdf2c1ff7cfa",
+    "runs/amem-integrity-20261212/paired.log": "1aa0b67791cdd2c2a4de17e1c0d09129ea17dface7960af7af89c6f039e9e68a",
+    "runs/amem-integrity-20261212/replay.log": "96d91a0a13a62fecb7b8b9af4bab721fb664010294216463ea87312f37f956ba",
+    "runs/amem-integrity-20261212/paired/loader_diff.json": "c456459e78930049718bdfd4718dbc1fb0589372023433031791ac53a18081bb",
+    "runs/amem-integrity-20261212/paired/matched.json": "6cc7332f7842bfc59901c96704636a7b9b4aed659baef1ada4133976115a87d4",
+    "runs/amem-integrity-20261212/paired/protocol.json": "08cacea96c0822e2c4d22ac8a74f670d079485c1c36de08a78108a3297fb4755",
+    "runs/amem-integrity-20261212/paired/ranked.json": "88ef078f5b67d6f39d22c15316f647da805ec6e120a0014c343d23885126bf0d",
+    "runs/amem-integrity-20261212/paired/scores.json": "8ebf898af3678529e7af16be431247ae7b47b5ce9222d7022776fbff094f29d3",
+    "runs/amem-integrity-20261212/paired/timing.json": "3f69c36125d2debffa0c25700ee6974d7ed2a980a22c97f4bc6efd17f5441920",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_0.pkl": "75be0203913f867c9e3a5d9e899527373ef8944214bedee703d2539955746100",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_0.pkl.version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_3.pkl": "0dd2c89f9b7ed0d1cc1b44f9de28bc5649d7626b23a754f1e96bca12165f1aba",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_3.pkl.version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_8.pkl": "a532cd38c105943d165db50ca7c9da7d7ddf9581ab177e52263acf0137984ad1",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/memory_cache_sample_8.pkl.version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_embeddings_sample_0.npy": "934514c9f39266e830ac19c97f6813617ffd5075f162aaeb44f319c1ecf05578",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_embeddings_sample_3.npy": "b6fffb1184a61a757e0f481574a39aecc0f6ed41ccb3f47855314b775b387da7",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_embeddings_sample_8.npy": "4699b2613603bedb7aec8f4034b736dd06c124be015888483dc131499b05ddfc",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_sample_0.pkl": "62b6da539c4a250aa2c22821825f8f8841d0f3a55a61bafe8c99f3735280319f",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_sample_3.pkl": "24545551caf649eece98448c5f392a3f3d1cbcdc8958bf0fe8554bcae8c53dd7",
+    "runs/amem-integrity-20261212/paired/upstream/cached_memories_advanced_ollama_qwen3.5_4b/retriever_cache_sample_8.pkl": "7dd8a7090892cee7aaac659959182c1bfc2c24c88bdd940393ea09b5269379c7",
+    "runs/amem-integrity-20261212/paired/upstream/load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+    "runs/amem-integrity-20261212/paired/upstream/logs/eval_ours_qwen3.5_4b_ollama_ratio1.0_2026-12-12-18-28.log": "87e74b0d4104517af2551f9f4ec90da0be713566f3bbadf47558f8c479e78af5",
+    "runs/amem-integrity-20261212/paired/upstream/memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+    "runs/amem-integrity-20261212/paired/upstream/test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+    "runs/amem-integrity-20261212/paired/upstream/utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c",
+    "runs/amem-integrity-20261212/paired/upstream.log": "926ae80114d404e3fea77de19dafbcbbe185cf65cb86ef1780933ad56048ef65",
+    "runs/amem-integrity-20261212/audit/cost.json": "32609ef1a96f33e16d8ad977c58d0e5aa746376bb3a0ebf7c46b4ae1a1a2afc4",
+    "runs/amem-integrity-20261212/audit/input_sha256.json": "5bb868db4b79699b126e73512779fa4704144ebd36a519de9746e4f4f99e89fb",
+    "runs/amem-integrity-20261212/audit/notes.json": "f4d3cc8d8da777b2c5ca7b7e04943e59dc49975077ef94dac806dfa2fa361379",
+    "runs/amem-integrity-20261212/audit/project-full-evidence-zero-f1.json": "a9ca11c5e262405c0ba68aa9d9ce0118454c5864f8f3fb96e3742a7e9b99f078",
+    "runs/amem-integrity-20261212/audit/questions.json": "6b4b9365fb8cb8d4ec26be331462e1aace52a1e08c56a1a9e1b17c709b61c29a",
+    "runs/amem-integrity-20261212/audit/receipts_with_durations.json": "0e0bc9a6689eba1b1c8c363c696bb558299c9c46a96dc167d8fe2ba4592557fe",
+    "runs/amem-integrity-20261212/audit/timing.json": "484dbe79e4bc90e9eb8ca5e6e6e021c4c5e256e8674fc981bdcaff73e25ac856",
+    "runs/amem-integrity-20261212/replay/driver.py.snapshot": "27dd2788edc8320c84ae22ac08ada5053ad24e27aad3e297117591592ab93601",
+    "runs/amem-integrity-20261212/replay/matched.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "runs/amem-integrity-20261212/replay/protocol.json": "9a6f31c48fb1b5c11c9f68451ddfcfff650bc559583a26ffcfb9226132be2590",
+    "runs/amem-integrity-20261212/replay/timing.json": "9cc330ab6265622c1ba61a339abea380fbbc7cf617b0a717cd323c4cb2790f2a",
+    "runs/amem-integrity-20261212/replay/upstream.log": "952b0cc44a560e9871672c756e843ed86ebfb3c976bbce690eba18b296e7c81c",
+    "runs/amem-integrity-20261212/attempt2/driver.py.snapshot": "80f32c7d14b7680da7d51ee17459d126aa9a4065c72400935ee1a7ac15b7cade",
+    "runs/amem-integrity-20261212/attempt2/matched.json": "c7ff9642c149a51f33dbc7ffc42863042b1b8d23e9848103934728790cdf63e1",
+    "runs/amem-integrity-20261212/attempt2/mismatch.json": "2808289b5423e7a7d7c880abdfa1154ba426896b163458b9b98a94a583e932d0",
+    "runs/amem-integrity-20261212/attempt2/protocol.json": "0dfb89e2f4af0d1b30c8a1778b83694b66be94615d8f697b726fb099d8e2bf22",
+    "runs/amem-integrity-20261212/attempt2/ranked.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "runs/amem-integrity-20261212/attempt2/timing.json": "0cd5c31d3012c99e31f918ae9e2f2f096058fb86b739f4b1f0e031b57b504bff",
+    "runs/amem-integrity-20261212/attempt2/upstream.log": "9ffdd006b15cd8a789a6d2c0172eeb2f8434a075d0f7c52530bc09be0e8a1820",
+    "runs/closeout-review-20261212/audited/locomo-360.json": "2cd6cd8dae1328ac6b32eb36ffec44e65c4544d54abe61d36fe47e002cdaee37",
+    "benchmarks/reproduction/experiments/memconflict-nonchange-input-cost.json": "dfd610fef6a8f7d454cf8de3475059251397fea3d5553b7411caaec9f234fa15"
+  }
+}

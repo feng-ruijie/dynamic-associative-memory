@@ -1,0 +1,365 @@
+{
+  "status": "completed_six_prior_failures_pilot",
+  "recorded_at": "2026-12-11T08:22:58.877760+00:00",
+  "started_at": "2026-12-11T16:13:03+08:00",
+  "finished_at": "2026-12-11T16:20:36+08:00",
+  "protocol": {
+    "upstream": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "model": "Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "weights": [
+      "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    ],
+    "precision": "BF16",
+    "attention": "eager",
+    "thinking": false,
+    "do_sample": false,
+    "eos": [
+      248046,
+      248044
+    ],
+    "batch": 6,
+    "max_output": 16000,
+    "inputs_sha256": "a42e8da8e838a3b81edcbc9a5233bc2d3396382ab340f94cea829fa82a9e992c",
+    "api_calls": 0,
+    "scope": "Frozen writer inputs. Each input has its own LightMem collection. Probe terms are only used after generation."
+  },
+  "selections": "Four earlier failed inputs with identifiable target facts, plus two longest failed inputs by character count. Probes and target source IDs fixed before generation. One Qdrant collection per input; historical compression replayed.",
+  "original_writer_output_cap": 512,
+  "requests": 6,
+  "strictly_valid": 6,
+  "raw_token_counts": [
+    1521,
+    562,
+    1020,
+    1167,
+    1721,
+    1559
+  ],
+  "input_tokens": 13606,
+  "generated_tokens": 7550,
+  "reached_limit": 0,
+  "persisted_entries": 205,
+  "collections_reopened": 6,
+  "rank1_content": 6,
+  "rank1_content_and_source": 5,
+  "literal_old_prefix_unchanged": 1,
+  "notable_case": {
+    "name": "sibling",
+    "label": "Diego Rodriguez",
+    "expected_source": 4,
+    "recorded_sources": [
+      "source-3"
+    ],
+    "content_rank": 1
+  },
+  "batch_size": 6,
+  "api_calls": 0,
+  "api_cost_cny": 0,
+  "models": "Local Qwen3.5-4B BF16 and all-MiniLM-L6-v2; LightMem Qdrant write/read offline",
+  "timing_seconds": {
+    "overall": 453.0,
+    "model_load": 155.1286595351994,
+    "generation": 210.00146636739373,
+    "store_and_probe": 54.47669770941138
+  },
+  "results_by_case": [
+    {
+      "name": "major",
+      "old_reply_length_chars": 1796,
+      "exact_old_prefix": false,
+      "input_tokens": 1909,
+      "generated_tokens": 1521,
+      "persisted": 44,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": 1,
+      "expected_sources": [
+        3
+      ],
+      "target_facts": [
+        {
+          "fact": "User studied Cultural Anthropology.",
+          "attributed_source": "source-3"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User studied Cultural Anthropology.",
+          "source": "source-3"
+        },
+        {
+          "rank": 2,
+          "fact": "User believes tech tools can help manage the balancing act of social life and work.",
+          "source": "source-18"
+        },
+        {
+          "rank": 3,
+          "fact": "User is juggling bigger work deadlines.",
+          "source": "source-13"
+        }
+      ]
+    },
+    {
+      "name": "university",
+      "old_reply_length_chars": 1648,
+      "exact_old_prefix": true,
+      "input_tokens": 2015,
+      "generated_tokens": 562,
+      "persisted": 17,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": 1,
+      "expected_sources": [
+        2
+      ],
+      "target_facts": [
+        {
+          "fact": "User used to have time for proper breakfast when they were a student at the University of Amsterdam.",
+          "attributed_source": "source-2"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User used to have time for proper breakfast when they were a student at the University of Amsterdam.",
+          "source": "source-2"
+        },
+        {
+          "rank": 2,
+          "fact": "User ate a chocolate bar mid-morning.",
+          "source": "source-3"
+        },
+        {
+          "rank": 3,
+          "fact": "User ate pasta at lunch.",
+          "source": "source-4"
+        }
+      ]
+    },
+    {
+      "name": "birthplace",
+      "old_reply_length_chars": 1828,
+      "exact_old_prefix": false,
+      "input_tokens": 2149,
+      "generated_tokens": 1020,
+      "persisted": 25,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": 1,
+      "expected_sources": [
+        7
+      ],
+      "target_facts": [
+        {
+          "fact": "User wants to write a message to Ava Thompson mentioning their Austin roots to make it more personal.",
+          "attributed_source": "source-17"
+        },
+        {
+          "fact": "User was born in Austin, Texas, USA.",
+          "attributed_source": "source-7"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User was born in Austin, Texas, USA.",
+          "source": "source-7"
+        },
+        {
+          "rank": 2,
+          "fact": "User wants to write a message to Ava Thompson mentioning their Austin roots to make it more personal.",
+          "source": "source-17"
+        },
+        {
+          "rank": 3,
+          "fact": "User has a friend named Ava Thompson who is local and they meet up for coffee now, though not as regularly as the user would like.",
+          "source": "source-6"
+        }
+      ]
+    },
+    {
+      "name": "sibling",
+      "old_reply_length_chars": 1954,
+      "exact_old_prefix": false,
+      "input_tokens": 2051,
+      "generated_tokens": 1167,
+      "persisted": 28,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": null,
+      "expected_sources": [
+        4
+      ],
+      "target_facts": [
+        {
+          "fact": "User's brother, Diego Rodriguez, is inviting the user to more family things lately, adding extra social obligations.",
+          "attributed_source": "source-3"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User's brother, Diego Rodriguez, is inviting the user to more family things lately, adding extra social obligations.",
+          "source": "source-3"
+        },
+        {
+          "rank": 2,
+          "fact": "User enjoys these social activities but struggles to remember names and follow up.",
+          "source": "source-0"
+        },
+        {
+          "rank": 3,
+          "fact": "User's name is Alex and they are a writer who balances editing, short breaks, and playing farming games.",
+          "source": "source-23"
+        }
+      ]
+    },
+    {
+      "name": "relocation1",
+      "old_reply_length_chars": 1625,
+      "exact_old_prefix": false,
+      "input_tokens": 2749,
+      "generated_tokens": 1721,
+      "persisted": 47,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": 1,
+      "expected_sources": [
+        0
+      ],
+      "target_facts": [
+        {
+          "fact": "User moved to Edmonton, Canada.",
+          "attributed_source": "source-0"
+        },
+        {
+          "fact": "User is currently living in a one-bedroom rental on the south side of Edmonton.",
+          "attributed_source": "source-1"
+        },
+        {
+          "fact": "User is asking for advice on how to prepare for Edmonton winters as they are not used to the cold.",
+          "attributed_source": "source-10"
+        },
+        {
+          "fact": "User flew to Edmonton last week.",
+          "attributed_source": "source-1"
+        },
+        {
+          "fact": "User has a small dog and is asking about pet rules in Edmonton.",
+          "attributed_source": "source-21"
+        },
+        {
+          "fact": "User is asking if they can meet people or find local groups in Edmonton.",
+          "attributed_source": "source-12"
+        },
+        {
+          "fact": "User is asking for quick advice on making friends as an adult in Edmonton.",
+          "attributed_source": "source-31"
+        },
+        {
+          "fact": "User is asking for neighborhood recommendations in Edmonton, specifically looking for places with cafes and parks.",
+          "attributed_source": "source-11"
+        },
+        {
+          "fact": "User is considering whether they need to buy a car immediately and is asking about public transit in Edmonton.",
+          "attributed_source": "source-9"
+        },
+        {
+          "fact": "User is asking for tips on internet and utility providers in Edmonton.",
+          "attributed_source": "source-8"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User moved to Edmonton, Canada.",
+          "source": "source-0"
+        },
+        {
+          "rank": 2,
+          "fact": "User flew to Edmonton last week.",
+          "source": "source-1"
+        },
+        {
+          "rank": 3,
+          "fact": "User is currently living in a one-bedroom rental on the south side of Edmonton.",
+          "source": "source-1"
+        }
+      ]
+    },
+    {
+      "name": "relocation2",
+      "old_reply_length_chars": 1778,
+      "exact_old_prefix": false,
+      "input_tokens": 2733,
+      "generated_tokens": 1559,
+      "persisted": 44,
+      "hit_rank_content": 1,
+      "hit_rank_content_and_source": 1,
+      "expected_sources": [
+        0
+      ],
+      "target_facts": [
+        {
+          "fact": "User is asking how to find a dentist in Amsterdam without speaking Dutch.",
+          "attributed_source": "source-37"
+        },
+        {
+          "fact": "User is used to a different trash recycling system and is asking how it works in Amsterdam.",
+          "attributed_source": "source-18"
+        },
+        {
+          "fact": "User is asking for the best way to get a SIM card in Amsterdam.",
+          "attributed_source": "source-27"
+        },
+        {
+          "fact": "User is asking for nearby town recommendations for day trips away from Amsterdam.",
+          "attributed_source": "source-34"
+        },
+        {
+          "fact": "User arrived in Amsterdam last week.",
+          "attributed_source": "source-1"
+        },
+        {
+          "fact": "User relocated to Amsterdam, Netherlands.",
+          "attributed_source": "source-0"
+        },
+        {
+          "fact": "User is aiming for a one-bedroom apartment within a reasonable commute to central Amsterdam.",
+          "attributed_source": "source-4"
+        }
+      ],
+      "top_three": [
+        {
+          "rank": 1,
+          "fact": "User relocated to Amsterdam, Netherlands.",
+          "source": "source-0"
+        },
+        {
+          "rank": 2,
+          "fact": "User arrived in Amsterdam last week.",
+          "source": "source-1"
+        },
+        {
+          "rank": 3,
+          "fact": "User's immediate priorities are municipal registration and finding a longer-term place to live.",
+          "source": "source-1"
+        }
+      ]
+    }
+  ],
+  "files_sha256": {
+    "runs/scnet-lightmem-4b-long-write-16000/artifacts.tar.gz": "9db55e645faf2f8f38d181d085de1fe7c4934ba79de30efd9ac0ab697e08a180",
+    "runs/scnet-lightmem-4b-long-write-16000/results.json": "e3c379fad33c01b237967ac5b5c1eb9c23d0027e76bf8fe6d08f920576c11e65",
+    "runs/scnet-lightmem-4b-long-write-16000/protocol.json": "4a334a95d999d8b0c1b877389f1681c9b0779c0e3583c33e551697ea479c996a",
+    "runs/scnet-lightmem-4b-long-write-16000/fixtures.json": "a42e8da8e838a3b81edcbc9a5233bc2d3396382ab340f94cea829fa82a9e992c",
+    "runs/scnet-lightmem-4b-long-write-16000/readback.json": "7d90852acc56a7c3246b25cc823a2120a06ec6f16693e10fa365a839b67444df",
+    "runs/scnet-lightmem-4b-long-write-16000/trial.py": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218",
+    "runs/scnet-lightmem-4b-long-write-16000/pilot.py": "69d8e1b1560f1d72346472452138497bb73c1268db7a3cba80e61f3e1619eb0d",
+    "runs/scnet-lightmem-4b-long-write-16000/bootstrap.py": "cb70a68b162577914210b0a05c03335d37eb1b987d7045e0e5ac2985748aed13",
+    "runs/scnet-lightmem-4b-long-write-16000/run.sh": "86617469f772ca709b95cacb3e9a449454bf495562ac5d56b868d812e3edb422",
+    "runs/scnet-lightmem-4b-long-write-16000/verify_store.py": "26a03d2ed1eb5aaa4e009581a717383e7a13fbfe7dae982511f22325fa0c8c09",
+    "runs/scnet-lightmem-4b-long-write-16000/run.log": "b4650273cb735b38b73d63d2affa8a7959797b1f1a9aa62e99b038865e9d3ec8",
+    "runs/scnet-lightmem-4b-long-write-16000/started.txt": "7f553a17fee7b2d1db2507fb99a039d7883bc7afd28ff8d81f33ca6a5b271dc5",
+    "runs/scnet-lightmem-4b-long-write-16000/ended.txt": "8b181fe17ff0794577a0448036b6525296c7333c7f89e63b2e873bea917bdc2f",
+    "runs/scnet-lightmem-4b-long-write-16000/generation.json": "0f30cb669bfd3259c9f3b130b616095f9eed1741f7705ac63c246acc76a0a94b"
+  }
+}

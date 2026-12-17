@@ -1,0 +1,597 @@
+{
+  "as_of": "2026-12-17",
+  "default_action": "read existing results",
+  "records": [
+    {
+      "name": "动态关联专项实验和历史结果复核",
+      "scope": "固定 50 份目录、600 个配对。共同使用 0 至 10 次，目标前三命中从 19.50% 升到 56.67%。强化另一搭档后为 6.00%。更换脚本时，通用边权第 9 次反超，V1 单角色第 3 次改选。受控机制测试。",
+      "path": "benchmarks/reproduction/experiments/association-final-20261217.json",
+      "sha256": "dde0edb7ec2c4a19af169068f2c3440b9b45ad63899175aaf383c6b936320ebd",
+      "hash_field": "artifacts"
+    },
+    {
+      "name": "[保留 R05] V1 / 600 条受控接续与消融",
+      "scope": "原生规划 561/600，局部衰减 559/600。差值区间跨零，模拟任务。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-native-20261215.json",
+      "sha256": "944a3d668a42b2bb1be16618cfad8a65c79a923f9cf0429235d966fd9b84fda0",
+      "hash_field": "artifacts",
+      "review": "仅用原生 V1 与同输入、同回执的衰减主比较。复现全部 600 份计划。人工设定的潜在目标只适用于模拟任务，禁止将真值输入组当模型结果。"
+    },
+    {
+      "name": "[保留 R06] V1 / 公开仓库独立验证",
+      "scope": "独立 24 仓库，已见文件 Hit@3 63.09% → 66.69%。新增路径按活动窗口定义，46.17% → 55.08%。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-public-20261215.json",
+      "sha256": "5fefb3d0731e3505a55077b7281f4601a5695f26097fbfe03eef23ccc99bbe82",
+      "hash_field": "artifacts",
+      "review": "重建全部文件候选、冻结特征和两组排序。只引用逐仓库平均，标明可达目标限制。新增按活动窗口定义，更严格口径另列。"
+    },
+    {
+      "name": "[限定 R01] 项目日记导入修复 / 同源回归",
+      "scope": "固定格式项目日志回归，1,490 天原文可还原。统一读取 293/600，原生规划 561/600。只测已知语法。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-diary-bridge-20261217.json",
+      "sha256": "042e0b8ea1f8af4204000bb6857125a54aab1baa3bd4c92e89f2b64c4dc95803",
+      "hash_field": "artifacts",
+      "review": "只保留固定日志格式的还原与工程回归。按原文重建全部记录和提示。规则在已见日记上修过，不把它当开放聊天能力或外部公平胜负。"
+    },
+    {
+      "name": "[限定 R35] 公开开发会话 / 任务接续留出回放",
+      "scope": "已知任务的工作区末次首选，动态 3,393/3,844，频率 3,374/3,844。",
+      "path": "benchmarks/reproduction/experiments/agent-session-return-20261215.json",
+      "sha256": "87a5f06f61e48653393d3aa1df682157070b780515d97913ee1f1f01266ad2d5",
+      "hash_field": "artifacts",
+      "review": "用户和仓库隔离、严格前缀及预测已复算。仅保留每工作区末次已知任务选择。真实路由含自动化访问，不能当人类满意度。"
+    },
+    {
+      "name": "[限定 R43] 中断后的工具接续 / 基于公开交互历史的自建评测",
+      "scope": "闭集工具首选，动态 373/455，内容 376/455。无显著提高。",
+      "path": "benchmarks/reproduction/experiments/workflow-tool-return-20261214.json",
+      "sha256": "69b6870defb8c78624eb033cc28d8e8f8b4e5866590473c48b45e2578d057950",
+      "hash_field": "artifacts",
+      "review": "重算每项工具排序，固定对照保留未提高的结果。只测闭集首个工具，未调用工具。"
+    },
+    {
+      "name": "[限定 R55] LoCoMo / DeepSeek V4.1 Flash 三系统 96 题",
+      "scope": "三对话 Flash 匿名语义判分，静态项目与 LightMem 都为 60/96，A-MEM 为 46/96。各自原生流程。",
+      "path": "benchmarks/reproduction/experiments/locomo-deepseek-flash-96-20261213.json",
+      "sha256": "fe7a042ae1f89a1b8ace04ec1f69271fcf1b0100b0e5755bee19e0e7eee9adde",
+      "hash_field": "artifacts",
+      "review": "从回执重建同题、首答、匿名判分与 F1。仅保留固定三对话的端到端比较。生成与裁判同模型，各系统提示和上限不同，项目使用静态图。"
+    },
+    {
+      "name": "[限定 R58] LightMem / MemConflict 120",
+      "scope": "LightMem 三类 120 题机器判分，宏平均 46.67%。含半分，只报单系统。",
+      "path": "benchmarks/reproduction/experiments/memconflict-lightmem-4b-120-deepseek.json",
+      "sha256": "02cd72251e5e533d1ba46dd0d021ecc9a6d15c8f05375064f08c212ed6804744",
+      "hash_field": "artifacts",
+      "review": "只保留 LightMem 单系统三类宏平均，逐题核对含半分和旧 32 题回放。未做人工复审，没有同题三家结果。"
+    },
+    {
+      "name": "[限定 R68] 中文动态关联 / 远端 BF16 留出验证",
+      "scope": "中文 36 题的多顺序复核，静态 60.19%，动态 60.65%，差值区间跨零。",
+      "path": "benchmarks/reproduction/experiments/usage-bf16-20261212.json",
+      "sha256": "1755fa5499d9027d3e5852f9b1fb47529888a30dc765ff0693ca16354dd27dda",
+      "hash_field": "artifacts",
+      "review": "由来源 ID 复算 1,296 组配对，预算切换后上下文相同。仅保留完整动态相对静态的总体未决结果，顺序重复不算独立题。"
+    },
+    {
+      "name": "[专题 R02] V1 复跑 / 日记同源建库与 token 复算",
+      "scope": "已见日记同题对照，LightMem 原分段 87/600，补齐分段 103/600。已隔离失效的整段抽取分支。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-diary-replay-20261216.json",
+      "sha256": "cd58d130589e2d7283576a8ab83478d03f29a79237514366db93eb728b1a10a4",
+      "hash_field": "artifacts",
+      "review": "可用同批的两组 LightMem 和结构化 V1。整段生成的日记适配器未能正常入库，该分支仅作故障和用量记录。"
+    },
+    {
+      "name": "[专题 R04] V1 / LightMem 同题同读取器",
+      "scope": "首轮结构化与日记输入不同。可介绍原分段及补齐分段的影响，用 R01、R02 报同源输入成绩。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-external-20261215.json",
+      "sha256": "ebe7b493b72dca5d774e1d1376ea865981f8e02000c6d991f3e5730e3e0bab57",
+      "hash_field": "artifacts",
+      "review": "首轮结构化与日记输入不同。可介绍原分段及补齐分段的影响，用 R01、R02 报同源输入成绩。"
+    },
+    {
+      "name": "[专题 R07] V1 / 旧对照续收与意图识别",
+      "scope": "可展示同一批请求改提示前后的变化，限故障修复回归。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-intent-20261215.json",
+      "sha256": "a1fbd564fb86f278df6a2ac77e94dcfa839f8aec622b291ff5201025bbd6a32e",
+      "hash_field": "artifacts",
+      "review": "可展示同一批请求改提示前后的变化，限故障修复回归。"
+    },
+    {
+      "name": "[专题 R16] 指令记忆 / 四次独立查询",
+      "scope": "同一段历史重复问四个时点。比较指令表达和有效期，包含格式失败，不能单独归因于强化。",
+      "path": "benchmarks/reproduction/experiments/scope-replay-20261215.json",
+      "sha256": "d2933de01ba0ad6bade8d00e6d3156047543468dcbc8bdf11f96f366a5327478",
+      "hash_field": "artifacts",
+      "review": "同一段历史重复问四个时点。比较指令表达和有效期，包含格式失败，不能单独归因于强化。"
+    },
+    {
+      "name": "[专题 R22] 三跳关联 / 同日重复抑制复核与总成本",
+      "scope": "补做相同日内去重的对照后，复杂路径没有优势。否定 R23 的归因，属于事后追加。",
+      "path": "benchmarks/reproduction/experiments/return-matched-path-20261215.json",
+      "sha256": "8fb97ad9910f32b07ff875471f4db7e4f57057fd71c24c9f8f72b9900ec66024",
+      "hash_field": "artifacts",
+      "review": "补做相同日内去重的对照后，复杂路径没有优势。否定 R23 的归因，属于事后追加。"
+    },
+    {
+      "name": "[专题 R26] 多份记忆 / 同预算恢复脚本、数据和配置",
+      "scope": "定长三条的合成强制选择，回合共享历史。区别于开放检索和含追问的计划。",
+      "path": "benchmarks/reproduction/experiments/return-memory-bundle-20261215.json",
+      "sha256": "00c4ad60f6d7cdb5235151df8064dcb391c7e35492b99b26d43811f4e93d8c69",
+      "hash_field": "artifacts",
+      "review": "定长三条的合成强制选择，回合共享历史。区别于开放检索和含追问的计划。"
+    },
+    {
+      "name": "[专题 R34] 自适应关联 / 已知任务接续",
+      "scope": "工作区不同但有用户跨批重合，另核对了 5,511 条首选。不能宣称新用户泛化。",
+      "path": "benchmarks/reproduction/experiments/adaptive-association-20261215.json",
+      "sha256": "492331569ac5a3dc7dd0e06dbcf010f5e564635046cc67ed07f82108a24fbc02",
+      "hash_field": "artifacts",
+      "review": "工作区不同但有用户跨批重合，另核对了 5,511 条首选。不能宣称新用户泛化。"
+    },
+    {
+      "name": "[专题 R41] MemoryBench-Full / 历史经验重排与关联留出评测",
+      "scope": "两部剧动态 54/121，静态 49/121。117 个问题与训练历史题面重合。",
+      "path": "benchmarks/reproduction/experiments/dialsim-trace-holdout-20261214.json",
+      "sha256": "03c4f48b94d86cea7cb1e6a684c5c15aae878c763c3e7a2f4de6af48df201cad",
+      "hash_field": "artifacts",
+      "review": "复核了 726 个设置和 121 个问题。117 道题面在训练历史中出现，按题面分组后区间跨零。保留原始题单，弃用新题泛化主张。"
+    },
+    {
+      "name": "[专题 R56] LoCoMo / 项目 4B BF16 动态共同引用",
+      "scope": "4B 共同引用小样使用旧对话，召回与回答 F1 方向不同。不能按召回率代替答案质量。",
+      "path": "benchmarks/reproduction/experiments/locomo-cocitation-4b-20261213.json",
+      "sha256": "b7161e9a2bd3e92d7f7d5251341cb977df719ae1d742d89970fc23b7fd8c7234",
+      "hash_field": "artifacts",
+      "review": "4B 共同引用小样使用旧对话，召回与回答 F1 方向不同。不能按召回率代替答案质量。"
+    },
+    {
+      "name": "[专题 R62] LoCoMo / 三段对话 120 题",
+      "scope": "已按原标签复算 360 份答案。包含对抗题和 A-MEM 作者计分，不可拼入 R55 的 LoCoMo F1。",
+      "path": "benchmarks/locomo/three_dialogues.json",
+      "sha256": "ddc99d53fe3b6e7d6f049cae12a73e28f6c4071191760671e6b7ff51a8983df9",
+      "review": "已按原标签复算 360 份答案。包含对抗题和 A-MEM 作者计分，不可拼入 R55 的 LoCoMo F1。"
+    },
+    {
+      "name": "[诊断 R13] 试用到期 / 有噪声的反馈与独立复核",
+      "scope": "成本驱动的两个门槛各有适用假设。校准和试验来自同分布模拟，不能当作真实用户收益。",
+      "path": "benchmarks/reproduction/experiments/scope-retention-20261215.json",
+      "sha256": "02fb61157513b8affd3026e2433ec468186a64893caa8fa9906eff731284bf59",
+      "hash_field": "artifacts",
+      "review": "成本驱动的两个门槛各有适用假设。校准和试验来自同分布模拟，不能当作真实用户收益。"
+    },
+    {
+      "name": "[诊断 R14] 试用到期 / 用户独立确认",
+      "scope": "同一模拟前缀分叉成两个未来。共享前缀下的多次决策有相关性，不作独立用户数。",
+      "path": "benchmarks/reproduction/experiments/scope-feedback-20261215.json",
+      "sha256": "fbe100a080a3b14e4ecb0e6870e887aaf42076113ba3e34473f48f53102442f4",
+      "hash_field": "artifacts",
+      "review": "同一模拟前缀分叉成两个未来。共享前缀下的多次决策有相关性，不作独立用户数。"
+    },
+    {
+      "name": "[诊断 R15] 新增文件激活 / 代码文件和配套材料",
+      "scope": "已开分后挑出的代码子集，早期差异不明确。只按 R06 的冻结主指标陈述。",
+      "path": "benchmarks/reproduction/experiments/companion-robustness-20261215.json",
+      "sha256": "6cecc5a0513198bda7f61aef227b2db4133ed750096ea4544e8654637b75cf11",
+      "hash_field": "artifacts",
+      "review": "已开分后挑出的代码子集，早期差异不明确。只按 R06 的冻结主指标陈述。"
+    },
+    {
+      "name": "[诊断 R17] 指令记忆 / 局部设置、限期和撤销",
+      "scope": "宽松和严格写入计错有不同分母意义。仅用作指令边界调试，不将宽松结果替代严格指标。",
+      "path": "benchmarks/reproduction/experiments/scope-lifetime-20261215.json",
+      "sha256": "78c64ff5ca4646963027574a51c60c6bc40ab46d75c5557365e6cc7a7f075515",
+      "hash_field": "artifacts",
+      "review": "宽松和严格写入计错有不同分母意义。仅用作指令边界调试，不将宽松结果替代严格指标。"
+    },
+    {
+      "name": "[诊断 R18] 共同修改记忆 / 只增加共同出现次数",
+      "scope": "在已经查看过结果的仓库上追加次数特征。正式引用后续冻结的 R06。",
+      "path": "benchmarks/reproduction/experiments/companion-strength-20261215.json",
+      "sha256": "17777331155d1dcf5d2c6f2df1d1dead262fce6b6cd8a174fa78d7397d0025be",
+      "hash_field": "artifacts",
+      "review": "在已经查看过结果的仓库上追加次数特征。正式引用后续冻结的 R06。"
+    },
+    {
+      "name": "[诊断 R19] 间接关联 / 新增文件冷启动",
+      "scope": "早期冷启动队列，与新增路径的定义和历史窗口有关。避免同后续模型选择及 R06 重复计数。",
+      "path": "benchmarks/reproduction/experiments/companion-discovery-20261215.json",
+      "sha256": "3eeebf810b8d09e79f98cae3a827685d09b6f674a2a060bd5cad73f6b9653f29",
+      "hash_field": "artifacts",
+      "review": "早期冷启动队列，与新增路径的定义和历史窗口有关。避免同后续模型选择及 R06 重复计数。"
+    },
+    {
+      "name": "[诊断 R20] 共同修改记忆 / 新配对和旧配对",
+      "scope": "追加项目与旧测试的合并分析，记为模型开发史。没有新一轮独立对照。",
+      "path": "benchmarks/reproduction/experiments/companion-novelty-20261215.json",
+      "sha256": "75ab846a1c7f77191dabf8c18d28c2abee3dde88a508ce97be5fd7f31af6a0f0",
+      "hash_field": "artifacts",
+      "review": "追加项目与旧测试的合并分析，记为模型开发史。没有新一轮独立对照。"
+    },
+    {
+      "name": "[诊断 R21] 共同修改记忆 / 已知线索",
+      "scope": "早期共同修改代理，模型变化含多种特征，无法单独归因于次数。只用 R06 隔离次数的主比较。",
+      "path": "benchmarks/reproduction/experiments/companion-history-20261215.json",
+      "sha256": "675bd1bf273e82206a23397245860a7b53074c9c3577b5183f74bb4868e8c01b",
+      "hash_field": "artifacts",
+      "review": "早期共同修改代理，模型变化含多种特征，无法单独归因于次数。只用 R06 隔离次数的主比较。"
+    },
+    {
+      "name": "[诊断 R25] 关联与回执 / 事后对照",
+      "scope": "同一批回执与真实目标的事后比较。不得当独立验证。",
+      "path": "benchmarks/reproduction/experiments/return-controls-20261215.json",
+      "sha256": "2d296d06bea7863dbfc7946094a6e636d7dedfe0646601ef7e31d18448249a71",
+      "hash_field": "artifacts",
+      "review": "同一批回执与真实目标的事后比较。不得当独立验证。"
+    },
+    {
+      "name": "[诊断 R28] 连续接续 / 确认与追问",
+      "scope": "预先设定持续习惯、反馈率和成本比。不同代价与覆盖率不能放在准确率表排名。",
+      "path": "benchmarks/reproduction/experiments/return-context-confidence-20261215.json",
+      "sha256": "36a7b4aa2df6c7920c3f12b662fde34de7fd2e9a26752ab859291223c556c9c1",
+      "hash_field": "artifacts",
+      "review": "预先设定持续习惯、反馈率和成本比。不同代价与覆盖率不能放在准确率表排名。"
+    },
+    {
+      "name": "[诊断 R29] 关联次数与习惯改变 / 反例",
+      "scope": "修复反例后总体收益未复现，数据后用于训练。旧题不再独立。",
+      "path": "benchmarks/reproduction/experiments/return-association-shift-20261215.json",
+      "sha256": "6b653e695806031f0413df651e80d51f60c87d8a32f0c6fafd516402f32b7274",
+      "hash_field": "artifacts",
+      "review": "修复反例后总体收益未复现，数据后用于训练。旧题不再独立。"
+    },
+    {
+      "name": "[诊断 R30] 回执延迟与缺失 / 历史反馈调权",
+      "scope": "同一批访问通过多种合成反馈延迟回放。不能把模拟回执当真实观测。",
+      "path": "benchmarks/reproduction/experiments/return-availability-20261215.json",
+      "sha256": "4ec91e9df9cdbde94a07aaab4c591464f6925f5a9386eb87d997fd3bdd9d6bf6",
+      "hash_field": "artifacts",
+      "review": "同一批访问通过多种合成反馈延迟回放。不能把模拟回执当真实观测。"
+    },
+    {
+      "name": "[诊断 R31] 跨天任务计划 / 三任务迁移",
+      "scope": "跨域模拟仍以潜在规则定义目标。共享意图模型、只检查合成计划。",
+      "path": "benchmarks/reproduction/experiments/return-binding-20261215.json",
+      "sha256": "0b851809cb72554dae35e0a5cf969f4fff94931398c5c3523d58c484a5bd74e9",
+      "hash_field": "artifacts",
+      "review": "跨域模拟仍以潜在规则定义目标。共享意图模型、只检查合成计划。"
+    },
+    {
+      "name": "[诊断 R32] 任务接续 / 已到达的完成回执",
+      "scope": "绝大多数缺请求正文。同样拿到完成回执的基线已接近，不能把输入差别归入算法。",
+      "path": "benchmarks/reproduction/experiments/return-feedback-20261215.json",
+      "sha256": "be0439b58c56e98ffbd75875ab6f252e5fe2d217b80d3537e8f7ac2aece282b1",
+      "hash_field": "artifacts",
+      "review": "绝大多数缺请求正文。同样拿到完成回执的基线已接近，不能把输入差别归入算法。"
+    },
+    {
+      "name": "[诊断 R33] 跨天任务计划 / 双任务配对实验",
+      "scope": "早期项目模板复用，阶段结果用于设计后续方法。不得与 R05 相加。",
+      "path": "benchmarks/reproduction/experiments/return-operator-20261215.json",
+      "sha256": "e84a7249904c30e0f44a9da06df32658ee3e5e263d9ff80f6f01796506e537f2",
+      "hash_field": "artifacts",
+      "review": "早期项目模板复用，阶段结果用于设计后续方法。不得与 R05 相加。"
+    },
+    {
+      "name": "[诊断 R37] 公开开发会话 / 关联信号敏感性",
+      "scope": "在已有模型中打乱特征，事后解释，不是部署时的独立 A/B。",
+      "path": "benchmarks/reproduction/experiments/session-cue-sensitivity-20261215.json",
+      "sha256": "16c75467c42e1d2d0861815cf95171c8bf77a6acec7d8cdad25811d0f3d7124c",
+      "hash_field": "artifacts",
+      "review": "在已有模型中打乱特征，事后解释，不是部署时的独立 A/B。"
+    },
+    {
+      "name": "[诊断 R38] DialSim / 同原文重排消融",
+      "scope": "同一批台词的提示与配对消融，题面高度重复。仅追踪差异来源。",
+      "path": "benchmarks/reproduction/experiments/dialsim-cue-ablation-20261214.json",
+      "sha256": "4f72dda327c503286a61851495e47c0b9d4e1491d5e171c97590c12da877668f",
+      "hash_field": "artifacts",
+      "review": "同一批台词的提示与配对消融，题面高度重复。仅追踪差异来源。"
+    },
+    {
+      "name": "[诊断 R39] DialSim / 关联信号溯源",
+      "scope": "差异集中于极少题面，来源权重解释不能当作跨任务泛化。",
+      "path": "benchmarks/reproduction/experiments/dialsim-link-provenance-20261214.json",
+      "sha256": "ba393919b20ab3fda1da59818f363642a38ca50240102c3883f94b485b3ef3a7",
+      "hash_field": "artifacts",
+      "review": "差异集中于极少题面，来源权重解释不能当作跨任务泛化。"
+    },
+    {
+      "name": "[诊断 R40] 工具接续 / 历史使用次数与线索诊断",
+      "scope": "用真实目标是否重复出现定义子组。部署时未知，只能离线查错，禁止把子组增益当可用决策。",
+      "path": "benchmarks/reproduction/experiments/workflow-cue-slices-20261214.json",
+      "sha256": "9bc8dcbc01995e15f19c74da201c462766b537760d3e6ade089b81d5cc8a47c1",
+      "hash_field": "artifacts",
+      "review": "用真实目标是否重复出现定义子组。部署时未知，只能离线查错，禁止把子组增益当可用决策。"
+    },
+    {
+      "name": "[诊断 R42] 工具接续 / 事后分歧诊断",
+      "scope": "事后查看方法分歧和筛选阈值。不能当作事先定义的主任务。",
+      "path": "benchmarks/reproduction/experiments/workflow-disagreement-20261214.json",
+      "sha256": "3c99d4885f29cfb99281e462370525af08fffd343fca1dfae62f535784a02c4a",
+      "hash_field": "artifacts",
+      "review": "事后查看方法分歧和筛选阈值。不能当作事先定义的主任务。"
+    },
+    {
+      "name": "[诊断 R44] DialSim-Friends / 6 种上下文对照",
+      "scope": "相邻、日期与随机历史均能改变结果。旧题与新开分组不可合并。",
+      "path": "benchmarks/reproduction/experiments/friends-context-check-20261214.json",
+      "sha256": "919d435c5eb232acadc18839162b5ebfbd5277f11fc02324f3735c4630b5f727",
+      "hash_field": "artifacts",
+      "review": "相邻、日期与随机历史均能改变结果。旧题与新开分组不可合并。"
+    },
+    {
+      "name": "[诊断 R45] 历史语义激活 / 训练折开发诊断",
+      "scope": "训练折使用参考短语作为开发代理，只能作为训练日志。",
+      "path": "benchmarks/reproduction/experiments/usage-contextual-dev-20261214.json",
+      "sha256": "426d5d41d74911520d7506c824ef48b274fd5c2436eaa73b4fd7ef519cdb8560",
+      "hash_field": "artifacts",
+      "review": "训练折使用参考短语作为开发代理，只能作为训练日志。"
+    },
+    {
+      "name": "[诊断 R46] 任务选择 / 新模拟历史下的下一次意图",
+      "scope": "模拟未来由人为分布抽取。未检验真实协作，不能与 AgentLogs 或完整计划并表。",
+      "path": "benchmarks/reproduction/experiments/task-choice-20261214.json",
+      "sha256": "f019cabdbce4025d6512b6d43f95f2b2939e59cfec8b11b3bf376a661c5bddc8",
+      "hash_field": "artifacts",
+      "review": "模拟未来由人为分布抽取。未检验真实协作，不能与 AgentLogs 或完整计划并表。"
+    },
+    {
+      "name": "[诊断 R47] 任务选择 / 习惯变化模拟开发集",
+      "scope": "同一模拟用户重复进入多种环境和时点，不可将重复观察扩大为人数。",
+      "path": "benchmarks/reproduction/experiments/task-resume-sim-20261214.json",
+      "sha256": "4b22f2ec84cab1953cf9a462ee17b84732c8c9a0e666cadc7d8aad9236e29b0b",
+      "hash_field": "artifacts",
+      "review": "同一模拟用户重复进入多种环境和时点，不可将重复观察扩大为人数。"
+    },
+    {
+      "name": "[诊断 R48] 任务接续 / 同一视图加歧义判断",
+      "scope": "简单的同页计数也可全对，说明 R49 的题目无法区分算法。",
+      "path": "benchmarks/reproduction/experiments/task-resume-view-baseline-20261214.json",
+      "sha256": "045d80cda6c59276b488b2271fb2fa65e27e1b46fd3a84df8991dca2f818652d",
+      "hash_field": "artifacts",
+      "review": "简单的同页计数也可全对，说明 R49 的题目无法区分算法。"
+    },
+    {
+      "name": "[诊断 R49] Agent 任务接续 / 合成开发样例",
+      "scope": "开发模板构造目标与规则一致，简单基线同样满分。不得作为方法有效性的验证。",
+      "path": "benchmarks/reproduction/experiments/task-resume-dev-20261214.json",
+      "sha256": "3a56936c56a4b709023cf02d4b5435a9312f887bd6ab95eac92b12cceb4fc960",
+      "hash_field": "artifacts",
+      "review": "开发模板构造目标与规则一致，简单基线同样满分。不得作为方法有效性的验证。"
+    },
+    {
+      "name": "[诊断 R50] Agent 任务接续 / 穷举配对诊断",
+      "scope": "枚举置换是事后对照，平局组不可置换。不作新样本。",
+      "path": "benchmarks/reproduction/experiments/task-resume-permutation-20261214.json",
+      "sha256": "f796dbac9dfa2c1cf0f064a4f33a6faa3308b7ff2f4a4aaf640a7c4bccfb612a",
+      "hash_field": "artifacts",
+      "review": "枚举置换是事后对照，平局组不可置换。不作新样本。"
+    },
+    {
+      "name": "[诊断 R51] DialSim-Friends / 历史激活与入选边界",
+      "scope": "对旧题检查激活与候选边界，改善和退步抵消，未获得新的验证。",
+      "path": "benchmarks/reproduction/experiments/friends-activation-margin-20261214.json",
+      "sha256": "5d4ffa173b6dcce2351bf075fbe78b6ab2bcbadb8d8538668b5a3126bad37edc",
+      "hash_field": "artifacts",
+      "review": "对旧题检查激活与候选边界，改善和退步抵消，未获得新的验证。"
+    },
+    {
+      "name": "[诊断 R61] 项目检索 / 官方入口 32 题",
+      "scope": "Flash 在两类子集上的原生调用。没有三类全量同条件对照，不能插入 R58。",
+      "path": "benchmarks/reproduction/experiments/memconflict-deepseek-v41-flash-32.json",
+      "sha256": "f872097491505cd8def3dd4780caaf70c6233ec504bf6c52cadbc65e8006cdfe",
+      "hash_field": "files_sha256",
+      "review": "Flash 在两类子集上的原生调用。没有三类全量同条件对照，不能插入 R58。"
+    },
+    {
+      "name": "[诊断 R63] LightMem / LoCoMo 4B BF16 首轮",
+      "scope": "早期本地 LightMem 与其他历史设置的读者、语料和执行过程有差异。首答与重评属于同一批。",
+      "path": "benchmarks/reproduction/experiments/locomo-lightmem-4b-first-20261212.json",
+      "sha256": "60dc734b8ab3f0192eb7053b28a76f4b48d4ed12781338a92c4d03b37186982e",
+      "hash_field": "artifacts",
+      "review": "早期本地 LightMem 与其他历史设置的读者、语料和执行过程有差异。首答与重评属于同一批。"
+    },
+    {
+      "name": "[诊断 R64] LightMem / LoCoMo 分数复核",
+      "scope": "只可比较同一批答案换计分规则后的差异。不可把 4B 自评或类别重加权记成官方准确率。",
+      "path": "benchmarks/reproduction/experiments/locomo-lightmem-score-audit-20261212.json",
+      "sha256": "b800fa925766bfd65f008def00ecef49d5c5dda8fb0a40dc95c3b907ede21b54",
+      "hash_field": "artifacts",
+      "review": "只可比较同一批答案换计分规则后的差异。不可把 4B 自评或类别重加权记成官方准确率。"
+    },
+    {
+      "name": "[诊断 R66] 中文动态强化实验",
+      "scope": "中文开发环境多顺序重复回放。筛选规则由此归纳，改用后续 R68。",
+      "path": "benchmarks/reproduction/experiments/chinese-usage.json",
+      "sha256": "68fe8d89ba76b8f8a56f9903a27da03cd521677fe1a2210d171a14b66337c693",
+      "review": "中文开发环境多顺序重复回放。筛选规则由此归纳，改用后续 R68。"
+    },
+    {
+      "name": "[存档 R03] V1 / 交付、用量和检查",
+      "scope": "发布包、测试和累计开销。多组复用回执，不能按展现行合计。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-delivery-20261215.json",
+      "sha256": "96751c7ac9cdf7d5e3caa2d40c36524e8340c7d74ecf91ef9cb8d413b908c023",
+      "hash_field": "artifacts",
+      "review": "发布包、测试和累计开销。多组复用回执，不能按展现行合计。"
+    },
+    {
+      "name": "[存档 R08] V1 / 无卡重启后核验 LightMem 两版",
+      "scope": "核对建库、分段和检索回执。检索非空不等于答对，时间点早于统一读取。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-lightmem-verified-20261216.json",
+      "sha256": "fec2e34b767eee7f2d879d5373bbc17e180d97e87cb59d01e1389a4b8c8d1655",
+      "hash_field": "artifacts",
+      "review": "核对建库、分段和检索回执。检索非空不等于答对，时间点早于统一读取。"
+    },
+    {
+      "name": "[存档 R09] V1 / 关机后本机断点（暂停）",
+      "scope": "关机时的本机部分副本。完整回执已取回，不能再把断点当成绩或重启依据。",
+      "path": "benchmarks/reproduction/experiments/agent-v1-shutdown-20261216.json",
+      "sha256": "0a582f93985eb28801f098cdff3d78f23b774e8a100717a7d8b8ae5fa42d3e34",
+      "hash_field": "artifacts",
+      "review": "关机时的本机部分副本。完整回执已取回，不能再把断点当成绩或重启依据。"
+    },
+    {
+      "name": "[存档 R10] 第二轮两小时 / 总成本和窗口截止点",
+      "scope": "第二轮实际调用账。窗口截止清单已被续收覆盖，不用它作当前完成率。",
+      "path": "benchmarks/reproduction/experiments/scope-costs-20261215.json",
+      "sha256": "ea372c086aadc703cd37840f7a6f4cf182b4d7f89bd1c79319039a9a8b3546d0",
+      "hash_field": "artifacts",
+      "review": "第二轮实际调用账。窗口截止清单已被续收覆盖，不用它作当前完成率。"
+    },
+    {
+      "name": "[存档 R11] 跨天任务与参数 / 主对照完成，附加对照截止",
+      "scope": "窗口截断，旧意图提示系统性误读重跑，辅助组不全。不能用作主对照。见 R07。",
+      "path": "benchmarks/reproduction/experiments/scope-window-20261215.json",
+      "sha256": "6f73b0f16a7c1c0f99395d2c236fa39e3cc6e459ca2d81bee6e0855c9d4682c1",
+      "hash_field": "artifacts",
+      "review": "窗口截断，旧意图提示系统性误读重跑，辅助组不全。不能用作主对照。见 R07。"
+    },
+    {
+      "name": "[存档 R24] 跨天实验 / 初始四轮 BF16 成本与缺边检查",
+      "scope": "原四组运行开销是 R22 的子集。重复相加会高估成本。",
+      "path": "benchmarks/reproduction/experiments/return-costs-20261215.json",
+      "sha256": "611212ae3fb70b8391c2772febe9cf26afdcd755e315e0807ef41cbd1fe1368c",
+      "hash_field": "artifacts",
+      "review": "原四组运行开销是 R22 的子集。重复相加会高估成本。"
+    },
+    {
+      "name": "[存档 R27] 任务接续 / 日志接入与追问代价",
+      "scope": "部署一致性和模拟成本复核，沿用 R28 轨迹。",
+      "path": "benchmarks/reproduction/experiments/return-journal-20261215.json",
+      "sha256": "c5fa817d1bacaebcbe5511b514e080a3111915d564973dcfb13ea3f38747aaac",
+      "hash_field": "artifacts",
+      "review": "部署一致性和模拟成本复核，沿用 R28 轨迹。"
+    },
+    {
+      "name": "[存档 R36] 公开开发会话 / 排序模型部署核查",
+      "scope": "部署首选与原矩阵相同，只有一致性用途。",
+      "path": "benchmarks/reproduction/experiments/session-router-parity-20261215.json",
+      "sha256": "16556a85f0bf8ce3ee51271bfc07faf354d983c7d0bba5d7249edcf15c5961af",
+      "hash_field": "artifacts",
+      "review": "部署首选与原矩阵相同，只有一致性用途。"
+    },
+    {
+      "name": "[存档 R53] MemoryBench / DialSim 数据审计",
+      "scope": "仅数据审计。保留重复题面，不能给系统打分。",
+      "path": "benchmarks/reproduction/experiments/memorybench-dialsim-20261214.json",
+      "sha256": "26809407af1a70444f0ec75c944aec0fdb25c4471960f3afea1c2a637a876403",
+      "hash_field": "artifacts",
+      "review": "仅数据审计。保留重复题面，不能给系统打分。"
+    },
+    {
+      "name": "[存档 R59] LightMem / 原 32 题",
+      "scope": "仅两类，包含在 R58 内。不要二次纳入、补零或当三类宏平均。",
+      "path": "benchmarks/reproduction/experiments/lightmem-4b-full32-deepseek-final.json",
+      "sha256": "8c2c9aa6f63c5b900307a392f8197e1686b4fd866c30419fb6a41dc6e4efe871",
+      "hash_field": "checksums",
+      "review": "仅两类，包含在 R58 内。不要二次纳入、补零或当三类宏平均。"
+    },
+    {
+      "name": "[存档 R65] LoCoMo / 归档清单",
+      "scope": "LoCoMo 原始归档哈希与件数，非新增实验。",
+      "path": "benchmarks/reproduction/manifest.json",
+      "sha256": "0bc8aecb1e24e3a9113d8d589f211559e8ad15e99ea8f7d23d941d399f67d721",
+      "hash_field": "files",
+      "review": "LoCoMo 原始归档哈希与件数，非新增实验。"
+    },
+    {
+      "name": "[存档 R69] A-MEM 与历史成本账本",
+      "scope": "中止和小样调用成本。没有可供比较的 A-MEM 全量准确率。",
+      "path": "benchmarks/reproduction/experiments/memconflict-nonchange-input-cost.json",
+      "sha256": "dfd610fef6a8f7d454cf8de3475059251397fea3d5553b7411caaec9f234fa15",
+      "review": "中止和小样调用成本。没有可供比较的 A-MEM 全量准确率。"
+    },
+    {
+      "name": "[存档 R70] 评测协议核查",
+      "scope": "评测协议差异与实现说明。拒绝用词级 F1 或规则回退替代语义评分。",
+      "path": "benchmarks/reproduction/experiments/protocol-audit-20261211.json",
+      "sha256": "d7bf58fdf3fe57a68641fa21aa2ebf45931668c930ce86b6568859fdc6a86447",
+      "review": "评测协议差异与实现说明。拒绝用词级 F1 或规则回退替代语义评分。"
+    },
+    {
+      "name": "[存档 R71] MemConflict 120 题单",
+      "scope": "题单的 prepared 仅表示采样准备。以 R58 回执为准。",
+      "path": "benchmarks/reproduction/experiments/memconflict-eight-history-120.json",
+      "sha256": "bd245b44e5bced1d8f2e27b02b53f3a51a3b63ead620f40213caedc3a099156a",
+      "review": "题单的 prepared 仅表示采样准备。以 R58 回执为准。"
+    },
+    {
+      "name": "[隔离 R12] 端到端主对照 / 意图层失败诊断",
+      "scope": "手动提供参考意图是排错上限，不是可运行推理结果。",
+      "path": "benchmarks/reproduction/experiments/scope-intent-audit-20261215.json",
+      "sha256": "911dbdb2ebec21d19e5fd97eba41b49f68cc6c5993bf5e0e369ec9c2b1b2f979",
+      "hash_field": "artifacts",
+      "review": "手动提供参考意图是排错上限，不是可运行推理结果。"
+    },
+    {
+      "name": "[隔离 R23] 三跳关联 / 页面到脚本、数据与设置",
+      "scope": "原路径与衰减对同日重试的处理不同。差距不能归因于权重算法，换用同日规则复核 R22。",
+      "path": "benchmarks/reproduction/experiments/return-three-hop-20261215.json",
+      "sha256": "dbcaa24fe1a90efec33f8cb31f0f7d8787a8ed006145136b90508096fc532fcc",
+      "hash_field": "artifacts",
+      "review": "原路径与衰减对同日重试的处理不同。差距不能归因于权重算法，换用同日规则复核 R22。"
+    },
+    {
+      "name": "[隔离 R52] MemoryBench-Full / DialSim-Friends 原始题单动态关联",
+      "scope": "4B 评委在拒答控制上失败。27B 是看过输出后的复审，禁止沿用原自评或以事后复审替代主结果。",
+      "path": "benchmarks/reproduction/experiments/memorybench-friends-4b-20261214.json",
+      "sha256": "30bde46ef7edc8b7a67e4f5bd9fe7bd632785a71efed9e43e69cd123269a69d0",
+      "hash_field": "artifacts",
+      "review": "4B 评委在拒答控制上失败。27B 是看过输出后的复审，禁止沿用原自评或以事后复审替代主结果。"
+    },
+    {
+      "name": "[隔离 R54] LoCoMo / 理想历史反馈与三档检索预算",
+      "scope": "使用标注证据构造理想历史，超出真实反馈可见范围。只诊断机会，不作可部署成绩。",
+      "path": "benchmarks/reproduction/experiments/locomo-feedback-20261214.json",
+      "sha256": "e8533be47dc2332c656cd7a494a8f59af15da4eb4736a9fcfa4b9e2f488859d6",
+      "hash_field": "artifacts",
+      "review": "使用标注证据构造理想历史，超出真实反馈可见范围。只诊断机会，不作可部署成绩。"
+    },
+    {
+      "name": "[隔离 R57] A-MEM / LoCoMo 4B BF16 已停止",
+      "scope": "上游 A-MEM 在答题前中止，无最终回答。缺失不能记为零，也不得续跑覆盖。",
+      "path": "benchmarks/reproduction/experiments/amem-4b-stopped-20261213.json",
+      "sha256": "22a7c1ddac2bd3bec84df917566cb1c777f873ba8766f689fab30648a77fe03f",
+      "hash_field": "artifacts",
+      "review": "上游 A-MEM 在答题前中止，无最终回答。缺失不能记为零，也不得续跑覆盖。"
+    },
+    {
+      "name": "[隔离 R60] 项目检索 / 冻结证据 32 题",
+      "scope": "旧两类题和截短的 600 token 输入重评。模型与输入不等价，不作为正式横向对照。",
+      "path": "benchmarks/reproduction/experiments/memconflict-qwen-deepseek-regrade.json",
+      "sha256": "fbfc50a67bad1a5f9ada2a28fb907ca27677b92bdd3e0b048ce728ae2a30727c",
+      "hash_field": "files_sha256",
+      "review": "旧两类题和截短的 600 token 输入重评。模型与输入不等价，不作为正式横向对照。"
+    },
+    {
+      "name": "[隔离 R67] 中文动态强化 / 删边上限诊断",
+      "scope": "逐题用金标准选最优删边方案，属于不可部署上限。",
+      "path": "benchmarks/reproduction/experiments/usage-edge-audit-20261212.json",
+      "sha256": "a34494814290676eebe4adbc6de4a1fb5838454bd2993c372af0dd5e1cdff489",
+      "hash_field": "artifacts",
+      "review": "逐题用金标准选最优删边方案，属于不可部署上限。"
+    }
+  ],
+  "additional_files": {
+    "runs/scnet-lightmem-4b-120-cached/artifacts.tar.gz": "be0d236538bb022e7273a15bbece282f51088fc34148e42f538ff991a888eb0b",
+    "runs/scnet-deepseek-flash-nonchange-32/artifacts.tar.gz": "35dbc5114203d3740153fd3a0a38ce194f5dc57f60ee433d1f5123993e23ed84",
+    "scripts/memconflict_official.py": "896af83fbb4236579eb096af93b4ac4c651fb61b4b0ed876d7ffba9f11011b59",
+    "scripts/live_lightmem_expand_cached.py": "106e16d46573f5cb693234be975df45d0def75b06d20887d0954da10a8346c4b",
+    "scripts/live_lightmem_full32.py": "fa758c899f068ac795ed97ae6d285a5f184775cf9e262782a2460777c08f4fd5",
+    "scripts/live_lightmem_nonchange_trial.py": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218",
+    "scripts/current_results.py": "fa8270c0fab704332eba00f8bfe881ec1197023442d991ae2e68f5005203c62b",
+    "runs/protocol-audit-20261211/checked-inputs.json": "d582db7712d0d4b29fcca20051fd98afda49ea43584709975c6b3046a9736bfd",
+    "runs/memconflict-eight-history-expansion/inventory.json": "2c058f3621c45635d2cf946228fce82c13f40d0c54b7b88f6add94db0972b397"
+  },
+  "lightmem_cache": {
+    "base": "runs/scnet-lightmem-4b-full32-16000",
+    "lock": "runs/scnet-lightmem-4b-120-cached/cache-lock.json"
+  },
+  "review_20261217": {
+    "report": "output/association-final/index.html",
+    "register": "output/association-final/catalog.csv",
+    "used": "output/association-final/validated.csv",
+    "prior_metadata": "runs/association-final-20261217/source-snapshot.json"
+  }
+}

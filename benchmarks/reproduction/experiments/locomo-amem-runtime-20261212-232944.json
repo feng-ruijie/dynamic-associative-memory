@@ -1,0 +1,95 @@
+{
+  "status": "intermediate, offline analysis of existing first-pass timing through the last completed batch",
+  "recorded": "2026-12-12T23:32:00.740324+08:00",
+  "remote_observation": "2026-12-12T23:29:44.489849+08:00",
+  "progress": {
+    "time": "2026-12-12T23:23:52.703026+08:00",
+    "elapsed": 5534.442333709449,
+    "step": 27,
+    "counts": {
+      "writes": 81,
+      "evolved": 75,
+      "strengthen": 75,
+      "update_neighbor": 15,
+      "neighbor_length_mismatch": 7
+    },
+    "failures": {
+      "evolve": 3
+    },
+    "notes": {
+      "conv-26": 27,
+      "conv-42": 27,
+      "conv-49": 27
+    }
+  },
+  "model": "Qwen3.5-4B BF16, thinking off, MiniLM CPU, LoCoMo 3 dialogues, first outputs, A-MEM upstream, 4096 output limit",
+  "turns": {
+    "conv-26": 419,
+    "conv-42": 629,
+    "conv-49": 509
+  },
+  "expected_questions": 120,
+  "build_requests": 3114,
+  "question_requests": 240,
+  "share_build_requests": 0.9284436493738819,
+  "projected_requests": 3354,
+  "planned_batches": 629,
+  "remaining_batches": 602,
+  "analysis_tokens": {
+    "rows": 1557,
+    "reused": 1557,
+    "input_tokens": 445320,
+    "output_tokens": 155689,
+    "length": 0,
+    "seconds": 2016.3818065524101
+  },
+  "evolution_tokens": {
+    "rows": 81,
+    "reused": 39,
+    "input_tokens": 95992,
+    "output_tokens": 48988,
+    "length": 2,
+    "seconds": 8176.840359777212
+  },
+  "fresh_batches": 14,
+  "fresh_rows": 42,
+  "fresh_generation_seconds": 5458.654727522284,
+  "elapsed_in_evolve_seconds": 5534.442333709449,
+  "generation_share": 0.9863061892025591,
+  "batches_with_length_stop": 2,
+  "seconds_in_batches_with_length_stop": 2237.7100393883884,
+  "share_of_generation_in_those_batches": 0.40993800690597965,
+  "eta_hours": {
+    "all": {
+      "n": 27,
+      "mean_batch_seconds": 302.84593925100785,
+      "remaining_hours": 50.642570952529645
+    },
+    "latest_six": {
+      "n": 6,
+      "mean_batch_seconds": 259.51957347678643,
+      "remaining_hours": 43.39743978695151
+    },
+    "fresh": {
+      "n": 14,
+      "mean_batch_seconds": 389.9039091087346,
+      "remaining_hours": 65.20059813429395
+    }
+  },
+  "scope": "One analysis and one evolution per turn, one keyword and one answer per question. Logical LLM requests, not model.generate launches. First 13 evolution batches fully reused; numerator counts only 14 fresh batches, from model.generate through copying output IDs, including schema constraints. Denominator includes replay and loop overhead. Times exclude setup, analysis, downstream QA and final offline verification. Whole batch times for length hits, not marginal delay. ETA scenarios extrapolate observed means; no confidence interval.",
+  "new_model_calls": 0,
+  "new_input_tokens": 0,
+  "new_output_tokens": 0,
+  "sources": {
+    "benchmarks/reproduction/experiments/locomo-amem-status-20261212-232944.json": "c8f39ea6664cd2ac08c23bdd16313a5bc41a7e4e8964cd2dace390cde6a53193",
+    "runs/locomo-4b-official-20261212/first/amem/locomo-amem-status-20261212-232944.json": "53b5585f83b41527c02b6d319444c06ad85e9b3870a14fc0c0d4cf4ffb49d984",
+    "scripts/locomo4_amem.py": "e8e2077af7c0d81b88a7d7fce9ce8f2905fc5d2ab7531c26426c1ecd5c439dfe",
+    "scripts/locomo4_first.py": "35fda27739ba06e35e2ddea8192a2357d026bccbbfe0704b2338f928ba5d83f8",
+    "scripts/locomo4.py": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89",
+    ".local/baselines/amem/memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+  },
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/amem/runtime-breakdown-20261212-232944.json": "aba1419d39357b2a730717f0af19ffdd09407dfa5c62e53f7e52b79d89f824fd",
+    "runs/locomo-4b-official-20261212/first/amem/locomo-amem-status-20261212-232944.json": "53b5585f83b41527c02b6d319444c06ad85e9b3870a14fc0c0d4cf4ffb49d984"
+  }
+}

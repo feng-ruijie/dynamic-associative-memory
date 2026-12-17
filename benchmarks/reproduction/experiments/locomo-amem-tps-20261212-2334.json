@@ -1,0 +1,86 @@
+{
+  "status": "intermediate",
+  "observed": "2026-12-12T23:35:03.896354+08:00",
+  "recorded": "2026-12-12T23:35:24.706158+08:00",
+  "model": "Qwen3.5-4B BF16 on SCNet K500SM_AI. HF eager, thinking disabled, temperature 0.7, constrained JSON generation, batch size 3",
+  "task": "LoCoMo first-pass A-MEM evolution, three dialogues. 120 questions planned. Not QA or general peak throughput.",
+  "live": {
+    "pid": 10947,
+    "active_batch_zero_based": 28,
+    "steps": 131,
+    "seconds": 55.49765000119805,
+    "steps_per_second": 2.3604603077278417,
+    "n_samples": 5
+  },
+  "last": {
+    "batches": 1,
+    "requests": 3,
+    "input_tokens": 4147,
+    "output_tokens": 3016,
+    "length_stops": 0,
+    "seconds": 523.3793032430112,
+    "aggregate_output_tps": 5.762551138938781,
+    "steps_per_second": 2.8774542490854786
+  },
+  "last_six": {
+    "batches": 6,
+    "requests": 18,
+    "input_tokens": 24859,
+    "output_tokens": 12451,
+    "length_stops": 0,
+    "seconds": 1904.205047674477,
+    "aggregate_output_tps": 6.538686584832797,
+    "steps_per_second": 2.9860229637265507
+  },
+  "fresh": {
+    "batches": 15,
+    "requests": 45,
+    "input_tokens": 60215,
+    "output_tokens": 34559,
+    "length_stops": 2,
+    "seconds": 5982.034030765295,
+    "aggregate_output_tps": 5.7771319625172355,
+    "steps_per_second": 3.337159216636233
+  },
+  "committed": {
+    "batches": 28,
+    "requests": 84,
+    "input_tokens": 100139,
+    "output_tokens": 52004,
+    "length_stops": 2,
+    "seconds": 8700.219663020223,
+    "aggregate_output_tps": 5.977320345259784,
+    "steps_per_second": 3.2627911822338564
+  },
+  "counts": {
+    "time": "2026-12-12T23:32:43.357531+08:00",
+    "elapsed": 6065.09687269479,
+    "step": 28,
+    "counts": {
+      "writes": 84,
+      "evolved": 78,
+      "strengthen": 78,
+      "update_neighbor": 17,
+      "neighbor_length_mismatch": 9
+    },
+    "failures": {
+      "evolve": 3
+    },
+    "notes": {
+      "conv-26": 28,
+      "conv-42": 28,
+      "conv-49": 28
+    }
+  },
+  "new_model_calls": 0,
+  "new_tokens": 0,
+  "method": "Nonblocking py-spy samples of cur_len in same active HF batch, monotonic midpoint. One generation step per unfinished lane. No inferred active lane count. Completed-batch throughput counts generated IDs up to and including EOS, excludes padding. Denominator is summed model.generate and output transfer seconds including prefill and JSON constraints, not end-to-end indexing. Reused first attempts carry their original seconds in committed. No changes to the worker.",
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/amem/locomo-amem-tps-20261212-2334.json": "821f4fc38af65a4ccd288f30aeef8a76c1bd1a6d9d484bd0db0ce4fcb1f67d96"
+  },
+  "code": {
+    "scripts/locomo4.py": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89",
+    "scripts/locomo4_first.py": "35fda27739ba06e35e2ddea8192a2357d026bccbbfe0704b2338f928ba5d83f8",
+    "scripts/locomo4_amem.py": "e8e2077af7c0d81b88a7d7fce9ce8f2905fc5d2ab7531c26426c1ecd5c439dfe"
+  }
+}

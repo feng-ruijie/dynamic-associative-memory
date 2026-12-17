@@ -1,10 +1,102 @@
 # 动态关联记忆系统
 
+**课堂报告取数**　[直接阅读实验总览](output/association-final/report.md)　[下载图表、成绩和审查清单](output/association-final/association-results.zip)　[方法和复算](scripts/association_final/README.md)。下载资料包后解压，打开 `index.html` 即可离线查看。共同使用次数实验和任务接续实验分别计分。旧版失败记录和阶段快照供排错使用。
+
+**从 GitHub 克隆后**　使用 Python 3.13，运行 `python -m pip install -r requirements-dev.txt`、`python -B -m pytest -q tests` 和 `python -B -m scripts.current_results`。测试在没有本地研究分词器时会使用临时的词级分词器。仓库包含研究代码、选定发布材料和汇总校验信息。完整的 `--verify` 及从头重放需要本地的逐次运行归档、数据和模型缓存，部分历史文档中的本机路径只供原工作区使用。
+
+**项目日记导入 1.0.1**　[安装包](output/diary-bridge/agentos_memory-1.0.1-py3-none-any.whl) · [导入指南](scripts/diary_bridge/README.md) · [同源日记回归报告](output/diary-bridge/report.md)。固定格式的中英文项目日记由程序读取明确字段，4B 负责理解偏好和当前请求。新导入器从日记恢复了 12,568 条可见事件，统一读取选对 293/600，原生状态规划答对 561/600。
+
+**修复前的同源日记复跑**　[比较结构化事件与从日记抽取的差异](output/diary-replay/report.md)。此前由 4B 重写完整记录时，96/100 段历史没有成功登记任务，V1 证据组正确 71/600，LightMem 原分段 87/600。下列首轮成绩针对不同的历史表示。
+
+**V1 与 LightMem 同题对照**　[逐题查看 600 道请求的证据和原答](output/v1/comparison.html) · [同预算对照图](output/v1/figures/v1-vs-lightmem.png) · [研究报告](output/v1/report.md)。同一个 4B 读取器在自建项目日记上选择任务、材料或追问，V1 证据组正确 290/600，LightMem 原分段 87/600，保留全部末轮分段 97/600。原生 V1 的状态规划另行计分。
+
+**V1 任务接续**　[体验四个场景](output/v1/agent-memory.html) · [Python 与 JSON 行接入](agentos_memory/README.md) · [独立基准与判分](output/v1/benchmark/README.md) · [实验交接](HANDOFF.md)。在项目根目录运行 `python -m agentos_memory demo --open` 可以输入自定义请求。仅生成建议，不启动实际任务。
+
+**当前研究入口**　[动态关联的验证结果与局限](HANDOFF.md) · [任务接续模型与用法](scripts/session_return/README.md) · [已采纳回复的检索接口](scripts/trace_holdout/README.md) · [跨会话任务日志和示例](data/task_resume/README.md) · [中断后恢复工具评测](scripts/workflow_trial/README.md)。新接口均为显式启用，原有检索配置继续兼容。
+
+**新聊天从[实验交接页](HANDOFF.md)开始。** MemConflict 的 LightMem 120 题已完成，三类准确度宏平均 **46.67%**。查结果用 `python -B -m scripts.current_results`；交接页列出了只读核验、已完成实验、可复用缓存和历史脚本的适用范围。
+
 组名：OS人能飞；成员：冯瑞杰、赖均朗。
 
 本项目已提供本地端到端 demo：从原始对话生成记忆和内容关联，结合语义检索与使用关系，调用本机小模型回答。所有推理都在本机完成，不需要云端 API 密钥或费用。
 
-**复现入口**提供逐题回答、运行协议、实际配置、模型摘要和测试记录。可以直接复算 120 题的同机对比分数，也可以恢复三段对话的原始记忆图后重新运行评测。[实验复现材料](benchmarks/reproduction/)
+**复现入口**提供逐题回答、运行协议、实际配置、模型摘要和测试记录。可以直接复算 LoCoMo 三段对话 120 题的同机对比分数，也可以恢复这些对话的原始记忆图。[实验复现材料](benchmarks/reproduction/)
+
+MemConflict 的正式生成与判分入口是 `python -m scripts.memconflict_official`，可运行项目检索和 A-MEM 基线，也可导入已保存的回答。[正式运行与旧答案重评](benchmarks/reproduction/README.md#memconflict-正式运行入口)
+
+此前的 32 题读者对照中，17.32 和 13.34 采用项目词级 F1。LoCoMo 三段对话的 120 题采用 A-MEM 作者的 F1 函数。两组的题集、检索流程及其与论文设置的差异见[评测协议自查](benchmarks/reproduction/README.md#2026-12-11-评测协议自查)。
+
+## 逐轮更新用户记忆
+
+每条用户消息逐轮写入。更正用 `--replaces` 指向先前的一条记录。当前检索即使先匹配到旧说法，也会沿更正关系取回有效版本，并跳过以明确假设语开头的发言。查询旧信息时使用 `--view history`；`--view auto` 可识别「更新前」「最初」等明确的历史问法。用 `--as-of` 可以查看某一轮结束时的记忆。
+
+```powershell
+$projectPython = '.\.venv\Scripts\python.exe'
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo append --turn-id t1 --topic 'A 项目上线' --text 'A 项目周五上线。'
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo suggest --topic 'A 项目上线' --text '更正一下，改到周一上线。'
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo append --turn-id t2 --replaces t1 --text '更正一下，改到周一上线。'
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo recall --text 'A 项目哪天上线？'
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo recall --view history --text 'A 项目原来哪天上线？'
+```
+
+`suggest` 只提供候选更正目标。确认后用 `append --replaces` 写入。`recall` 输出原文和来源，`ask` 通过本机 Ollama 生成回答。逐轮实验按提问时已经发生的交互固定证据，另有 LoCoMo 时间切片和两条证据上限的压力测试。
+
+命令行的 `recall` 和 `ask` 默认按词面相似度检索。`--view auto` 用正则判断问题是否在问旧值，再用词面相似度尝试定位对应的更正。这是实验中的规则基线，换一种问法可能改变路由结果。
+
+`--view versions` 按同一条已确认的更正链取证。命中任一版本时，先选当前可见的最新版本，再带上较早版本。版本顺序使用消息序号 `seq`，`--as-of` 可以限定查看到第几条消息。
+
+`receive` 保存收到的原话，并用本机模型寻找可能有关的旧消息。模型能从两句原话中各摘出证据时，系统记下这条可能的更正关系。查到其中一句时，可以在证据预算内一起带出另一句。确认过的更正用 `append --replaces` 提交。
+
+```powershell
+& $projectPython -m associative_memory.live_memory --db runs/live.sqlite --namespace demo receive --turn-id t3 --text 'A 项目现在改在周二上线。'
+```
+
+要从一条消息中分别记住多项事实，可以用 `receive --facts`。原话和能从原话中逐字核对的事实一起保存。`ask --view atom` 用语义检索找原话或事实片段。`linked_atom` 还会带出同一属性的前后版本。`fusion` 合并原话和事实的排序，再读取完整原话。这些视图都支持 `--as-of`。
+
+```powershell
+& $projectPython -m associative_memory.live_memory --db runs/fact-demo.sqlite --namespace demo receive --facts --turn-id t1 --text '我住在里斯本，平时坐电车通勤。'
+& $projectPython -m associative_memory.live_memory --db runs/fact-demo.sqlite --namespace demo ask --view atom --text '我平时怎么通勤？'
+```
+
+`scripts/cupmem_state_smoke.py` 可用固定的更正决定测试 CUPMem 作者的状态存储，检查改后值、旧档案和无关事实。脚本使用独立的上游检出目录，运行时不调用模型。 [CUPMem 原始实现](https://github.com/icedreamc/STALE/tree/ea7d391103a151927cd29d2f01d87597a782bdcb/cup_mem)
+
+一条消息含多个事实时，可按原文中的唯一片段局部更正。例如将 `t1` 中的 `周五` 更新为 `周一`，同一条里的负责人等其他信息会保留。
+
+```powershell
+& $projectPython -m associative_memory.live_memory --db runs/partial-demo.sqlite --namespace demo append --turn-id t1 --text 'A 项目周五上线，负责人是林同学。'
+& $projectPython -m associative_memory.live_memory --db runs/partial-demo.sqlite --namespace demo append --turn-id t2 --replaces t1 --old-text '周五' --text '周一'
+```
+
+尚未确认新值时，可以先给原文中的唯一片段打待核实标记。当前检索会显示标记并保留其他事实，历史视图仍可查原文。用同一个目标和片段写入 `--state confirmed` 可以解除标记。
+
+```powershell
+& $projectPython -m associative_memory.live_memory --db runs/partial-demo.sqlite --namespace demo mark --turn-id check1 --target t2 --quote '周一'
+```
+
+已知要追溯哪次更正时，可用 `--before-update` 直接查询该次更正前的有效版本。下面的查询会返回 `t2` 写入更正之前的上线时间。
+
+```powershell
+& $projectPython -m associative_memory.live_memory --db runs/partial-demo.sqlite --namespace demo recall --before-update t2 --text 'A 项目更正前是哪天上线？'
+```
+
+### 复用 CUPMem 处理状态更正
+
+`associative_memory.cupmem_adapter` 把本项目的对话库接到 CUPMem 原版。CUPMem 负责抽取状态、判断更正、保存旧状态和回答问题。本项目负责读入已保存的对话，并接入同一套本地问答模型和向量检索。适用于居住地、通勤方式等 CUPMem 支持的状态。每次运行按已有消息顺序重建状态，可用 `--as-of` 限定消息范围。直接运行会返回状态，也可传入一条或多条 `--question` 让 CUPMem 回答。 [上游代码及许可证](https://github.com/icedreamc/STALE/tree/ea7d391103a151927cd29d2f01d87597a782bdcb)
+
+默认复用同一项状态的更正和存档。`--full-pipeline` 会启用 CUPMem 原版的跨状态失效推断，包括猜测搬家是否影响其他习惯。
+
+```powershell
+$cupCheckout = '.local/baselines/cupmem-stale'
+git clone --filter=blob:none --sparse https://github.com/icedreamc/STALE.git $cupCheckout
+git -C $cupCheckout checkout --detach ea7d391103a151927cd29d2f01d87597a782bdcb
+git -C $cupCheckout sparse-checkout set cup_mem
+& $projectPython -m pip install --target .local/baselines/cupmem-deps 'openai>=1.0' 'httpx>=0.24'
+& $projectPython -m associative_memory.live_memory --db runs/cupmem-demo.sqlite --namespace demo append --turn-id home1 --text 'I live in Porto as my primary residence.'
+& $projectPython -m associative_memory.live_memory --db runs/cupmem-demo.sqlite --namespace demo append --turn-id home2 --text 'I moved from Porto to Lisbon. Lisbon is my primary residence now.'
+& $projectPython -m associative_memory.cupmem_adapter --db runs/cupmem-demo.sqlite --namespace demo --question 'Which city do I live in now?'
+```
+
+远端局部更正实验的独立答题请求可以用 `--batch-size 8` 批量生成，默认逐条运行。复用已经固定的证据时，可在评分阶段传入 `--reuse-retrieval`，模型权重、证据预算和案例仍按原协议核对。
 
 ## 组员快速上手
 
@@ -37,7 +129,7 @@ Get-FileHash -Algorithm SHA256 '.local/tokenizer/tokenizer.json'
 - 从 `main` 开工作分支，完成后提交合并请求。实验改动附上样本编号、模型、评分设置和结果摘要，方便另一位组员复核。
 - 本机缓存和新的运行输出放在 `.local/` 或 `runs/`。已完成实验的逐题结果和运行设置见[实验复现材料](benchmarks/reproduction/)。
 - 已完成三段对话共 120 题的同机对比。我们冻结检索后的得分为 41.60，A-MEM 作者实现为 24.49。两边共用作者回答提示和向量模型时，我们的记忆得 34.80。题型分数和拒答统计见[三段对话汇总](benchmarks/locomo/three_dialogues.json)。
-- 待做的外部对照优先选 HeLa-Mem 和 LightMem，分别检验动态反馈和建库成本。先跑预先固定的一段对话 40 题，沿用同一个本地回答模型和同一套评分规则。
+- LightMem 已在固定的 MemConflict 120 题上完成扩测。项目方法与 A-MEM 在该题单上的同配置结果仍待测；历史提议中的 HeLa-Mem 尚未列入已验证结果。[最新状态](HANDOFF.md)
 
 使用 LoCoMo 时，从官方仓库下载固定版本的数据，再按需生成本地子集。
 

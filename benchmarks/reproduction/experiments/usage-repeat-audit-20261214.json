@@ -1,0 +1,80 @@
+{
+  "recorded": "2026-12-14T18:56:19.389653+08:00",
+  "status": "complete offline descriptive audit",
+  "scope": "18 synthetic dialogue scenes, 36 test questions under each of two histories and each of three orders. Same 36 questions, never pool as independent observations. Only the 128-token log.",
+  "method": "Per 4-request support history, count unordered pairs of retrieved sources. Repeated means selected together at least twice. Target means both endpoints belong to the three annotated test sources. A=r01..03, B=r04..06. Topic and gold used for post hoc counting only. Cross-checked logged memory coactivation counts.",
+  "limitations": "Co-retrieval is not model citation or ground-truth usage. An off-target pair is not necessarily harmful. No claim of causality. The LoCoMo full-oracle pair counts use different supervision.",
+  "reused_experiment": "benchmarks/reproduction/experiments/usage-bf16-20261212.json",
+  "model": "Historical Qwen3.5-4B and Qwen3-Embedding-0.6B BF16. No inference in this audit.",
+  "model_calls": 0,
+  "token_input": 0,
+  "token_output": 0,
+  "api_cny": 0,
+  "build_calls": 0,
+  "seconds": 0.04440729999987525,
+  "by_order_and_history": {
+    "0/same": {
+      "n": 36,
+      "any_target_repeat": 30,
+      "all_three_repeated": 5,
+      "any_repeat": 36,
+      "repeated": 77,
+      "on_target": 47,
+      "off_target": 30
+    },
+    "0/other": {
+      "n": 36,
+      "any_target_repeat": 0,
+      "all_three_repeated": 0,
+      "any_repeat": 36,
+      "repeated": 77,
+      "on_target": 0,
+      "off_target": 77
+    },
+    "1/same": {
+      "n": 36,
+      "any_target_repeat": 30,
+      "all_three_repeated": 5,
+      "any_repeat": 36,
+      "repeated": 78,
+      "on_target": 48,
+      "off_target": 30
+    },
+    "1/other": {
+      "n": 36,
+      "any_target_repeat": 0,
+      "all_three_repeated": 0,
+      "any_repeat": 36,
+      "repeated": 78,
+      "on_target": 0,
+      "off_target": 78
+    },
+    "2/same": {
+      "n": 36,
+      "any_target_repeat": 30,
+      "all_three_repeated": 5,
+      "any_repeat": 36,
+      "repeated": 79,
+      "on_target": 48,
+      "off_target": 31
+    },
+    "2/other": {
+      "n": 36,
+      "any_target_repeat": 0,
+      "all_three_repeated": 0,
+      "any_repeat": 36,
+      "repeated": 79,
+      "on_target": 0,
+      "off_target": 79
+    }
+  },
+  "artifacts": {
+    "benchmarks/reproduction/experiments/usage-bf16-20261212.json": "1755fa5499d9027d3e5852f9b1fb47529888a30dc765ff0693ca16354dd27dda",
+    "runs/usage-repeat-audit-20261214/by-history.json": "177ffa01d47566aeafdff3cc7e47cc609a8c3b0b3abdd2407cad8e371d06ae97",
+    "runs/usage-repeat-audit-20261214/audit.py": "77ec08f5d7e3c81b2bb925f063228aa54bfead72bf63e2f4b476cc229d57b6fe",
+    "runs/usage-bf16-20261212/questions.txt": "ea943587545d7d51f5ee4599cc72df4527444d7ec0c55652f2880bd62f6bef64",
+    "runs/usage-bf16-20261212/supports.jsonl": "f0ceee9eadee6b517ca510362313ab4d36df92b6a788d3032700a0c09906ac2b",
+    "runs/usage-bf16-20261212/supports.txt": "990c08479b0a773118a24cae92536083e33ae13ebeed688fec903c4629ec847e",
+    "runs/usage-bf16-20261212/facts.txt": "a36c718c11bc8a707776d33d26b780433bc5f8cb7547c3112eb90dea4d438778"
+  }
+}

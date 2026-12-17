@@ -1,0 +1,158 @@
+{
+  "recorded": "2026-12-12T22:19:59.077446+08:00",
+  "scope": "Diagnostic, fixed answers, no model inference. Weights replace only category shares, not questions, dialogue coverage or within-category selection. Anchor IDs trace the source of a fact, not preservation of every detail. Exclude malformed and empty IDs. Self-judge, where present, uses LightMem prompts and same BF16 model as answerer. No score edits.",
+  "status": "complete",
+  "all": {
+    "n": 96,
+    "amem": 29.757240554741088,
+    "locomo": 31.1905414879387,
+    "self_judge": 63.541666666666664,
+    "zero": 27,
+    "median_reference_words": 3.0,
+    "median_answer_words": 6.0
+  },
+  "full_1_4_counts": {
+    "2": 321,
+    "3": 96,
+    "1": 282,
+    "4": 841
+  },
+  "categories": {
+    "2": {
+      "n": 24,
+      "amem": 25.740991974162107,
+      "locomo": 29.323552660284907,
+      "self_judge": 70.83333333333334,
+      "zero": 6,
+      "median_reference_words": 4.0,
+      "median_answer_words": 7.0
+    },
+    "3": {
+      "n": 24,
+      "amem": 17.8917034317492,
+      "locomo": 19.557650889674154,
+      "self_judge": 50.0,
+      "zero": 8,
+      "median_reference_words": 3.5,
+      "median_answer_words": 6.0
+    },
+    "1": {
+      "n": 24,
+      "amem": 27.748376848986606,
+      "locomo": 27.3669532627866,
+      "self_judge": 62.5,
+      "zero": 7,
+      "median_reference_words": 3.5,
+      "median_answer_words": 6.0
+    },
+    "4": {
+      "n": 24,
+      "amem": 47.64788996406644,
+      "locomo": 48.51400913900914,
+      "self_judge": 70.83333333333334,
+      "zero": 6,
+      "median_reference_words": 3.0,
+      "median_answer_words": 6.0
+    }
+  },
+  "reweighted_only": {
+    "amem": 37.5827140807455,
+    "locomo": 38.836465841151096
+  },
+  "valid_anchor_labels": 91,
+  "anchor_recall_pct": {
+    "bank": 91.53013653013653,
+    "top10": 54.76499690785405,
+    "top60": 71.5001665001665
+  },
+  "anchor_support": {
+    "missing_before_retrieval": {
+      "n": 16,
+      "amem": 22.0232799338904,
+      "locomo": 22.197540629363136,
+      "self_judge": 62.5,
+      "zero": 5,
+      "median_reference_words": 4.0,
+      "median_answer_words": 5.5
+    },
+    "lost_during_ranking": {
+      "n": 22,
+      "amem": 9.124165308375835,
+      "locomo": 12.70054440508986,
+      "self_judge": 22.727272727272727,
+      "zero": 14,
+      "median_reference_words": 3.0,
+      "median_answer_words": 6.0
+    },
+    "all_retrieved": {
+      "n": 53,
+      "amem": 41.306316796936976,
+      "locomo": 42.30790313809182,
+      "self_judge": 83.01886792452831,
+      "zero": 8,
+      "median_reference_words": 3,
+      "median_answer_words": 6
+    }
+  },
+  "unique_anchors_mean": 48.84375,
+  "over_six_words": 39,
+  "seconds": 2.818748099998629,
+  "sha256": {
+    "data/locomo/locomo10.json": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    ".local/baselines/locomo_evaluation.py": "8e3be5d57ff2ff9ec5cd05939592f468c5f3f1fd95d13e431932bdf6bf0fd6fd",
+    "scripts/locomo4_diagnose.py": "0b90f98f677f9d8c0aa63b8f2f50608f953f23f9e36134757059386384b0e0de",
+    "runs/locomo-4b-official-20261212/first/lightmem/scores.json": "b3758930b2547337c75fe5e2abdb07ca4b9b0d5c9d2017800e6671c096a03535",
+    "runs/locomo-4b-official-20261212/first/diagnostic-with-judge/review.json": "1d8a52331afac6a951b280567437e51e04df2acc12c2094effec331017518730",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-26-post.json": "b4167316b2e35d036584239e61694bbe15bb43530d6aad2e3b56da6a103e90b1",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-42-post.json": "47efc69fa5953af98fd6214069fde9a2982386a6cd108709e9905193d61ba9a8",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-49-post.json": "8ac1b03545bf4b9ffe3b474c0d7360931e2b8130f26e5411fdcc116c69dd7f4e",
+    "runs/locomo-4b-official-20261212/first/self_judge/result.json": "b1894d5ecf351a7b331f70f405d1c1aded876841f6e588bb94c07032ccb26d02"
+  },
+  "method": "Frozen 96 first LightMem answers. Extra text generation only for the self-judge, same Qwen3.5-4B BF16. Official LightMem ACCURACY_PROMPT and evaluate_llm_judge. JSON object, greedy, no retries, no label-driven edits. Distinct from independent judges and paper-wide results.",
+  "judge_cost": {
+    "batches": 9,
+    "seconds": 101.40129904448986,
+    "input_tokens": 44783,
+    "output_tokens": 808,
+    "calls": 96
+  },
+  "judge_seconds_including_load": 173.945880074054,
+  "correct": 61,
+  "parse_failures": 0,
+  "judge_model": {
+    "model": "Qwen3.5-4B",
+    "device": "cuda:0",
+    "dtype": "torch.bfloat16",
+    "attention": "eager",
+    "parameters_by_dtype": {
+      "torch.bfloat16": 723
+    },
+    "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+  },
+  "zero_f1_self_judged_correct": 5,
+  "sources": [
+    "https://github.com/snap-research/locomo/blob/cbfbc1dba6bc53d00625212a0f22d55ffee7c1fc/task_eval/evaluation.py",
+    "https://github.com/zjunlp/LightMem/tree/80211869f55e9c2276a7e7f564356d6cb03b7d8c/experiments/locomo"
+  ],
+  "examples": [
+    "conv-26:17 July 2023 appears parenthesized in prediction. Token-set F1 zero, official LoCoMo F1 two thirds, judge accepts.",
+    "conv-49:111 swimming appears in memory ranked 11; prediction only mentions low-impact exercise.",
+    "conv-42:135 family omitted but 4B judge accepts making the recipe. Same-model judging can be lenient."
+  ],
+  "history": "See locomo-lightmem-4b-first-20261212.json for all generation, indexing, failure and cost details. This analysis did not generate answers or change their scores.",
+  "artifacts": {
+    "data/locomo/locomo10.json": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "scripts/locomo4_diagnose.py": "0b90f98f677f9d8c0aa63b8f2f50608f953f23f9e36134757059386384b0e0de",
+    "runs/locomo-4b-official-20261212/first/lightmem/scores.json": "b3758930b2547337c75fe5e2abdb07ca4b9b0d5c9d2017800e6671c096a03535",
+    "runs/locomo-4b-official-20261212/first/diagnostic-with-judge/review.json": "1d8a52331afac6a951b280567437e51e04df2acc12c2094effec331017518730",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-26-post.json": "b4167316b2e35d036584239e61694bbe15bb43530d6aad2e3b56da6a103e90b1",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-42-post.json": "47efc69fa5953af98fd6214069fde9a2982386a6cd108709e9905193d61ba9a8",
+    "runs/locomo-4b-official-20261212/first/lightmem/conv-49-post.json": "8ac1b03545bf4b9ffe3b474c0d7360931e2b8130f26e5411fdcc116c69dd7f4e",
+    "runs/locomo-4b-official-20261212/first/self_judge/result.json": "b1894d5ecf351a7b331f70f405d1c1aded876841f6e588bb94c07032ccb26d02",
+    "runs/locomo-4b-official-20261212/judge.tar.gz": "df9edb441d4308580eed65b61045956ebec4814e8cdb9c7d2a80de710d024493",
+    "runs/locomo-4b-official-20261212/first/self_judge/plan.json": "19db00d14ca060c89e9adfec62ccacd6cc13447173ce81b41b1a715b025dcb86",
+    "scripts/locomo4_light_judge.py": "f77ad357ed8b1aa08b139065825e37df33d10f582199513e520f8cd41a2d0206",
+    "runs/locomo-4b-official-20261212/first/diagnostic-with-judge/summary.json": "a12a32b89df48f533c065c8b118ddd0291d0ec8defbaf4c95c160a93abbef16a"
+  }
+}

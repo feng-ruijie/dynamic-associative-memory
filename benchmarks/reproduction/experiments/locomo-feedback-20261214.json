@@ -1,0 +1,5641 @@
+{
+  "status": "complete retrieval study",
+  "checks": {
+    "selections": 3456,
+    "distinct_texts": 552,
+    "matched_2000": 480,
+    "worker_seconds": {
+      "conv-26": 73.85527796018869,
+      "conv-42": 72.45062138978392,
+      "conv-49": 79.23019504453987
+    }
+  },
+  "support": {
+    "conv-26": {
+      "counts": {
+        "shown": {
+          "events": 36,
+          "multi": 36,
+          "sources": 1142,
+          "unique": 316,
+          "edges": 11177
+        },
+        "cited": {
+          "events": 22,
+          "multi": 3,
+          "sources": 27,
+          "unique": 24,
+          "edges": 8
+        },
+        "gold_seen": {
+          "events": 36,
+          "multi": 3,
+          "sources": 42,
+          "unique": 33,
+          "edges": 10
+        },
+        "gold": {
+          "events": 36,
+          "multi": 5,
+          "sources": 45,
+          "unique": 36,
+          "edges": 15
+        }
+      },
+      "valid": 36,
+      "rewiring": {
+        "attempts": 500,
+        "swaps": 174,
+        "edges": 15,
+        "changed": 11
+      },
+      "edge_seconds": 0.00011860858649015427,
+      "config": {
+        "direct_k": 48,
+        "seed_k": 10,
+        "semantic_degree_cap": 5,
+        "usage_degree_cap": 5,
+        "max_selected_nodes": 40,
+        "semantic_threshold": 0.6,
+        "beta_semantic": 0.12,
+        "beta_usage": 0.25,
+        "budget_bytes": 16000,
+        "retention": 0.98,
+        "learning_rate": 0.1,
+        "max_weight": 1.0,
+        "budget_tokens": 2000,
+        "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "encoder_id": "qwen3-embedding:0.6b",
+        "embedding_digest": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+        "evidence_layout": "compact"
+      }
+    },
+    "conv-42": {
+      "counts": {
+        "shown": {
+          "events": 36,
+          "multi": 36,
+          "sources": 1204,
+          "unique": 437,
+          "edges": 13482
+        },
+        "cited": {
+          "events": 21,
+          "multi": 4,
+          "sources": 31,
+          "unique": 27,
+          "edges": 20
+        },
+        "gold_seen": {
+          "events": 31,
+          "multi": 2,
+          "sources": 35,
+          "unique": 30,
+          "edges": 7
+        },
+        "gold": {
+          "events": 36,
+          "multi": 5,
+          "sources": 48,
+          "unique": 42,
+          "edges": 40
+        }
+      },
+      "valid": 36,
+      "rewiring": {
+        "attempts": 500,
+        "swaps": 44,
+        "edges": 40,
+        "changed": 8
+      },
+      "edge_seconds": 0.00016828440129756927,
+      "config": {
+        "direct_k": 48,
+        "seed_k": 10,
+        "semantic_degree_cap": 5,
+        "usage_degree_cap": 5,
+        "max_selected_nodes": 40,
+        "semantic_threshold": 0.6,
+        "beta_semantic": 0.12,
+        "beta_usage": 0.25,
+        "budget_bytes": 16000,
+        "retention": 0.98,
+        "learning_rate": 0.1,
+        "max_weight": 1.0,
+        "budget_tokens": 2000,
+        "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "encoder_id": "qwen3-embedding:0.6b",
+        "embedding_digest": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+        "evidence_layout": "compact"
+      }
+    },
+    "conv-49": {
+      "counts": {
+        "shown": {
+          "events": 36,
+          "multi": 36,
+          "sources": 1172,
+          "unique": 385,
+          "edges": 13190
+        },
+        "cited": {
+          "events": 23,
+          "multi": 6,
+          "sources": 31,
+          "unique": 25,
+          "edges": 11
+        },
+        "gold_seen": {
+          "events": 33,
+          "multi": 3,
+          "sources": 36,
+          "unique": 34,
+          "edges": 3
+        },
+        "gold": {
+          "events": 36,
+          "multi": 5,
+          "sources": 49,
+          "unique": 43,
+          "edges": 26
+        }
+      },
+      "valid": 36,
+      "rewiring": {
+        "attempts": 500,
+        "swaps": 332,
+        "edges": 26,
+        "changed": 25
+      },
+      "edge_seconds": 0.00017172656953334808,
+      "config": {
+        "direct_k": 48,
+        "seed_k": 10,
+        "semantic_degree_cap": 5,
+        "usage_degree_cap": 5,
+        "max_selected_nodes": 40,
+        "semantic_threshold": 0.6,
+        "beta_semantic": 0.12,
+        "beta_usage": 0.25,
+        "budget_bytes": 16000,
+        "retention": 0.98,
+        "learning_rate": 0.1,
+        "max_weight": 1.0,
+        "budget_tokens": 2000,
+        "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "encoder_id": "qwen3-embedding:0.6b",
+        "embedding_digest": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+        "evidence_layout": "compact"
+      }
+    }
+  },
+  "overall": {
+    "512": {
+      "n": 96,
+      "valid": 91,
+      "missing": 90,
+      "reach": {
+        "history": {
+          "sources": 8,
+          "questions": 5,
+          "gross_points": 3.126635269492412
+        },
+        "multi": {
+          "sources": 3,
+          "questions": 2,
+          "gross_points": 0.8895866038723181
+        },
+        "seed": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "propagated": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "added": {
+          "sources": 0,
+          "questions": 0,
+          "gross_points": 0.0
+        }
+      },
+      "arms": {
+        "bare": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static": {
+          "recall": 62.04343275771848,
+          "complete": 48,
+          "tokens": 47800,
+          "mean_tokens": 497.9166666666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 3.453689167974882,
+              "better": 4,
+              "worse": 0,
+              "tied": 87
+            },
+            "complete": {
+              "points": 3.296703296703297,
+              "better": 3,
+              "worse": 0,
+              "tied": 88
+            },
+            "changed": 28
+          }
+        },
+        "shown": {
+          "recall": 57.647828362114076,
+          "complete": 44,
+          "tokens": 47784,
+          "mean_tokens": 497.75,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": -0.9419152276295133,
+              "better": 1,
+              "worse": 1,
+              "tied": 89
+            },
+            "complete": {
+              "points": -1.098901098901099,
+              "better": 0,
+              "worse": 1,
+              "tied": 90
+            },
+            "changed": 51
+          }
+        },
+        "cited": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "gold": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "gold_seen": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "shuffled_gold": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static_gold": {
+          "recall": 62.04343275771848,
+          "complete": 48,
+          "tokens": 47800,
+          "mean_tokens": 497.9166666666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 3.453689167974882,
+              "better": 4,
+              "worse": 0,
+              "tied": 87
+            },
+            "complete": {
+              "points": 3.296703296703297,
+              "better": 3,
+              "worse": 0,
+              "tied": 88
+            },
+            "changed": 28
+          }
+        },
+        "combined": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47811,
+          "mean_tokens": 498.03125,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        },
+        "gold_combined": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47778,
+          "mean_tokens": 497.6875,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        },
+        "gold_direct": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47778,
+          "mean_tokens": 497.6875,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        },
+        "gold_pair": {
+          "recall": 58.58974358974359,
+          "complete": 45,
+          "tokens": 47779,
+          "mean_tokens": 497.6979166666667,
+          "max_tokens": 512,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        }
+      },
+      "contrasts": {
+        "gold_vs_static": {
+          "recall": {
+            "points": -3.453689167974882,
+            "better": 0,
+            "worse": 4,
+            "tied": 87
+          },
+          "complete": {
+            "points": -3.296703296703297,
+            "better": 0,
+            "worse": 3,
+            "tied": 88
+          },
+          "changed": 28
+        },
+        "gold_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_vs_gold_seen": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_vs_shuffled_gold": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "static_gold_vs_static": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_combined_vs_combined": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 2
+        },
+        "gold_combined_vs_gold_direct": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_pair_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        }
+      }
+    },
+    "1024": {
+      "n": 96,
+      "valid": 91,
+      "missing": 78,
+      "reach": {
+        "history": {
+          "sources": 4,
+          "questions": 3,
+          "gross_points": 1.4390371533228676
+        },
+        "multi": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "seed": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "propagated": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "added": {
+          "sources": 0,
+          "questions": 0,
+          "gross_points": 0.0
+        }
+      },
+      "arms": {
+        "bare": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97014,
+          "mean_tokens": 1010.5625,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static": {
+          "recall": 68.49293563579278,
+          "complete": 55,
+          "tokens": 97033,
+          "mean_tokens": 1010.7604166666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 1.465201465201465,
+              "better": 2,
+              "worse": 0,
+              "tied": 89
+            },
+            "complete": {
+              "points": 2.197802197802198,
+              "better": 2,
+              "worse": 0,
+              "tied": 89
+            },
+            "changed": 28
+          }
+        },
+        "shown": {
+          "recall": 67.96964939822082,
+          "complete": 53,
+          "tokens": 96922,
+          "mean_tokens": 1009.6041666666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.9419152276295133,
+              "better": 2,
+              "worse": 2,
+              "tied": 87
+            },
+            "complete": {
+              "points": 0,
+              "better": 1,
+              "worse": 1,
+              "tied": 89
+            },
+            "changed": 47
+          }
+        },
+        "cited": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97021,
+          "mean_tokens": 1010.6354166666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        },
+        "gold": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97014,
+          "mean_tokens": 1010.5625,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "gold_seen": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97014,
+          "mean_tokens": 1010.5625,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "shuffled_gold": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97014,
+          "mean_tokens": 1010.5625,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static_gold": {
+          "recall": 68.49293563579278,
+          "complete": 55,
+          "tokens": 97033,
+          "mean_tokens": 1010.7604166666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 1.465201465201465,
+              "better": 2,
+              "worse": 0,
+              "tied": 89
+            },
+            "complete": {
+              "points": 2.197802197802198,
+              "better": 2,
+              "worse": 0,
+              "tied": 89
+            },
+            "changed": 28
+          }
+        },
+        "combined": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97014,
+          "mean_tokens": 1010.5625,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "gold_combined": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97017,
+          "mean_tokens": 1010.59375,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 3
+          }
+        },
+        "gold_direct": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97021,
+          "mean_tokens": 1010.6354166666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 2
+          }
+        },
+        "gold_pair": {
+          "recall": 67.02773417059132,
+          "complete": 53,
+          "tokens": 97018,
+          "mean_tokens": 1010.6041666666666,
+          "max_tokens": 1024,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        }
+      },
+      "contrasts": {
+        "gold_vs_static": {
+          "recall": {
+            "points": -1.465201465201465,
+            "better": 0,
+            "worse": 2,
+            "tied": 89
+          },
+          "complete": {
+            "points": -2.197802197802198,
+            "better": 0,
+            "worse": 2,
+            "tied": 89
+          },
+          "changed": 28
+        },
+        "gold_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        },
+        "gold_vs_gold_seen": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_vs_shuffled_gold": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "static_gold_vs_static": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_combined_vs_combined": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 3
+        },
+        "gold_combined_vs_gold_direct": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        },
+        "gold_pair_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 2
+        }
+      }
+    },
+    "2000": {
+      "n": 96,
+      "valid": 91,
+      "missing": 60,
+      "reach": {
+        "history": {
+          "sources": 4,
+          "questions": 3,
+          "gross_points": 1.4390371533228676
+        },
+        "multi": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "seed": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "propagated": {
+          "sources": 2,
+          "questions": 1,
+          "gross_points": 0.7326007326007326
+        },
+        "added": {
+          "sources": 0,
+          "questions": 0,
+          "gross_points": 0.0
+        }
+      },
+      "arms": {
+        "bare": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190563,
+          "mean_tokens": 1985.03125,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static": {
+          "recall": 75.29042386185243,
+          "complete": 60,
+          "tokens": 190567,
+          "mean_tokens": 1985.0729166666667,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.26640026640026643,
+              "better": 1,
+              "worse": 1,
+              "tied": 89
+            },
+            "complete": {
+              "points": 1.098901098901099,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "changed": 37
+          }
+        },
+        "shown": {
+          "recall": 75.39032396175254,
+          "complete": 60,
+          "tokens": 190609,
+          "mean_tokens": 1985.5104166666667,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.36630036630036633,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "complete": {
+              "points": 1.098901098901099,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "changed": 67
+          }
+        },
+        "cited": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190549,
+          "mean_tokens": 1984.8854166666667,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 1
+          }
+        },
+        "gold": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190563,
+          "mean_tokens": 1985.03125,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "gold_seen": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190563,
+          "mean_tokens": 1985.03125,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "shuffled_gold": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190563,
+          "mean_tokens": 1985.03125,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        },
+        "static_gold": {
+          "recall": 75.29042386185243,
+          "complete": 60,
+          "tokens": 190545,
+          "mean_tokens": 1984.84375,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.26640026640026643,
+              "better": 1,
+              "worse": 1,
+              "tied": 89
+            },
+            "complete": {
+              "points": 1.098901098901099,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "changed": 38
+          }
+        },
+        "combined": {
+          "recall": 75.39032396175254,
+          "complete": 60,
+          "tokens": 190540,
+          "mean_tokens": 1984.7916666666667,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.36630036630036633,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "complete": {
+              "points": 1.098901098901099,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "changed": 6
+          }
+        },
+        "gold_combined": {
+          "recall": 75.39032396175254,
+          "complete": 59,
+          "tokens": 190620,
+          "mean_tokens": 1985.625,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.3663003663003663,
+              "better": 1,
+              "worse": 0,
+              "tied": 90
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 10
+          }
+        },
+        "gold_direct": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190628,
+          "mean_tokens": 1985.7083333333333,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 9
+          }
+        },
+        "gold_pair": {
+          "recall": 75.02402359545218,
+          "complete": 59,
+          "tokens": 190563,
+          "mean_tokens": 1985.03125,
+          "max_tokens": 2000,
+          "vs_bare": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 91
+            },
+            "changed": 0
+          }
+        }
+      },
+      "contrasts": {
+        "gold_vs_static": {
+          "recall": {
+            "points": -0.26640026640026643,
+            "better": 1,
+            "worse": 1,
+            "tied": 89
+          },
+          "complete": {
+            "points": -1.098901098901099,
+            "better": 0,
+            "worse": 1,
+            "tied": 90
+          },
+          "changed": 37
+        },
+        "gold_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        },
+        "gold_vs_gold_seen": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "gold_vs_shuffled_gold": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 0
+        },
+        "static_gold_vs_static": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        },
+        "gold_combined_vs_combined": {
+          "recall": {
+            "points": -6.100126508929432e-17,
+            "better": 1,
+            "worse": 1,
+            "tied": 89
+          },
+          "complete": {
+            "points": -1.098901098901099,
+            "better": 0,
+            "worse": 1,
+            "tied": 90
+          },
+          "changed": 10
+        },
+        "gold_combined_vs_gold_direct": {
+          "recall": {
+            "points": 0.3663003663003663,
+            "better": 1,
+            "worse": 0,
+            "tied": 90
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        },
+        "gold_pair_vs_cited": {
+          "recall": {
+            "points": 0.0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "complete": {
+            "points": 0,
+            "better": 0,
+            "worse": 0,
+            "tied": 91
+          },
+          "changed": 1
+        }
+      }
+    }
+  },
+  "by_dialogue": {
+    "conv-26": {
+      "512": {
+        "n": 32,
+        "valid": 30,
+        "missing": 29,
+        "reach": {
+          "history": {
+            "sources": 1,
+            "questions": 1,
+            "gross_points": 1.6666666666666667
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16001,
+            "mean_tokens": 500.03125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 6
+            }
+          },
+          "shown": {
+            "recall": 46.666666666666664,
+            "complete": 12,
+            "tokens": 15922,
+            "mean_tokens": 497.5625,
+            "max_tokens": 510,
+            "vs_bare": {
+              "recall": {
+                "points": -3.3333333333333335,
+                "better": 0,
+                "worse": 1,
+                "tied": 29
+              },
+              "complete": {
+                "points": -3.3333333333333335,
+                "better": 0,
+                "worse": 1,
+                "tied": 29
+              },
+              "changed": 17
+            }
+          },
+          "cited": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16001,
+            "mean_tokens": 500.03125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 6
+            }
+          },
+          "combined": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_combined": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_direct": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_pair": {
+            "recall": 50.0,
+            "complete": 13,
+            "tokens": 16009,
+            "mean_tokens": 500.28125,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 6
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          }
+        }
+      },
+      "1024": {
+        "n": 32,
+        "valid": 30,
+        "missing": 27,
+        "reach": {
+          "history": {
+            "sources": 1,
+            "questions": 1,
+            "gross_points": 1.6666666666666667
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 58.333333333333336,
+            "complete": 16,
+            "tokens": 32360,
+            "mean_tokens": 1011.25,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 3.3333333333333335,
+                "better": 1,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 3.3333333333333335,
+                "better": 1,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 10
+            }
+          },
+          "shown": {
+            "recall": 56.666666666666664,
+            "complete": 15,
+            "tokens": 32201,
+            "mean_tokens": 1006.28125,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 1.6666666666666667,
+                "better": 1,
+                "worse": 1,
+                "tied": 28
+              },
+              "complete": {
+                "points": 0,
+                "better": 1,
+                "worse": 1,
+                "tied": 28
+              },
+              "changed": 25
+            }
+          },
+          "cited": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 58.333333333333336,
+            "complete": 16,
+            "tokens": 32360,
+            "mean_tokens": 1011.25,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 3.3333333333333335,
+                "better": 1,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 3.3333333333333335,
+                "better": 1,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 10
+            }
+          },
+          "combined": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_combined": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32315,
+            "mean_tokens": 1009.84375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 1
+            }
+          },
+          "gold_direct": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_pair": {
+            "recall": 55.00000000000001,
+            "complete": 15,
+            "tokens": 32319,
+            "mean_tokens": 1009.96875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": -3.3333333333333335,
+              "better": 0,
+              "worse": 1,
+              "tied": 29
+            },
+            "complete": {
+              "points": -3.3333333333333335,
+              "better": 0,
+              "worse": 1,
+              "tied": 29
+            },
+            "changed": 10
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 1
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 1
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          }
+        }
+      },
+      "2000": {
+        "n": 32,
+        "valid": 30,
+        "missing": 22,
+        "reach": {
+          "history": {
+            "sources": 1,
+            "questions": 1,
+            "gross_points": 1.6666666666666667
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63507,
+            "mean_tokens": 1984.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 13
+            }
+          },
+          "shown": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63531,
+            "mean_tokens": 1985.34375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 27
+            }
+          },
+          "cited": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63507,
+            "mean_tokens": 1984.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 13
+            }
+          },
+          "combined": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63501,
+            "mean_tokens": 1984.40625,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 1
+            }
+          },
+          "gold_combined": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63514,
+            "mean_tokens": 1984.8125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 2
+            }
+          },
+          "gold_direct": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63514,
+            "mean_tokens": 1984.8125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 2
+            }
+          },
+          "gold_pair": {
+            "recall": 64.44444444444444,
+            "complete": 17,
+            "tokens": 63494,
+            "mean_tokens": 1984.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 13
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 1
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 30
+            },
+            "changed": 0
+          }
+        }
+      }
+    },
+    "conv-42": {
+      "512": {
+        "n": 32,
+        "valid": 32,
+        "missing": 21,
+        "reach": {
+          "history": {
+            "sources": 2,
+            "questions": 2,
+            "gross_points": 3.90625
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 71.82291666666667,
+            "complete": 20,
+            "tokens": 15831,
+            "mean_tokens": 494.71875,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 6.25,
+                "better": 2,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 6.25,
+                "better": 2,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 11
+            }
+          },
+          "shown": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15892,
+            "mean_tokens": 496.625,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 15
+            }
+          },
+          "cited": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 71.82291666666667,
+            "complete": 20,
+            "tokens": 15831,
+            "mean_tokens": 494.71875,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 6.25,
+                "better": 2,
+                "worse": 0,
+                "tied": 30
+              },
+              "complete": {
+                "points": 6.25,
+                "better": 2,
+                "worse": 0,
+                "tied": 30
+              },
+              "changed": 11
+            }
+          },
+          "combined": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15854,
+            "mean_tokens": 495.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold_combined": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15821,
+            "mean_tokens": 494.40625,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold_direct": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15821,
+            "mean_tokens": 494.40625,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold_pair": {
+            "recall": 65.57291666666667,
+            "complete": 18,
+            "tokens": 15822,
+            "mean_tokens": 494.4375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": -6.25,
+              "better": 0,
+              "worse": 2,
+              "tied": 30
+            },
+            "complete": {
+              "points": -6.25,
+              "better": 0,
+              "worse": 2,
+              "tied": 30
+            },
+            "changed": 11
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 2
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          }
+        }
+      },
+      "1024": {
+        "n": 32,
+        "valid": 32,
+        "missing": 16,
+        "reach": {
+          "history": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32343,
+            "mean_tokens": 1010.71875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32342,
+            "mean_tokens": 1010.6875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 9
+            }
+          },
+          "shown": {
+            "recall": 80.41666666666667,
+            "complete": 22,
+            "tokens": 32360,
+            "mean_tokens": 1011.25,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 1.5625,
+                "better": 1,
+                "worse": 0,
+                "tied": 31
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 7
+            }
+          },
+          "cited": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32350,
+            "mean_tokens": 1010.9375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32343,
+            "mean_tokens": 1010.71875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32343,
+            "mean_tokens": 1010.71875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32343,
+            "mean_tokens": 1010.71875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32342,
+            "mean_tokens": 1010.6875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 9
+            }
+          },
+          "combined": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32343,
+            "mean_tokens": 1010.71875,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "gold_combined": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32347,
+            "mean_tokens": 1010.84375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold_direct": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32347,
+            "mean_tokens": 1010.84375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold_pair": {
+            "recall": 78.85416666666667,
+            "complete": 22,
+            "tokens": 32347,
+            "mean_tokens": 1010.84375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 9
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 1
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 1
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 2
+          }
+        }
+      },
+      "2000": {
+        "n": 32,
+        "valid": 32,
+        "missing": 10,
+        "reach": {
+          "history": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "multi": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "seed": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "propagated": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63539,
+            "mean_tokens": 1985.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63513,
+            "mean_tokens": 1984.78125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 11
+            }
+          },
+          "shown": {
+            "recall": 86.875,
+            "complete": 25,
+            "tokens": 63558,
+            "mean_tokens": 1986.1875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 1.0416666666666667,
+                "better": 1,
+                "worse": 0,
+                "tied": 31
+              },
+              "complete": {
+                "points": 3.125,
+                "better": 1,
+                "worse": 0,
+                "tied": 31
+              },
+              "changed": 16
+            }
+          },
+          "cited": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63525,
+            "mean_tokens": 1985.15625,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 1
+            }
+          },
+          "gold": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63539,
+            "mean_tokens": 1985.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63539,
+            "mean_tokens": 1985.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63539,
+            "mean_tokens": 1985.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63513,
+            "mean_tokens": 1984.78125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 11
+            }
+          },
+          "combined": {
+            "recall": 86.875,
+            "complete": 25,
+            "tokens": 63496,
+            "mean_tokens": 1984.25,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 1.0416666666666667,
+                "better": 1,
+                "worse": 0,
+                "tied": 31
+              },
+              "complete": {
+                "points": 3.125,
+                "better": 1,
+                "worse": 0,
+                "tied": 31
+              },
+              "changed": 4
+            }
+          },
+          "gold_combined": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63562,
+            "mean_tokens": 1986.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 5
+            }
+          },
+          "gold_direct": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63562,
+            "mean_tokens": 1986.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 5
+            }
+          },
+          "gold_pair": {
+            "recall": 85.83333333333333,
+            "complete": 24,
+            "tokens": 63539,
+            "mean_tokens": 1985.59375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 32
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 11
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 1
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": -1.0416666666666667,
+              "better": 0,
+              "worse": 1,
+              "tied": 31
+            },
+            "complete": {
+              "points": -3.125,
+              "better": 0,
+              "worse": 1,
+              "tied": 31
+            },
+            "changed": 7
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 32
+            },
+            "changed": 1
+          }
+        }
+      }
+    },
+    "conv-49": {
+      "512": {
+        "n": 32,
+        "valid": 29,
+        "missing": 40,
+        "reach": {
+          "history": {
+            "sources": 5,
+            "questions": 2,
+            "gross_points": 3.776683087027914
+          },
+          "multi": {
+            "sources": 3,
+            "questions": 2,
+            "gross_points": 2.791461412151067
+          },
+          "seed": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "propagated": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 63.71100164203612,
+            "complete": 15,
+            "tokens": 15968,
+            "mean_tokens": 499,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 3.9408866995073892,
+                "better": 2,
+                "worse": 0,
+                "tied": 27
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 11
+            }
+          },
+          "shown": {
+            "recall": 60.26272577996716,
+            "complete": 14,
+            "tokens": 15970,
+            "mean_tokens": 499.0625,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.49261083743842365,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 19
+            }
+          },
+          "cited": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 63.71100164203612,
+            "complete": 15,
+            "tokens": 15968,
+            "mean_tokens": 499,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 3.9408866995073892,
+                "better": 2,
+                "worse": 0,
+                "tied": 27
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 11
+            }
+          },
+          "combined": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_combined": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_direct": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_pair": {
+            "recall": 59.77011494252874,
+            "complete": 14,
+            "tokens": 15948,
+            "mean_tokens": 498.375,
+            "max_tokens": 512,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": -3.9408866995073892,
+              "better": 0,
+              "worse": 2,
+              "tied": 27
+            },
+            "complete": {
+              "points": -3.4482758620689653,
+              "better": 0,
+              "worse": 1,
+              "tied": 28
+            },
+            "changed": 11
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          }
+        }
+      },
+      "1024": {
+        "n": 32,
+        "valid": 29,
+        "missing": 35,
+        "reach": {
+          "history": {
+            "sources": 3,
+            "questions": 2,
+            "gross_points": 2.791461412151067
+          },
+          "multi": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "seed": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "propagated": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 67.56978653530378,
+            "complete": 17,
+            "tokens": 32331,
+            "mean_tokens": 1010.34375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 1.149425287356322,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 9
+            }
+          },
+          "shown": {
+            "recall": 65.92775041050903,
+            "complete": 16,
+            "tokens": 32361,
+            "mean_tokens": 1011.28125,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": -0.49261083743842365,
+                "better": 0,
+                "worse": 1,
+                "tied": 28
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 15
+            }
+          },
+          "cited": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 67.56978653530378,
+            "complete": 17,
+            "tokens": 32331,
+            "mean_tokens": 1010.34375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 1.149425287356322,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 9
+            }
+          },
+          "combined": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_combined": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32355,
+            "mean_tokens": 1011.09375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 1
+            }
+          },
+          "gold_direct": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32355,
+            "mean_tokens": 1011.09375,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 1
+            }
+          },
+          "gold_pair": {
+            "recall": 66.42036124794745,
+            "complete": 16,
+            "tokens": 32352,
+            "mean_tokens": 1011,
+            "max_tokens": 1024,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": -1.149425287356322,
+              "better": 0,
+              "worse": 1,
+              "tied": 28
+            },
+            "complete": {
+              "points": -3.4482758620689653,
+              "better": 0,
+              "worse": 1,
+              "tied": 28
+            },
+            "changed": 9
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 1
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          }
+        }
+      },
+      "2000": {
+        "n": 32,
+        "valid": 29,
+        "missing": 28,
+        "reach": {
+          "history": {
+            "sources": 3,
+            "questions": 2,
+            "gross_points": 2.791461412151067
+          },
+          "multi": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "seed": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "propagated": {
+            "sources": 2,
+            "questions": 1,
+            "gross_points": 2.2988505747126435
+          },
+          "added": {
+            "sources": 0,
+            "questions": 0,
+            "gross_points": 0.0
+          }
+        },
+        "arms": {
+          "bare": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static": {
+            "recall": 74.8768472906404,
+            "complete": 19,
+            "tokens": 63547,
+            "mean_tokens": 1985.84375,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.8359456635318705,
+                "better": 1,
+                "worse": 1,
+                "tied": 27
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 13
+            }
+          },
+          "shown": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63520,
+            "mean_tokens": 1985,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 24
+            }
+          },
+          "cited": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "gold_seen": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "shuffled_gold": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          },
+          "static_gold": {
+            "recall": 74.8768472906404,
+            "complete": 19,
+            "tokens": 63525,
+            "mean_tokens": 1985.15625,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.8359456635318705,
+                "better": 1,
+                "worse": 1,
+                "tied": 27
+              },
+              "complete": {
+                "points": 3.4482758620689653,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "changed": 14
+            }
+          },
+          "combined": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63543,
+            "mean_tokens": 1985.71875,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 1
+            }
+          },
+          "gold_combined": {
+            "recall": 75.19032691446485,
+            "complete": 18,
+            "tokens": 63544,
+            "mean_tokens": 1985.75,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 1.1494252873563218,
+                "better": 1,
+                "worse": 0,
+                "tied": 28
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 3
+            }
+          },
+          "gold_direct": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63552,
+            "mean_tokens": 1986,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 2
+            }
+          },
+          "gold_pair": {
+            "recall": 74.04090162710852,
+            "complete": 18,
+            "tokens": 63530,
+            "mean_tokens": 1985.3125,
+            "max_tokens": 2000,
+            "vs_bare": {
+              "recall": {
+                "points": 0.0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "complete": {
+                "points": 0,
+                "better": 0,
+                "worse": 0,
+                "tied": 29
+              },
+              "changed": 0
+            }
+          }
+        },
+        "contrasts": {
+          "gold_vs_static": {
+            "recall": {
+              "points": -0.8359456635318705,
+              "better": 1,
+              "worse": 1,
+              "tied": 27
+            },
+            "complete": {
+              "points": -3.4482758620689653,
+              "better": 0,
+              "worse": 1,
+              "tied": 28
+            },
+            "changed": 13
+          },
+          "gold_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_gold_seen": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "gold_vs_shuffled_gold": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          },
+          "static_gold_vs_static": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 1
+          },
+          "gold_combined_vs_combined": {
+            "recall": {
+              "points": 1.1494252873563218,
+              "better": 1,
+              "worse": 0,
+              "tied": 28
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 2
+          },
+          "gold_combined_vs_gold_direct": {
+            "recall": {
+              "points": 1.1494252873563218,
+              "better": 1,
+              "worse": 0,
+              "tied": 28
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 1
+          },
+          "gold_pair_vs_cited": {
+            "recall": {
+              "points": 0.0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "complete": {
+              "points": 0,
+              "better": 0,
+              "worse": 0,
+              "tied": 29
+            },
+            "changed": 0
+          }
+        }
+      }
+    }
+  },
+  "scoring_engine": "b9b30733c847caa8e8042f9fcb35893abee050671ee675c6d1bde5bfee1cecea",
+  "metric": "Valid original source IDs only. Macro recall in percent. Complete counts all IDs found. Token totals and changes use all questions. Gross reach is post hoc, assumes all missing targets in a channel can be recovered without losing anything, and excludes incidental repacking.",
+  "sealed": "250dfc8d4c49ac79733c24909ad2bebec1996fbe713468314728f4d7815b3981",
+  "seconds": 8.366985199972987,
+  "recorded": "2026-12-14T18:47:01.266311+08:00",
+  "cases": "166d3bccda2c367c53e7a8f7a45b9885bee375d8fb9c56625c35c5d4e58ad3e9",
+  "plan": {
+    "registered": "2026-12-14T18:44:46.332489+08:00",
+    "engine": "562d1909f28cd31a592a26d711138a98774df9420bdf2c5a172b61fc83e636cc",
+    "dataset": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "original": {
+      "protocol.json": "d617e236541902b0e944c106b51206ab36921dff22d5dbe0e0708c2bc74a3151",
+      "training-plan.json": "e81c032ab050c46b3799477944809ad987323e4110737f89695767264c9e7afc",
+      "history.json": "528de0bcb7245d17f21e638f567f944a7ace51db783618c3a8f8851a3fc46299",
+      "dev-results.json": "4d26e18337cf679fedd0cb98612cfdd4b00ce36b0880a2d310a8905c2c9ca1f2",
+      "support-outputs.jsonl": "ac749f4d9f53bdc4267277d3959b7ad2a499b9f57f20d10160b95ad6c938d6b9",
+      "support-inputs.json": "16a3bd8276e2b6067afc054044cb1c3e6fc892805fb7bd9ddfbca8715b25a04f",
+      "support.json": "86680a8f5e37678bb19cf8b0942b11257cbce308a04287a121f6f92657c2a106",
+      "test.json": "8362e3ba75079143c3f7afb49c02bbec74fd6d795078dd5cb5f8d2680b4fb9b3",
+      "dev.json": "685c52411b3e8eb9502e48ef5ef6ffe1953f83f7187146bcd8179e57b1f2f256",
+      "screen.json": "7b7edc66ae69e3e9847097e77744bcbc0eacede061623234bc58c1e2caad8ece",
+      "candidate_queries.npz": "e4f4083dd47222587b40ba7b797daa38509262105f8003180ca443d32c20a1ae",
+      "trial.py": "3b1e29c5319a59fa6ecc92b460f04ab657ab7e4a69f7f4b5ffb3da21ddb87589",
+      "pilot.py": "9dec93f24da84bb5c531ab22d06d914feaaef9cd5581d98c827ef7acc9106410",
+      "cocitation.py": "abb9c29f6fc7cf6fc34381730d2569c5303de270410dcd513163ea3d7cb2378e",
+      "split.py": "e9b3ffb58113af506f2cb3a4fafcaa3969d83f067f931f515a4128c7615f8700",
+      "usage_bf16_build.py": "1628da3f138f7ff6911f7fe44d652f19df250666f3b488951900e7c97cc7e63f"
+    },
+    "original_lock": "10de1a48f77794828ee8acc83d28931174cd9394385367022e2b9054ba7213fb",
+    "original_split": "c0af2a786ccdc6dbf466daac8996be56ada1f1476cf8de7d3b480e1412dba332",
+    "dependencies": {
+      "runs/locomo-deepseek-96-20261212/project/conv-26/build.json": "6e47ca7b3cb03b777e126d8fa0c45a52c1802852e4c76ebdf47a92b12acd412e",
+      "runs/locomo-deepseek-96-20261212/project/conv-26/graph.sqlite": "8af92d42c64769009e6fa7b0c5b74333b3c9c135c0ad9d9353d8338dea965db2",
+      "runs/locomo-deepseek-96-20261212/project/conv-26/documents.npz": "ca20455b49d830353675ba1e957db6b1b7eaa7b8a8bd0999eac00a0ce188549b",
+      "runs/locomo-deepseek-96-20261212/project/conv-26/queries.npz": "5824518dd12a2fcc59b7f61a6b7cdf9dad963abb3fb4ce131428b55876958eaf",
+      "runs/locomo-deepseek-96-20261212/project/conv-42/build.json": "374afb1c0e05a0ca5561712a3feaadaeaa967d60c234283729c830064ae71206",
+      "runs/locomo-deepseek-96-20261212/project/conv-42/graph.sqlite": "3520ebb1b1aebe7e4e88c2d8a8600db0aef1e12d0aa78fb28aa014e32208bd54",
+      "runs/locomo-deepseek-96-20261212/project/conv-42/documents.npz": "2496f69cb8193801359d4cf1ee88bfcee275f69a38e015c30cc79e4f63131140",
+      "runs/locomo-deepseek-96-20261212/project/conv-42/queries.npz": "f0a3b6bd38511191f0e49735534ffad9fa1099698714473efb4b97eac922a267",
+      "runs/locomo-deepseek-96-20261212/project/conv-49/build.json": "33a03a68eda94b392936d8b5cb28a5a65a3c67be60fdc2f3f7f86b628705b615",
+      "runs/locomo-deepseek-96-20261212/project/conv-49/graph.sqlite": "c69fe0bc66bd6d0a9cab5d3e82c0368f626025ec7d522ddbdf7056b7d14c1e3f",
+      "runs/locomo-deepseek-96-20261212/project/conv-49/documents.npz": "56a79e77ce70b776fd049d2189127de05e7271de73b68a6a28d5423de890e00d",
+      "runs/locomo-deepseek-96-20261212/project/conv-49/queries.npz": "365346176df46ff92ccd19d89de52b066f7622897c9eb4e3c3acdf5f645437f9",
+      "associative_memory/retrieval.py": "aca679bc1fa8a911db051b3256d80bcfd49568e43c8ad0d963dc1ba4a5bb4664",
+      "associative_memory/evidence.py": "5af03f550ef3bc13bb9822a2c429d513f35b788758f9107521ace46dc93dce10",
+      "associative_memory/budget.py": "8efa411aa43a9f15697d04cac3fe83bdb93044cefd4fc536b5a49f72d13ee7fd",
+      "associative_memory/usage_study.py": "2d8ed5ca179b42aece5883bacd85b5fcaed6b24fa670c0a539887a952b02de4b",
+      "associative_memory/store.py": "5dd160dbd99dedf4c1999b4defbfeb2ba9b3b4d1e2226925033266b84371c1c6",
+      "associative_memory/config.py": "e42c03d3703f2da58caaf048429e2499d2c3c6b9046d63064a863cea14302ec2",
+      "associative_memory/model_cache.py": "913595fbe17cedfd226411cedf0f05a9ea22bb5836d875216e745399500f0105",
+      "associative_memory/embedding.py": "358399b72c288b19a3e0779a8cb159f3556a3fb5aa71ac12a744d7eaa94f94cb"
+    },
+    "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "budgets": [
+      512,
+      1024,
+      2000
+    ],
+    "seed": 20261214,
+    "primary": [
+      "bare",
+      "static",
+      "shown",
+      "cited",
+      "gold"
+    ],
+    "extra": [
+      "gold_seen",
+      "shuffled_gold",
+      "static_gold",
+      "combined",
+      "gold_combined",
+      "gold_direct",
+      "gold_pair"
+    ],
+    "gain": 0.12,
+    "train": 108,
+    "dev": 36,
+    "test": 96,
+    "objective": "Diagnostic on an already studied cohort. No tuning. Per-question macro source recall and all-sources-found on valid questions. Count ties/wins/losses at every budget.",
+    "comparisons": "C/D/E use the identical original usage propagator, no content links. Compare E with D and A; static_gold vs static adds identical usage to the original content graph. Also compare model and gold under the frozen query-conditioned pipeline.",
+    "history": "Same 108 logged 2000-token support exposures across all budgets. Gold may supply unseen training sources. Gold_seen is restricted to actual exposures. Skip entire invalid lists. Dev never used for fitting. Test labels joined only after retrieval seal.",
+    "costs": {
+      "new_llm_calls": 0,
+      "new_embedding_calls": 0,
+      "new_graph_build_calls": 0,
+      "api_cny": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reuse": "Frozen Qwen3-Embedding-0.6B BF16 vectors, DeepSeek notes and Qwen3.5-4B BF16 support citations. Retrieval only; no answer/judge or DCU rental estimate."
+    },
+    "environment": {
+      "python": "3.11.9 (main, Apr  5 2026, 19:32:29) [GCC 11.4.0]",
+      "numpy": "1.25.0",
+      "threads": "1"
+    }
+  },
+  "fit": {
+    "time": "2026-12-14T18:44:48.358910+08:00",
+    "plan": "f436bee7c8a00b26a5b9a3f5017980b9bb91de2709e55c34ca22e30e31bad8ed",
+    "fit": "1c29c5ad79f06d82a587e6560a0a9b10b50aa1a1ca68eb29f28a85b7b3132c8b",
+    "seconds": 1.7827272024005651
+  },
+  "seal": {
+    "time": "2026-12-14T18:46:08.613180+08:00",
+    "files": {
+      "conv-26.json": "d22c82154b8a64a69e0040bf256cac3a423b9524818f5deaaaa754b643f8505d",
+      "conv-42.json": "bee6f37b2381060234ab8b020a304b0e35f968fd7080d1a6facc7a49e6bf2130",
+      "conv-49.json": "5aafefcc18517f469f25b728453e0c93ecdb536e3e538da0f74ed6f482f89d20"
+    },
+    "frozen": "0d801a2718ac9e7374fc7f8a4bcca0582023dbbc2391fb18f61ddef7d2483ca3",
+    "queries": 96,
+    "selections": 3456
+  },
+  "total_training": {
+    "gold": {
+      "events": 108,
+      "multi": 15,
+      "sources": 142,
+      "unique": 121,
+      "edges": 81
+    },
+    "gold_seen": {
+      "events": 100,
+      "multi": 8,
+      "sources": 113,
+      "unique": 97,
+      "edges": 20
+    },
+    "shown": {
+      "events": 108,
+      "multi": 108,
+      "sources": 3518,
+      "unique": 1138,
+      "edges": 37849
+    },
+    "cited": {
+      "events": 66,
+      "multi": 13,
+      "sources": 89,
+      "unique": 76,
+      "edges": 39
+    }
+  },
+  "activation_histogram": {
+    "gold": {
+      "1": 81
+    },
+    "gold_seen": {
+      "1": 20
+    }
+  },
+  "sources_per_training_prompt": {
+    "1": 93,
+    "2": 8,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "9": 1
+  },
+  "server": {
+    "registration_to_seal_seconds": 82.280691,
+    "registration_to_result_seconds": 134.933822,
+    "elapsed_includes_scoring_setup_and_failed_initial_audit": true
+  },
+  "posthoc_rank_trace": {
+    "posthoc": true,
+    "recorded": "2026-12-14T18:50:28.092274+08:00",
+    "seconds": 4.660525830462575,
+    "source": "166d3bccda2c367c53e7a8f7a45b9885bee375d8fb9c56625c35c5d4e58ad3e9",
+    "script": "0660e4c40aaf3e23662ddca45d88657d27ee84c55ed30dd2753fd2cb4b6e0930",
+    "model_calls": 0,
+    "API_cny": 0,
+    "rows": [
+      {
+        "ns": "conv-49",
+        "index": 43,
+        "method": "bare",
+        "source": "D2:6",
+        "memory": "m00028",
+        "eligible_budgets": [
+          512,
+          1024,
+          2000
+        ],
+        "hybrid": 0.3078441981805609,
+        "candidate_rank": 39,
+        "score": 0.3078441981805609,
+        "final_size": 28,
+        "paths": [],
+        "skip": "token_budget"
+      },
+      {
+        "ns": "conv-49",
+        "index": 43,
+        "method": "bare",
+        "source": "D7:2",
+        "memory": "m00123",
+        "eligible_budgets": [
+          512,
+          1024,
+          2000
+        ],
+        "hybrid": 0.12152279253409906,
+        "candidate_rank": null,
+        "score": null,
+        "final_size": 28,
+        "paths": [],
+        "skip": null
+      },
+      {
+        "ns": "conv-49",
+        "index": 43,
+        "method": "gold",
+        "source": "D2:6",
+        "memory": "m00028",
+        "eligible_budgets": [
+          512,
+          1024,
+          2000
+        ],
+        "hybrid": 0.3078441981805609,
+        "candidate_rank": 32,
+        "score": 0.3256021013245771,
+        "final_size": 28,
+        "paths": [
+          {
+            "kind": "usage",
+            "seed_id": "m00224",
+            "edge_score": 0.09604,
+            "effective_weight": 0.09604,
+            "seed_score": 0.739604462474645,
+            "contribution": 0.0710316125760649
+          }
+        ],
+        "skip": "token_budget"
+      },
+      {
+        "ns": "conv-49",
+        "index": 43,
+        "method": "gold",
+        "source": "D7:2",
+        "memory": "m00123",
+        "eligible_budgets": [
+          512,
+          1024,
+          2000
+        ],
+        "hybrid": 0.12152279253409906,
+        "candidate_rank": 63,
+        "score": 0.1392806956781153,
+        "final_size": 28,
+        "paths": [
+          {
+            "kind": "usage",
+            "seed_id": "m00224",
+            "edge_score": 0.09604,
+            "effective_weight": 0.09604,
+            "seed_score": 0.739604462474645,
+            "contribution": 0.0710316125760649
+          }
+        ],
+        "skip": "token_budget"
+      }
+    ]
+  },
+  "original_overlap": {
+    "support_test": {
+      "left": 108,
+      "right": 96,
+      "pairs": 10368,
+      "identical_ids": 0,
+      "identical_normalized": 0,
+      "max_cosine": 0.8498905160161521,
+      "max_jaccard": 0.5454545454545454,
+      "max_sequence": 0.7246376811594203
+    },
+    "dev_test": {
+      "left": 36,
+      "right": 96,
+      "pairs": 3456,
+      "identical_ids": 0,
+      "identical_normalized": 0,
+      "max_cosine": 0.849854895681317,
+      "max_jaccard": 0.5,
+      "max_sequence": 0.7254901960784313
+    },
+    "support_dev": {
+      "left": 108,
+      "right": 36,
+      "pairs": 3888,
+      "identical_ids": 0,
+      "identical_normalized": 0,
+      "max_cosine": 0.8449543409676075,
+      "max_jaccard": 0.45454545454545453,
+      "max_sequence": 0.717948717948718
+    }
+  },
+  "historical_cost_only": {
+    "original_build": {
+      "new_graph_generation_calls": 0,
+      "reused": "runs/locomo-deepseek-96-20261212/project",
+      "historical_build": {
+        "calls": 1945,
+        "input_tokens": 2213907,
+        "hits": 0,
+        "output_tokens": 250324,
+        "total_tokens": 2464231,
+        "units": 321520300,
+        "length_stops": 0,
+        "empty": 0,
+        "request_seconds": 1311.1633827835321,
+        "estimated_cny": 3.215203
+      },
+      "historical_content_edge_yuan": 2.6413149999999996,
+      "description": "Pre-existing DeepSeek notes and BF16 embedding vectors. The original static graph is only accessed in the static arm. No paid API. DCU rental not included."
+    },
+    "original_support": {
+      "model": {
+        "model": "Qwen3.5-4B",
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "attention": "eager",
+        "parameters_by_dtype": {
+          "torch.bfloat16": 723
+        },
+        "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "limit": 2048,
+        "thinking": false,
+        "greedy": true,
+        "load_seconds": 70.1545638255775,
+        "unique": 108,
+        "logical": 108,
+        "api_calls": 0,
+        "seconds": 359.8229729048908,
+        "finished": "2026-12-13T02:27:17.206896+08:00"
+      },
+      "batches": 22,
+      "calls": 108,
+      "seconds": 288.5397957973182,
+      "input_tokens": 236939,
+      "output_tokens": 3096,
+      "max_input": 2216,
+      "max_output": 146,
+      "finish": {
+        "eos": 108
+      },
+      "statuses": {
+        "ok": 66,
+        "invalid_citation": 6,
+        "invalid_answer": 35,
+        "refused": 1
+      }
+    }
+  },
+  "limitations": [
+    "Historical questions already studied, same dialogues. Only the 108 support prompts supplied feedback; unlike a deployed system, the full oracle sees every annotated training source.",
+    "Fixed support exposures at 2000 tokens. Budgets refer to retrieval at evaluation. No new answer generation, F1 or semantic grading. Source recall is not answer accuracy.",
+    "The original gold propagator uses the same weight increments as the model and co-display arms. It is a feedback intervention, not a mathematical upper bound on learned retrieval.",
+    "No repeated full-gold pair in the 108 prompts. The graph shuffle preserves degree but can only rewire part of the graph. Questions within one dialogue are correlated."
+  ],
+  "anomalies": [
+    "First verification stopped before scoring due to tuple versus JSON list equality. Serialized both sides consistently, preserved initial-score.log, code and exit 1. No new retrieval.",
+    "First post-hoc rank trace referenced id instead of memory_id in the skipped-record diagnostic. Corrected field and replayed the identical affected query only for rank inspection, verified both pre-existing 2000-token hashes, no change to predictions or scoring."
+  ],
+  "artifacts": {
+    "runs/locomo-feedback-20261214/cases.json": "166d3bccda2c367c53e7a8f7a45b9885bee375d8fb9c56625c35c5d4e58ad3e9",
+    "runs/locomo-feedback-20261214/conv-26.json": "d22c82154b8a64a69e0040bf256cac3a423b9524818f5deaaaa754b643f8505d",
+    "runs/locomo-feedback-20261214/conv-42.json": "bee6f37b2381060234ab8b020a304b0e35f968fd7080d1a6facc7a49e6bf2130",
+    "runs/locomo-feedback-20261214/conv-49.json": "5aafefcc18517f469f25b728453e0c93ecdb536e3e538da0f74ed6f482f89d20",
+    "runs/locomo-feedback-20261214/fit.json": "1c29c5ad79f06d82a587e6560a0a9b10b50aa1a1ca68eb29f28a85b7b3132c8b",
+    "runs/locomo-feedback-20261214/frozen.json": "0d801a2718ac9e7374fc7f8a4bcca0582023dbbc2391fb18f61ddef7d2483ca3",
+    "runs/locomo-feedback-20261214/initial-locomo_feedback_score.py": "da45b210d9a43cc1c0b4e63bb36d5dcdd01d21bee7553c57ea46d7662dff91f1",
+    "runs/locomo-feedback-20261214/initial-score.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "runs/locomo-feedback-20261214/initial-score.log": "d7f2f85b174b5b33ffa120bb38f1230045312a081feffd6bdd536a536347e8be",
+    "runs/locomo-feedback-20261214/locomo_feedback.py": "562d1909f28cd31a592a26d711138a98774df9420bdf2c5a172b61fc83e636cc",
+    "runs/locomo-feedback-20261214/locomo_feedback_score.py": "b9b30733c847caa8e8042f9fcb35893abee050671ee675c6d1bde5bfee1cecea",
+    "runs/locomo-feedback-20261214/paths.json": "daf7779dbd74e2586dfc45b4794ee04e87ecea0b8410a1873450050482e34dbe",
+    "runs/locomo-feedback-20261214/pipeline.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/locomo-feedback-20261214/pipeline.log": "32a95b2bceedc3607c90f27d43e679eacb52975ff96c531e05a8db1b0d8064ae",
+    "runs/locomo-feedback-20261214/plan.json": "f436bee7c8a00b26a5b9a3f5017980b9bb91de2709e55c34ca22e30e31bad8ed",
+    "runs/locomo-feedback-20261214/raw.tar.xz": "ab482fa0e67c885dc6facf6ad5f9462ebb0453f12dfb6bae8048fa22ba3ed0db",
+    "runs/locomo-feedback-20261214/results.json": "9e02ef8097e718f25a57426d0f2b972e6d874a6ff889a954d1361db68996bc1c",
+    "runs/locomo-feedback-20261214/review.csv": "a8184f74b0fb3b3e2d6f8a9b0b37b7f711c623d4ca6fb297afcc81de272a749c",
+    "runs/locomo-feedback-20261214/score.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/locomo-feedback-20261214/score.log": "930ce155861faef7436f1826922823aa354e00bb62832fe49cb713a8da0683b2",
+    "runs/locomo-feedback-20261214/sealed.json": "250dfc8d4c49ac79733c24909ad2bebec1996fbe713468314728f4d7815b3981",
+    "runs/locomo-feedback-20261214/tests.log": "488f84166da8c7152a17ae81f4273fd850bcf13653beb0a12045604591b0168d"
+  },
+  "source_code": {
+    "scripts/locomo_feedback.py": "562d1909f28cd31a592a26d711138a98774df9420bdf2c5a172b61fc83e636cc",
+    "scripts/locomo_feedback_score.py": "b9b30733c847caa8e8042f9fcb35893abee050671ee675c6d1bde5bfee1cecea",
+    "scripts/locomo_feedback_paths.py": "0660e4c40aaf3e23662ddca45d88657d27ee84c55ed30dd2753fd2cb4b6e0930",
+    "scripts/locomo_feedback_report.py": "37b102af55c38d09f1c1fdf6a3397e93926c4f1b76270ac00df66c3cc9600510",
+    "tests/test_locomo_feedback.py": "744017cac117988b9aecc2ff9c6434b07ff4f3c6d8bf07edd0915ae56d91299c"
+  },
+  "offline_check_seconds": 6.072496599999795,
+  "offline_verified": "2026-12-14T18:51:22.561824+08:00"
+}

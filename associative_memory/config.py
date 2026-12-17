@@ -21,8 +21,13 @@ class Config:
     encoder_id: str = 'local-char-word-tfidf-v1'
     embedding_digest: str = ''
     evidence_layout: str = 'legacy'
+    usage_ranking: str = 'edge'
+    history_query_k: int = 0
+    promotion_slots: int = 0
 
     def __post_init__(self):
+        if self.usage_ranking not in ('edge', 'contextual', 'semantic'):
+            raise ValueError('Unknown usage ranking')
         if self.evidence_layout not in ('legacy','compact'):
             raise ValueError('Unknown evidence layout')
         if self.budget_tokens is not None:
@@ -34,7 +39,7 @@ class Config:
             value = getattr(self, key)
             if type(value) is not int or value < 1:
                 raise ValueError(f"{key} must be a positive integer")
-        for key in ("semantic_degree_cap", "usage_degree_cap"):
+        for key in ("semantic_degree_cap", "usage_degree_cap", "history_query_k", "promotion_slots"):
             value = getattr(self, key)
             if type(value) is not int or value < 0:
                 raise ValueError(f"{key} must be a nonnegative integer")
@@ -49,4 +54,11 @@ class Config:
             raise ValueError("ranking weights must be nonnegative")
 
     def to_dict(self):
-        return asdict(self)
+        data = asdict(self)
+        # Preserve persisted run identities created before contextual ranking.
+        if self.usage_ranking == 'edge':
+            data.pop('usage_ranking')
+        for key in ('history_query_k', 'promotion_slots'):
+            if data[key] == 0:
+                data.pop(key)
+        return data

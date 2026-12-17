@@ -1,0 +1,19 @@
+{
+  "status": "Additional baseline chosen after inspecting the development results. Not an independent test.",
+  "recorded": "2026-12-14T20:40:49.039393+08:00",
+  "n": 104,
+  "exact": 104,
+  "differs_from_association": 0,
+  "rule": "Last reusable task in view only when unambiguous; otherwise ask, preserving explicit directives.",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "model_calls": 0,
+  "build_calls": 0,
+  "api_cny": 0,
+  "seconds": 0.006416299998818431,
+  "artifacts": {
+    "runs/task-resume-dev-20261214/unique-view-baseline.json": "12e43c2c5f774d3b18cacd23320160c835976822bda19ff731f104264abd5573"
+  },
+  "source": "de4f2464ef9336d03f07ea81db8a80d03c1d7fd664450f36882e42ec00724243",
+  "primary": "3a56936c56a4b709023cf02d4b5435a9312f887bd6ab95eac92b12cceb4fc960"
+}

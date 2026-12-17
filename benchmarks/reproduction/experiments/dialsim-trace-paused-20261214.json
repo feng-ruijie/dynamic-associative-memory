@@ -1,0 +1,21 @@
+{
+  "recorded": "2026-12-14T21:20:03+08:00",
+  "status": "paused_partial_unscored",
+  "scope": "MemoryBench-Full DialSim, unchanged official train/test partitions, 61 Big Bang and 60 The Office test IDs. Six frozen retrieval conditions. Counts below refer to distinct model requests, not test items.",
+  "directory": "runs/dialsim-trace-holdout-20261214",
+  "lock_sha256": "87fddcf14affb8d3e1a99befb8e01c1000b348bfa7060caa0b8ea00a1aba72cf",
+  "input_archive_sha256": "e27cd6c508e910aad9c06e57ad317d2213ce916afd935668e199a19414990a54",
+  "retrieval_archive_sha256": "af819c11aca63446a9177850fa8f62d158a2756af07d0c2de6fee213e8d7e1d7",
+  "reader": "Qwen3.5-4B BF16",
+  "planned_requests": 614,
+  "remote_process_at_snapshot": {"pid": 8708, "state": "Tl", "elapsed_seconds_including_pause": 865, "accelerator_utilization_pct": 0, "vram_occupied_pct": 39},
+  "remote_partial_file": "bigbang/answers.jsonl",
+  "partial_sha256": "9b42b05b0fac92ea802f05f7d420d0a2ed0dd18e8bba03ebc5e8204e3551bb18",
+  "completed_requests": 276,
+  "input_tokens": 413457,
+  "output_tokens": 26703,
+  "non_eos_replies": 0,
+  "new_paid_api_calls": 0,
+  "scores": null,
+  "notes": "Process suspended via SIGSTOP. A batch may remain in memory. Check process identity and receipts before any user-authorized continuation. No SSH disconnect or shutdown requested."
+}

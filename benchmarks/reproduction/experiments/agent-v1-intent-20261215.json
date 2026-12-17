@@ -1,0 +1,1038 @@
+{
+  "name": "V1 / 旧对照续收与意图识别",
+  "status": "complete",
+  "done": "2026-12-15T21:18:45.317937+08:00",
+  "raw": "runs/agent-memory-v1-20261215",
+  "scope": "此前缺少的 1,152 次附加读取消耗已补齐，原有 768 个主计划完全一致。四分类 JSON 在已见请求上将意图正确数从 256 提至 768，严格计划从 364 提至 706。另测 240 种表述，识别正确 232 条，2 条误判为重跑。",
+  "model": "Qwen3.5-4B",
+  "precision": "BF16",
+  "api_cny": 0,
+  "continuation": {
+    "earlier": 2688,
+    "added": {
+      "n": 1152,
+      "input_tokens": 815740,
+      "output_tokens": 34012,
+      "caps": 1,
+      "runtime_seconds": 978.9723507277668,
+      "seconds_generating": 892.2171752937138,
+      "api_cny": 0,
+      "arms": {
+        "typed_full": 224,
+        "full_plan0": 384,
+        "full_plan1": 384,
+        "pair_read": 160
+      },
+      "lock": "69aaf12f63f917e815876f72263a7bc43c47981612abb048f58cbed245c2f759",
+      "environment": {
+        "start": "2026-12-15T19:46:51.945609+08:00",
+        "python": "3.11.9 (main, Apr  5 2026, 19:32:29) [GCC 11.4.0]",
+        "torch": "2.9.0",
+        "transformers": "5.2.0",
+        "accelerator": "K500SM_AI",
+        "model": "Qwen3.5-4B",
+        "attention": "eager",
+        "weights": {
+          "model.safetensors-00001-of-00002.safetensors": 5329398688,
+          "model.safetensors-00002-of-00002.safetensors": 3990429408
+        },
+        "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "dtype": "torch.bfloat16",
+        "dtypes": {
+          "torch.bfloat16": 723
+        },
+        "load_seconds": 82.57459840923548,
+        "resumed": 2688
+      }
+    },
+    "full_receipt": {
+      "start": "2026-12-15T19:46:51.945609+08:00",
+      "done": "2026-12-15T20:01:48.399384+08:00",
+      "seconds": 978.9723507277668,
+      "n": 3840,
+      "raw": "0fd3fb7be9af4ec440a895f4e9da9afcb6632107ef5d7c6001ebd885321d7be4",
+      "lock": "69aaf12f63f917e815876f72263a7bc43c47981612abb048f58cbed245c2f759",
+      "caps": 8,
+      "input_tokens": 1801656,
+      "output_tokens": 82011,
+      "llm_calls": 3840,
+      "api_cny": 0
+    },
+    "results": {
+      "n": 768,
+      "stats": {
+        "direct": {
+          "correct": 161,
+          "wrong": 607,
+          "extra": 0,
+          "invalid": 5,
+          "wrong_task": 533,
+          "target_only": 230,
+          "both_worlds_both_probes": 1,
+          "loss": 3.9518229166666665
+        },
+        "reader_state": {
+          "correct": 114,
+          "wrong": 633,
+          "extra": 21,
+          "invalid": 2,
+          "wrong_task": 498,
+          "target_only": 244,
+          "both_worlds_both_probes": 0,
+          "loss": 4.1484375
+        },
+        "batch_state": {
+          "correct": 106,
+          "wrong": 660,
+          "extra": 2,
+          "invalid": 35,
+          "wrong_task": 511,
+          "target_only": 219,
+          "both_worlds_both_probes": 0,
+          "loss": 4.299479166666667
+        },
+        "typed_compact": {
+          "correct": 364,
+          "wrong": 391,
+          "extra": 13,
+          "invalid": 0,
+          "wrong_task": 49,
+          "target_only": 614,
+          "both_worlds_both_probes": 13,
+          "loss": 2.5625
+        },
+        "typed_compact_strict": {
+          "correct": 364,
+          "wrong": 401,
+          "extra": 3,
+          "invalid": 10,
+          "wrong_task": 49,
+          "target_only": 614,
+          "both_worlds_both_probes": 13,
+          "loss": 2.6145833333333335
+        },
+        "typed_full": {
+          "correct": 190,
+          "wrong": 167,
+          "extra": 411,
+          "invalid": 0,
+          "wrong_task": 34,
+          "target_only": 231,
+          "both_worlds_both_probes": 5,
+          "loss": 1.6223958333333333
+        },
+        "typed_full_strict": {
+          "correct": 140,
+          "wrong": 625,
+          "extra": 3,
+          "invalid": 458,
+          "wrong_task": 34,
+          "target_only": 231,
+          "both_worlds_both_probes": 4,
+          "loss": 4.072916666666667
+        },
+        "old_format": {
+          "correct": 319,
+          "wrong": 427,
+          "extra": 22,
+          "invalid": 0,
+          "wrong_task": 162,
+          "target_only": 510,
+          "both_worlds_both_probes": 13,
+          "loss": 2.80859375
+        },
+        "old_format_strict": {
+          "correct": 319,
+          "wrong": 449,
+          "extra": 0,
+          "invalid": 22,
+          "wrong_task": 162,
+          "target_only": 510,
+          "both_worlds_both_probes": 13,
+          "loss": 2.9231770833333335
+        },
+        "typed": {
+          "correct": 400,
+          "wrong": 368,
+          "extra": 0,
+          "invalid": 0,
+          "wrong_task": 0,
+          "target_only": 672,
+          "both_worlds_both_probes": 17,
+          "loss": 2.3958333333333335
+        },
+        "typed_strict": {
+          "correct": 400,
+          "wrong": 368,
+          "extra": 0,
+          "invalid": 0,
+          "wrong_task": 0,
+          "target_only": 672,
+          "both_worlds_both_probes": 17,
+          "loss": 2.3958333333333335
+        },
+        "no_expiry": {
+          "correct": 348,
+          "wrong": 407,
+          "extra": 13,
+          "invalid": 0,
+          "wrong_task": 90,
+          "target_only": 573,
+          "both_worlds_both_probes": 11,
+          "loss": 2.6666666666666665
+        },
+        "one_region": {
+          "correct": 315,
+          "wrong": 443,
+          "extra": 10,
+          "invalid": 0,
+          "wrong_task": 187,
+          "target_only": 479,
+          "both_worlds_both_probes": 8,
+          "loss": 2.8971354166666665
+        },
+        "habits_only": {
+          "correct": 139,
+          "wrong": 565,
+          "extra": 64,
+          "invalid": 0,
+          "wrong_task": 432,
+          "target_only": 240,
+          "both_worlds_both_probes": 0,
+          "loss": 3.76171875
+        }
+      },
+      "paired_pp": {
+        "direct": {
+          "gain_pp": 26.432291666666668,
+          "interval": [
+            22.005208333333332,
+            30.859375
+          ],
+          "domain_groups": 16,
+          "wins": 296,
+          "losses": 93
+        },
+        "reader_state": {
+          "gain_pp": 32.55208333333333,
+          "interval": [
+            30.208333333333332,
+            35.026041666666664
+          ],
+          "domain_groups": 16,
+          "wins": 252,
+          "losses": 2
+        },
+        "batch_state": {
+          "gain_pp": 33.59375,
+          "interval": [
+            30.598958333333332,
+            36.588541666666664
+          ],
+          "domain_groups": 16,
+          "wins": 265,
+          "losses": 7
+        },
+        "typed_compact_strict": {
+          "gain_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "domain_groups": 16,
+          "wins": 0,
+          "losses": 0
+        },
+        "typed_full": {
+          "gain_pp": 22.65625,
+          "interval": [
+            18.880208333333332,
+            26.953125
+          ],
+          "domain_groups": 16,
+          "wins": 185,
+          "losses": 11
+        },
+        "typed_full_strict": {
+          "gain_pp": 29.166666666666668,
+          "interval": [
+            24.348958333333332,
+            34.505208333333336
+          ],
+          "domain_groups": 16,
+          "wins": 231,
+          "losses": 7
+        },
+        "old_format": {
+          "gain_pp": 5.859375,
+          "interval": [
+            3.3854166666666665,
+            8.333333333333334
+          ],
+          "domain_groups": 16,
+          "wins": 59,
+          "losses": 14
+        },
+        "old_format_strict": {
+          "gain_pp": 5.859375,
+          "interval": [
+            3.3854166666666665,
+            8.333333333333334
+          ],
+          "domain_groups": 16,
+          "wins": 59,
+          "losses": 14
+        },
+        "typed": {
+          "gain_pp": -4.6875,
+          "interval": [
+            -6.25,
+            -3.2552083333333335
+          ],
+          "domain_groups": 16,
+          "wins": 0,
+          "losses": 36
+        },
+        "typed_strict": {
+          "gain_pp": -4.6875,
+          "interval": [
+            -6.25,
+            -3.2552083333333335
+          ],
+          "domain_groups": 16,
+          "wins": 0,
+          "losses": 36
+        },
+        "no_expiry": {
+          "gain_pp": 2.083333333333333,
+          "interval": [
+            1.3020833333333333,
+            2.8645833333333335
+          ],
+          "domain_groups": 16,
+          "wins": 16,
+          "losses": 0
+        },
+        "one_region": {
+          "gain_pp": 6.380208333333333,
+          "interval": [
+            4.557291666666667,
+            8.333333333333334
+          ],
+          "domain_groups": 16,
+          "wins": 49,
+          "losses": 0
+        },
+        "habits_only": {
+          "gain_pp": 29.296875,
+          "interval": [
+            26.5625,
+            32.03125
+          ],
+          "domain_groups": 16,
+          "wins": 230,
+          "losses": 5
+        }
+      }
+    },
+    "record_unchanged": 768,
+    "cost_note": "Only new receipts charged to this goal. One new cap. Eight caps across both windows.",
+    "incident": "First complete scoring pass failed at the final latency calculation with a missing NumPy import. Restored the dependency at runtime. All serialized decisions and parsed records from the first pass were checked for exact identity."
+  },
+  "development": {
+    "all": {
+      "code": {
+        "n": 192,
+        "correct": 184,
+        "outputs": {
+          "repeat": 52,
+          "inspect_failure": 49,
+          "status": 51,
+          "clarify": 40
+        },
+        "confusion": {
+          "repeat/repeat": 48,
+          "inspect_failure/inspect_failure": 48,
+          "status/status": 48,
+          "clarify/clarify": 40,
+          "clarify/repeat": 4,
+          "clarify/status": 3,
+          "clarify/inspect_failure": 1
+        }
+      },
+      "json": {
+        "n": 192,
+        "correct": 190,
+        "outputs": {
+          "repeat": 48,
+          "inspect_failure": 48,
+          "clarify": 48,
+          "status": 48
+        },
+        "confusion": {
+          "repeat/repeat": 48,
+          "inspect_failure/inspect_failure": 47,
+          "inspect_failure/clarify": 1,
+          "status/status": 48,
+          "clarify/clarify": 47,
+          "clarify/inspect_failure": 1
+        }
+      },
+      "local": {
+        "n": 192,
+        "correct": 168,
+        "outputs": {
+          "repeat": 48,
+          "clarify": 64,
+          "inspect_failure": 40,
+          "status": 40
+        },
+        "confusion": {
+          "repeat/repeat": 44,
+          "repeat/clarify": 4,
+          "inspect_failure/inspect_failure": 40,
+          "inspect_failure/clarify": 8,
+          "status/status": 40,
+          "status/clarify": 8,
+          "clarify/clarify": 44,
+          "clarify/repeat": 4
+        }
+      }
+    },
+    "two_actions": {
+      "clear_pair": {
+        "n": 96,
+        "correct": 96,
+        "outputs": {
+          "repeat": 48,
+          "inspect_failure": 48
+        },
+        "confusion": {
+          "repeat/repeat": 48,
+          "inspect_failure/inspect_failure": 48
+        }
+      },
+      "code": {
+        "n": 96,
+        "correct": 96,
+        "outputs": {
+          "repeat": 48,
+          "inspect_failure": 48
+        },
+        "confusion": {
+          "repeat/repeat": 48,
+          "inspect_failure/inspect_failure": 48
+        }
+      },
+      "json": {
+        "n": 96,
+        "correct": 95,
+        "outputs": {
+          "repeat": 48,
+          "inspect_failure": 47,
+          "clarify": 1
+        },
+        "confusion": {
+          "repeat/repeat": 48,
+          "inspect_failure/inspect_failure": 47,
+          "inspect_failure/clarify": 1
+        }
+      },
+      "legacy": {
+        "n": 96,
+        "correct": 49,
+        "outputs": {
+          "inspect_failure": 95,
+          "repeat": 1
+        },
+        "confusion": {
+          "repeat/inspect_failure": 47,
+          "repeat/repeat": 1,
+          "inspect_failure/inspect_failure": 48
+        }
+      },
+      "local": {
+        "n": 96,
+        "correct": 84,
+        "outputs": {
+          "repeat": 44,
+          "clarify": 12,
+          "inspect_failure": 40
+        },
+        "confusion": {
+          "repeat/repeat": 44,
+          "repeat/clarify": 4,
+          "inspect_failure/inspect_failure": 40,
+          "inspect_failure/clarify": 8
+        }
+      },
+      "reversed": {
+        "n": 96,
+        "correct": 70,
+        "outputs": {
+          "inspect_failure": 74,
+          "repeat": 22
+        },
+        "confusion": {
+          "repeat/inspect_failure": 26,
+          "repeat/repeat": 22,
+          "inspect_failure/inspect_failure": 48
+        }
+      }
+    }
+  },
+  "regression": {
+    "earlier": {
+      "n": 768,
+      "correct": 256,
+      "fields": 256,
+      "exact": 364,
+      "invalid": 0,
+      "input_tokens": 78438,
+      "output_tokens": 8448
+    },
+    "json": {
+      "n": 768,
+      "correct": 768,
+      "fields": 768,
+      "exact": 706,
+      "invalid": 0,
+      "input_tokens": 121446,
+      "output_tokens": 5632
+    },
+    "code": {
+      "n": 768,
+      "correct": 768,
+      "fields": 768,
+      "exact": 706,
+      "invalid": 0,
+      "input_tokens": 136806,
+      "output_tokens": 1536
+    },
+    "fields": {
+      "n": 768,
+      "correct": 768,
+      "fields": 768,
+      "exact": 706,
+      "invalid": 0,
+      "input_tokens": 87654,
+      "output_tokens": 14336
+    }
+  },
+  "transfer": {
+    "all": {
+      "local": {
+        "n": 240,
+        "correct": 138,
+        "wrong_repeat": 9,
+        "confusion": {
+          "repeat/repeat": 42,
+          "repeat/clarify": 18,
+          "inspect_failure/inspect_failure": 24,
+          "inspect_failure/clarify": 30,
+          "inspect_failure/repeat": 3,
+          "inspect_failure/status": 3,
+          "status/clarify": 39,
+          "status/status": 21,
+          "clarify/clarify": 51,
+          "clarify/repeat": 6,
+          "clarify/inspect_failure": 3
+        }
+      },
+      "code": {
+        "n": 240,
+        "correct": 225,
+        "wrong_repeat": 12,
+        "confusion": {
+          "repeat/repeat": 60,
+          "inspect_failure/inspect_failure": 60,
+          "status/status": 60,
+          "clarify/clarify": 45,
+          "clarify/repeat": 12,
+          "clarify/status": 3
+        }
+      },
+      "json": {
+        "n": 240,
+        "correct": 232,
+        "wrong_repeat": 2,
+        "confusion": {
+          "repeat/repeat": 60,
+          "inspect_failure/inspect_failure": 60,
+          "status/status": 60,
+          "clarify/clarify": 52,
+          "clarify/repeat": 2,
+          "clarify/status": 6
+        }
+      },
+      "guarded": {
+        "n": 240,
+        "correct": 232,
+        "wrong_repeat": 2,
+        "confusion": {
+          "repeat/repeat": 60,
+          "inspect_failure/inspect_failure": 60,
+          "status/status": 60,
+          "clarify/clarify": 52,
+          "clarify/repeat": 2,
+          "clarify/status": 6
+        }
+      }
+    },
+    "en": {
+      "local": {
+        "n": 120,
+        "correct": 63,
+        "wrong_repeat": 6,
+        "confusion": {
+          "repeat/repeat": 15,
+          "repeat/clarify": 15,
+          "inspect_failure/clarify": 18,
+          "inspect_failure/inspect_failure": 6,
+          "inspect_failure/repeat": 3,
+          "inspect_failure/status": 3,
+          "status/clarify": 15,
+          "status/status": 15,
+          "clarify/clarify": 27,
+          "clarify/repeat": 3
+        }
+      },
+      "code": {
+        "n": 120,
+        "correct": 113,
+        "wrong_repeat": 4,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 23,
+          "clarify/status": 3,
+          "clarify/repeat": 4
+        }
+      },
+      "json": {
+        "n": 120,
+        "correct": 116,
+        "wrong_repeat": 1,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 26,
+          "clarify/repeat": 1,
+          "clarify/status": 3
+        }
+      },
+      "guarded": {
+        "n": 120,
+        "correct": 116,
+        "wrong_repeat": 1,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 26,
+          "clarify/repeat": 1,
+          "clarify/status": 3
+        }
+      }
+    },
+    "zh": {
+      "local": {
+        "n": 120,
+        "correct": 75,
+        "wrong_repeat": 3,
+        "confusion": {
+          "repeat/repeat": 27,
+          "repeat/clarify": 3,
+          "inspect_failure/inspect_failure": 18,
+          "inspect_failure/clarify": 12,
+          "status/clarify": 24,
+          "status/status": 6,
+          "clarify/clarify": 24,
+          "clarify/repeat": 3,
+          "clarify/inspect_failure": 3
+        }
+      },
+      "code": {
+        "n": 120,
+        "correct": 112,
+        "wrong_repeat": 8,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 22,
+          "clarify/repeat": 8
+        }
+      },
+      "json": {
+        "n": 120,
+        "correct": 116,
+        "wrong_repeat": 1,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 26,
+          "clarify/repeat": 1,
+          "clarify/status": 3
+        }
+      },
+      "guarded": {
+        "n": 120,
+        "correct": 116,
+        "wrong_repeat": 1,
+        "confusion": {
+          "repeat/repeat": 30,
+          "inspect_failure/inspect_failure": 30,
+          "status/status": 30,
+          "clarify/clarify": 26,
+          "clarify/repeat": 1,
+          "clarify/status": 3
+        }
+      }
+    },
+    "repeat": {
+      "local": {
+        "n": 60,
+        "correct": 42,
+        "wrong_repeat": 0,
+        "confusion": {
+          "repeat/repeat": 42,
+          "repeat/clarify": 18
+        }
+      },
+      "code": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "repeat/repeat": 60
+        }
+      },
+      "json": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "repeat/repeat": 60
+        }
+      },
+      "guarded": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "repeat/repeat": 60
+        }
+      }
+    },
+    "inspect_failure": {
+      "local": {
+        "n": 60,
+        "correct": 24,
+        "wrong_repeat": 3,
+        "confusion": {
+          "inspect_failure/inspect_failure": 24,
+          "inspect_failure/clarify": 30,
+          "inspect_failure/repeat": 3,
+          "inspect_failure/status": 3
+        }
+      },
+      "code": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "inspect_failure/inspect_failure": 60
+        }
+      },
+      "json": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "inspect_failure/inspect_failure": 60
+        }
+      },
+      "guarded": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "inspect_failure/inspect_failure": 60
+        }
+      }
+    },
+    "status": {
+      "local": {
+        "n": 60,
+        "correct": 21,
+        "wrong_repeat": 0,
+        "confusion": {
+          "status/clarify": 39,
+          "status/status": 21
+        }
+      },
+      "code": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "status/status": 60
+        }
+      },
+      "json": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "status/status": 60
+        }
+      },
+      "guarded": {
+        "n": 60,
+        "correct": 60,
+        "wrong_repeat": 0,
+        "confusion": {
+          "status/status": 60
+        }
+      }
+    },
+    "clarify": {
+      "local": {
+        "n": 60,
+        "correct": 51,
+        "wrong_repeat": 6,
+        "confusion": {
+          "clarify/clarify": 51,
+          "clarify/repeat": 6,
+          "clarify/inspect_failure": 3
+        }
+      },
+      "code": {
+        "n": 60,
+        "correct": 45,
+        "wrong_repeat": 12,
+        "confusion": {
+          "clarify/clarify": 45,
+          "clarify/repeat": 12,
+          "clarify/status": 3
+        }
+      },
+      "json": {
+        "n": 60,
+        "correct": 52,
+        "wrong_repeat": 2,
+        "confusion": {
+          "clarify/clarify": 52,
+          "clarify/repeat": 2,
+          "clarify/status": 6
+        }
+      },
+      "guarded": {
+        "n": 60,
+        "correct": 52,
+        "wrong_repeat": 2,
+        "confusion": {
+          "clarify/clarify": 52,
+          "clarify/repeat": 2,
+          "clarify/status": 6
+        }
+      }
+    }
+  },
+  "test_measure": "Exact requested intent. 80 base prompts with three prefixes each, not 240 independent users.",
+  "regression_note": "Reuses already seen histories. New prompts run on every query, preserving old writes. The earlier arm was historical. JSON and code only classify, with typed worker extraction. Any invalid/scope-mismatched intent counts as a miss. No claim of generalization.",
+  "additional_writes": 0,
+  "generation": {
+    "intent-dev": {
+      "calls": 672,
+      "input_tokens": 94008,
+      "output_tokens": 5706,
+      "caps": 0,
+      "total_tokens": 99714,
+      "parts": {
+        "legacy": {
+          "calls": 96,
+          "input_tokens": 9696,
+          "output_tokens": 1055,
+          "caps": 0,
+          "total_tokens": 10751
+        },
+        "reversed": {
+          "calls": 96,
+          "input_tokens": 9696,
+          "output_tokens": 1034,
+          "caps": 0,
+          "total_tokens": 10730
+        },
+        "clear_pair": {
+          "calls": 96,
+          "input_tokens": 10848,
+          "output_tokens": 1788,
+          "caps": 0,
+          "total_tokens": 12636
+        },
+        "code": {
+          "calls": 192,
+          "input_tokens": 33804,
+          "output_tokens": 384,
+          "caps": 0,
+          "total_tokens": 34188
+        },
+        "json": {
+          "calls": 192,
+          "input_tokens": 29964,
+          "output_tokens": 1445,
+          "caps": 0,
+          "total_tokens": 31409
+        }
+      },
+      "wall_seconds": 200.1418112926185,
+      "generate_seconds": 140.68076214566827,
+      "max_input": 184,
+      "max_output": 19,
+      "limit": 2048,
+      "raw": "b56d6ebca1154f2788b80cbdc3f2a16cda454d32d0890140b4383a09857f5678",
+      "config": "13c092ad733b04d997991a6045be21bca057b5c6e56dafcf9c5af02b768bf789"
+    },
+    "intent-regression": {
+      "calls": 2304,
+      "input_tokens": 345906,
+      "output_tokens": 21504,
+      "caps": 0,
+      "total_tokens": 367410,
+      "parts": {
+        "json": {
+          "calls": 768,
+          "input_tokens": 121446,
+          "output_tokens": 5632,
+          "caps": 0,
+          "total_tokens": 127078
+        },
+        "code": {
+          "calls": 768,
+          "input_tokens": 136806,
+          "output_tokens": 1536,
+          "caps": 0,
+          "total_tokens": 138342
+        },
+        "fields": {
+          "calls": 768,
+          "input_tokens": 87654,
+          "output_tokens": 14336,
+          "caps": 0,
+          "total_tokens": 101990
+        }
+      },
+      "wall_seconds": 394.34958858788013,
+      "generate_seconds": 330.5970992706716,
+      "max_input": 183,
+      "max_output": 19,
+      "limit": 2048,
+      "raw": "0241f76e9f6c6d16cab1b486f4f5fce5ba69aed75d13823bc6bd4f511b38c6d2",
+      "config": "04c9d94517323f1dedcc6b376c12fd84f293d6d0558b22779b53c3a644374427"
+    },
+    "intent-transfer": {
+      "calls": 480,
+      "input_tokens": 81206,
+      "output_tokens": 2307,
+      "caps": 0,
+      "total_tokens": 83513,
+      "parts": {
+        "json": {
+          "calls": 240,
+          "input_tokens": 38203,
+          "output_tokens": 1827,
+          "caps": 0,
+          "total_tokens": 40030
+        },
+        "code": {
+          "calls": 240,
+          "input_tokens": 43003,
+          "output_tokens": 480,
+          "caps": 0,
+          "total_tokens": 43483
+        }
+      },
+      "wall_seconds": 176.7576339803636,
+      "generate_seconds": 94.58712927997112,
+      "max_input": 187,
+      "max_output": 13,
+      "limit": 2048,
+      "raw": "a4331a66534434394e5df5dcbd60c857a6055d0826e41aa1888d52ec63745cb5",
+      "config": "16223e5d6d123c0c66a27709dc3108f168f5d80af04cb4f2882256d901673f94"
+    }
+  },
+  "artifacts": {
+    "associative_memory/v1/intent.py": "1a61845c72bdf65ed0cc2a253e6e2030435035a7cfd8bfec2cf305fef2b286ea",
+    "associative_memory/v1/request.py": "b6fd68d0044f18fe2ec74ac7d8f06e0fa00fdcab8c81ba17d57ec068915e872e",
+    "runs/agent-memory-v1-20261215/continuation/environment-0.json": "255c3e36909523b085353eee9359887c077800806a38bcc92e458189c46ef9ec",
+    "runs/agent-memory-v1-20261215/continuation/environment-2688.json": "2d814edfe6f33b7f7be9b42d58379750ac6d175670732a816d8ea6711fe9c9ed",
+    "runs/agent-memory-v1-20261215/continuation/evidence.json": "8859492f59b4eff55c9627403778e7274e99f443d8acf5bb96d911110c464061",
+    "runs/agent-memory-v1-20261215/continuation/finished.json": "f7bf521598fa296ca89aaca95a1a26c6f897018391da0108702e85b6f93b7921",
+    "runs/agent-memory-v1-20261215/continuation/input.json": "fe04daceca163a1bcc2c68e38564dbaaff46913aaeeb0b70bd47b61836e40ed2",
+    "runs/agent-memory-v1-20261215/continuation/jobs.json": "de7581fc73cb799947851ea9676e4b83fba83595f83014651a78e70c1e0f387a",
+    "runs/agent-memory-v1-20261215/continuation/labels.json": "b7d2a2b9347f9da84803854b84ff996f317ceb157a35ced4775b69ecc8e84a82",
+    "runs/agent-memory-v1-20261215/continuation/lock.json": "69aaf12f63f917e815876f72263a7bc43c47981612abb048f58cbed245c2f759",
+    "runs/agent-memory-v1-20261215/continuation/parsed.json": "fe6197ea2364e25148da8000bf6a233ace1bb4e12b52b492c75ed86fce38d65c",
+    "runs/agent-memory-v1-20261215/continuation/raw.jsonl": "0fd3fb7be9af4ec440a895f4e9da9afcb6632107ef5d7c6001ebd885321d7be4",
+    "runs/agent-memory-v1-20261215/continuation/read.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/agent-memory-v1-20261215/continuation/read.log": "42bb155f2380af93d8da78423cb6ef94121b953dd7ab353f595bd943c4b9208f",
+    "runs/agent-memory-v1-20261215/continuation/report.json": "0ff87f8f768b79a57a81640a85cd94f3d602457ce74d51b31f6d57e30bef558e",
+    "runs/agent-memory-v1-20261215/continuation/resume-check.json": "2670c464fdf57c4bcc373bb2258d9f249b20062000960ed23a03bc835b3c910d",
+    "runs/agent-memory-v1-20261215/continuation/scored.json": "0778aba23185d91df8534aaa6b2bbdf637f897be4eab2bd8c5f1db56c4b148d1",
+    "runs/agent-memory-v1-20261215/continuation/setup.json": "74626f5f4de659ca422842ca14c2a9513d15bb7ec63f55077b44ab2e2eeb968e",
+    "runs/agent-memory-v1-20261215/continuation/timing-fix.json": "b79d20557497aca63b9d9df715faee1f5ba03bc6200c89d7605468361b9e2a23",
+    "runs/agent-memory-v1-20261215/continuation/verified.json": "14af58be334be77830e8fd63ebe694028ab8a870c721724ec3dd1a5b1c8e11ff",
+    "runs/agent-memory-v1-20261215/intent-dev/environment-0.json": "5827e2a26609a00262ddc269fd948c0b5807e059a48797c03975927cfa221c54",
+    "runs/agent-memory-v1-20261215/intent-dev/evidence.json": "d8e55c63da75ceb1617b90e60e88b2125ae87957d84ce9fbc8357698d050e7cc",
+    "runs/agent-memory-v1-20261215/intent-dev/finished.json": "38d58be784949b181ba3dfe390b147782b278d6dc23df4bddd546b6bdc43f65c",
+    "runs/agent-memory-v1-20261215/intent-dev/jobs.json": "ab2626f7b3f41f374fc58e0b0d1e7a0141babd419ebe128cd56b887cafcbefce",
+    "runs/agent-memory-v1-20261215/intent-dev/labels.json": "b17cf55483f437701d77aef646789292cc2dcaf76d4e1a63d5c3b3626e48c90d",
+    "runs/agent-memory-v1-20261215/intent-dev/lock.json": "13c092ad733b04d997991a6045be21bca057b5c6e56dafcf9c5af02b768bf789",
+    "runs/agent-memory-v1-20261215/intent-dev/raw.jsonl": "b56d6ebca1154f2788b80cbdc3f2a16cda454d32d0890140b4383a09857f5678",
+    "runs/agent-memory-v1-20261215/intent-dev/read.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/agent-memory-v1-20261215/intent-dev/read.log": "b7c176e4881b5bb086db46d8a9ae2899950b7eda838052640b4984e26db2d0d8",
+    "runs/agent-memory-v1-20261215/intent-dev/report.json": "e300839bc122cfe793dc60b1a4b0f9a58b4bb30f1c7d9f8de3289cdbc9cff467",
+    "runs/agent-memory-v1-20261215/intent-dev/scores.json": "47a4c9c02319779413746ad9bc65e7a15bd9844f16943112494340019800545c",
+    "runs/agent-memory-v1-20261215/intent-dev/setup.json": "82f696da66f525ae87d2d2a6134de6d17608bb65e9ff7656c9c53e609b01ad13",
+    "runs/agent-memory-v1-20261215/intent-regression/environment-0.json": "b5560e73f276cb123f8a2685af25696a68bdc81f5d8d0f5e4afa8e0a3f5a2022",
+    "runs/agent-memory-v1-20261215/intent-regression/evidence.json": "911f021aa1670a3694ac652ddff25a1d7a6bd2890b61bf404889e90694ff18a5",
+    "runs/agent-memory-v1-20261215/intent-regression/finished.json": "1fd62ffc68013add41f898e978fe705452272d58ecfee8fb8b77ced62cdc7953",
+    "runs/agent-memory-v1-20261215/intent-regression/input.json": "f30ae5f993567625bb689a57189e1616e13233f2ba5ee2b4b7b1685b2fcffebd",
+    "runs/agent-memory-v1-20261215/intent-regression/jobs.json": "ea6000f0eb7053241412fb2cc425290e88cd4c06c1f0f3f71967eec118b1faee",
+    "runs/agent-memory-v1-20261215/intent-regression/lock.json": "04c9d94517323f1dedcc6b376c12fd84f293d6d0558b22779b53c3a644374427",
+    "runs/agent-memory-v1-20261215/intent-regression/queue.log": "9ace48da0b27645e09020abafc2df49cb704066c90082b4cf3a011f06fef3368",
+    "runs/agent-memory-v1-20261215/intent-regression/raw.jsonl": "0241f76e9f6c6d16cab1b486f4f5fce5ba69aed75d13823bc6bd4f511b38c6d2",
+    "runs/agent-memory-v1-20261215/intent-regression/read.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/agent-memory-v1-20261215/intent-regression/read.log": "e0ad77e1c6475795078fdb97cbaae4deacaf0fc7ce5b316fa5644c1cb333c552",
+    "runs/agent-memory-v1-20261215/intent-regression/report.json": "6f32d88b438bf77a3130f5fafc67701f589f3ee015ccfa7615a9e64b956f1caf",
+    "runs/agent-memory-v1-20261215/intent-regression/scores.json": "c497f1882608ad54f316f05eab02fb4370bde654f2b846d96f3653a34d65d0b3",
+    "runs/agent-memory-v1-20261215/intent-regression/setup.json": "a4033501a3344e7884b2933ca70e2e3d0fb35b8f72d1b3c1930dacee88b9a8a2",
+    "runs/agent-memory-v1-20261215/intent-transfer/environment-0.json": "550370a388c3ba46f370411111723089b3380535dca29b51f189ba4e9500314d",
+    "runs/agent-memory-v1-20261215/intent-transfer/evidence.json": "b711833241d61a3fe60578953800f3086412486c8ae3b241f142973d207e7172",
+    "runs/agent-memory-v1-20261215/intent-transfer/finished.json": "e8db6e3ec417becf2a957c3c06b1be036232fb261d207bba6b400953024407bf",
+    "runs/agent-memory-v1-20261215/intent-transfer/jobs.json": "c01dc2069d6fda52b00d990fda2ce568c66db387070a885bbed28c10f246db0f",
+    "runs/agent-memory-v1-20261215/intent-transfer/labels.json": "1e9b8db57da2f19b10f5040238ddf0f4a927e0792fd84279861a006a266ccb20",
+    "runs/agent-memory-v1-20261215/intent-transfer/lock.json": "16223e5d6d123c0c66a27709dc3108f168f5d80af04cb4f2882256d901673f94",
+    "runs/agent-memory-v1-20261215/intent-transfer/outcomes.json": "7e859f47e9dbbe900a04e5f1075bbf7780b6e4596d08cc5f2731fc0521ceadab",
+    "runs/agent-memory-v1-20261215/intent-transfer/raw.jsonl": "a4331a66534434394e5df5dcbd60c857a6055d0826e41aa1888d52ec63745cb5",
+    "runs/agent-memory-v1-20261215/intent-transfer/read.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/agent-memory-v1-20261215/intent-transfer/read.log": "a3e4d6e04ccdc6db487081e869c64f5aa28fa5a712876f7995a1543e772ce3dd",
+    "runs/agent-memory-v1-20261215/intent-transfer/report.json": "d36deb35b091f6f62351f05971a61be4370e0f7fd62e4c944b91a1f24445e389",
+    "runs/agent-memory-v1-20261215/intent-transfer/setup.json": "f5301b4de56ca80528af9001c1eee365bbea646d6da0c37024ee4774f0f564aa",
+    "runs/association-scope-20261215/workspace/raw.jsonl": "f49edabf87f406a21cd11072c5d1d5340787df25e7efd60d4cb5f424d988053c",
+    "scripts/return_study/reader.py": "57b66160562ed9faef6b8ad620f4ca85bbc7a83d5bb782cd8a72fdc7ceaefae5",
+    "scripts/v1_study/common.py": "87e0d62bcdc8365468cb421618ad589d135d7c26872397da52bd50be8ed62f36",
+    "scripts/v1_study/continuation.py": "1bedb39c8c433125cc1aa0631157bf9f0a7f942fdc89a4804d5c62d6202bd015",
+    "scripts/v1_study/intent_challenge.py": "b9f768d37ba6376bc9ea8b0321c7493cdafe3f80e0923bac139c2d91b1d8fd89",
+    "scripts/v1_study/intent_dev.py": "986183a6d38bfbacd052e63ce4e42cf37bb232c03a419daaa388a35b430968fc",
+    "scripts/v1_study/intent_regression.py": "f05cc64df0244b8d7f49d0416337998d2cee41c4b85a3dbecaa8b03abfc0a691",
+    "scripts/v1_study/intent_score.py": "c3b7b04dc0bffe6ab7abd889a7d99cdb9353a70b15ae360f15298828b893ca63",
+    "scripts/v1_study/resume_score.py": "54edfcaf492cac69adf54d79d18ecd81fdff06511d91742bb12c9589c17146bc"
+  }
+}

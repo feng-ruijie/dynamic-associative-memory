@@ -1,0 +1,139 @@
+{
+  "status": "Intermediate observational sample of running A-MEM. Search and read-only monitoring only.",
+  "timestamp": "2026-12-12T23:46:20.066781+08:00",
+  "period": [
+    "2026-12-12T23:44:19.633791+08:00",
+    "2026-12-12T23:44:44.126823+08:00"
+  ],
+  "task": "LoCoMo A-MEM, Qwen3.5-4B BF16, three conversations, LM Format Enforcer, 4096 output limit, original schema, no retries under first-pass protocol.",
+  "phase": {
+    "time": "2026-12-12T23:42:10.483493+08:00",
+    "elapsed": 6632.2227793596685,
+    "step": 30,
+    "counts": {
+      "writes": 90,
+      "evolved": 84,
+      "strengthen": 84,
+      "update_neighbor": 19,
+      "neighbor_length_mismatch": 10
+    },
+    "failures": {
+      "evolve": 3
+    },
+    "notes": {
+      "conv-26": 30,
+      "conv-42": 30,
+      "conv-49": 30
+    }
+  },
+  "time_elapsed": 24.493032,
+  "readings": {
+    "card": "K500SM_AI",
+    "sclk_mhz": {
+      "600.0": 45
+    },
+    "count": 45,
+    "sampled_use_pct_mean": 26.093333333333334,
+    "sampled_use_pct_min": 0.0,
+    "sampled_use_pct_max": 99.2,
+    "use_at_least_80": 7,
+    "use_at_least_80_clocks_mhz": [
+      600.0
+    ],
+    "watts_min": 128.0,
+    "watts_max": 147.0,
+    "level": "manual",
+    "sclk_listed_low_mhz": 600,
+    "sclk_listed_high_mhz": 1600,
+    "previously_recorded_arch": "gfx928",
+    "previously_recorded_torch": "2.9.0+das.opt1.dtk2604"
+  },
+  "method": "hy-smi --showproductname --showclkfrq --showperflevel, then 45 calls with --showclocks --showuse --showpower and 0.48 s sleep per iteration. Per-read snapshots from the active job, no isolated load test, fields need not average over the same interval. Cannot establish a clock cap, its cause, or achievable max frequency. No clock or job setting changed.",
+  "prior_separate_sample": {
+    "active_lane_tps": {
+      "pid": 10947,
+      "active_batch_zero_based": 28,
+      "steps": 131,
+      "seconds": 55.49765000119805,
+      "steps_per_second": 2.3604603077278417,
+      "n_samples": 5
+    },
+    "completed_batch": {
+      "path": "runs/locomo-4b-official-20261212/first/amem/evolve/0028.json",
+      "sha256": "829d25a61a6f8fa041c243914449bc66ee9ba9d0d2ed87c21454bbf009fe7049",
+      "recorded": "2026-12-12T23:36:55.475523+08:00",
+      "seconds": 251.88012001663446,
+      "rows": [
+        {
+          "input_tokens": 1288,
+          "output_tokens": 574,
+          "finish": "eos",
+          "padded": 1288,
+          "limit": 4096
+        },
+        {
+          "input_tokens": 1252,
+          "output_tokens": 652,
+          "finish": "eos",
+          "padded": 1288,
+          "limit": 4096
+        },
+        {
+          "input_tokens": 1156,
+          "output_tokens": 530,
+          "finish": "eos",
+          "padded": 1288,
+          "limit": 4096
+        }
+      ],
+      "live_output_tps": 7.0813809232611,
+      "aggregate_tps": 6.971570443447588,
+      "info": "Batch completed after the live samples. All three lanes still active at the final sample (each reply longer than sampled decode progress)."
+    },
+    "stack_sample_count": 437,
+    "json_prefix_and_mask_pct": 74.8283752860412,
+    "scope": "py-spy record 25 Hz, nonblocking, 20 seconds, concurrent hy-smi samples. Sample fractions indicate Python stack residency, not wall-time attribution or hardware peak. No model calls initiated, no decoding settings changed."
+  },
+  "incremental": {
+    "new_model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "build_seconds": 0
+  },
+  "references": [
+    {
+      "url": "https://github.com/HYGON-AI/inference-cookbook-das/blob/main/docs/model-deployment/vllm/qwen3.5.md#qwen35-4b-ifb-k100_ai-1x-vllm-021",
+      "scope": "Single K100_AI 64 GB Qwen3.5-4B BF16 vLLM deployment recipe. Different SKU, no A-MEM throughput claim."
+    },
+    {
+      "url": "https://github.com/HYGON-AI/inference-cookbook-das/blob/main/docs/model-deployment/docker_images.md",
+      "scope": "K100_AI vLLM 0.21.0, DTK 26.04, Python 3.10. Verify separate image on target hardware."
+    },
+    {
+      "url": "https://github.com/SonoL7/strata-qwen4-dcu",
+      "scope": "Community SCNet report of a K500SM_AI at 600 MHz and a distinct K100-AI on gfx928. Different model."
+    },
+    {
+      "url": "https://www.cnblogs.com/alphainf/p/22715995",
+      "scope": "Qwen3.5 on K100_AI, 4B attention kernel optimization only. No basis for predicting end-to-end speedup."
+    },
+    {
+      "url": "https://blog.muwinds.com/archives/380/",
+      "scope": "Z100 Qwen3.5-4B BF16 single-sequence graph + compile benchmark. Different hardware and lengths."
+    },
+    {
+      "url": "https://docs.vllm.ai/en/v0.21.0/features/structured_outputs/",
+      "scope": "Upstream vLLM structured output options. Hygon binary compatibility not tested."
+    },
+    {
+      "url": "https://github.com/mlc-ai/xgrammar/blob/main/docs/start/quick_start.md",
+      "scope": "Hugging Face XGrammar integration. Device compatibility untested."
+    }
+  ],
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2344/hy-smi-samples.json": "c4609e167932860fb156197ee7ad12ecbb62921bd092e95bfb92841a7205436f",
+    "benchmarks/reproduction/experiments/locomo-amem-profile-20261212-2336.json": "d26e34e46f2d68de4f9c7320f660b21120ce5933208c781f85513f5b15435397",
+    "benchmarks/reproduction/experiments/locomo-amem-tps-20261212-2334.json": "3423cae486f74458b13af7cdb0d230434a655b03560a3f11c14181e7803f053a",
+    "benchmarks/reproduction/experiments/memconflict-nonchange-input-cost.json": "dfd610fef6a8f7d454cf8de3475059251397fea3d5553b7411caaec9f234fa15"
+  }
+}

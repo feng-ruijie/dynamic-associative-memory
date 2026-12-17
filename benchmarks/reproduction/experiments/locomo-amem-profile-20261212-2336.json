@@ -1,0 +1,131 @@
+{
+  "status": "intermediate, observational profile of active LoCoMo A-MEM evolution generation, 3 lanes, BF16 4B",
+  "recorded": "2026-12-12T23:37:16.449106+08:00",
+  "details": {
+    "pid": 10947,
+    "start": "2026-12-12T23:35:55+08:00",
+    "end": "2026-12-12T23:36:15+08:00",
+    "directory": "/root/private_data/dynamic-associative-memory-scnet/runs/locomo-4b-official-20261212/first/profile-20261212-2336",
+    "warning": "The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d",
+    "usage_env_reference": "3.11.9 (main, Apr  5 2026, 19:32:29) [GCC 11.4.0] 2.9.0 5.2.0 K500SM_AI",
+    "hashes": {
+      "runs/locomo-4b-official-20261212/first/profile-20261212-2336/stacks.txt": "4eb48617d47ed9179c8d3fd1cc84d59709c641e3cf176b4c586e8f3952d1e94b",
+      "runs/locomo-4b-official-20261212/first/profile-20261212-2336/end.txt": "cea3d682c962310ec6372b03e5659c8ba4f15885ebd12d43bad9b51691655028",
+      "runs/locomo-4b-official-20261212/first/profile-20261212-2336/start.txt": "3d157a891f29e6537caf695513051499d1d918e75105d065f1657cc54574a048",
+      "runs/locomo-4b-official-20261212/first/profile-20261212-2336/sampler.log": "0d79c0c97ebd1d4b5e5b3f4a7dc77d3932ef8649a2db921723f6ba0230108b80",
+      "runs/locomo-4b-official-20261212/first/profile-20261212-2336/device.txt": "d4ff119ed0e2a74bace67e8babbaaf4cbb869034f14b8577695aef20b1cb9f44",
+      ".local/scnet_probe/venv/lib/python3.11/site-packages/transformers/generation/logits_process.py": "f87a1496431d779b7212c29ae5d116051cb76fff6d26727c98a6e6bdba393d87",
+      ".local/scnet_probe/venv/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py": "d1ae3856f53763591ec65054129af46e003a1715efcf7eef2b752a31e85526b8",
+      "runs/scnet-live-amem-nonchange/deps/lmformatenforcer/tokenenforcer.py": "1ec82ff410cdafb89b5d9455cef15d6dc4c9741b439f35752f3f5ed289990d91",
+      "runs/scnet-live-amem-nonchange/deps/lmformatenforcer/integrations/transformers.py": "07fa6f13d210d5c926216e467011cb110e08298bcaa2408464a389843a6d360e",
+      "runs/locomo-4b-official-20261212/locomo4.py": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89",
+      "runs/locomo-4b-official-20261212/locomo4_first.py": "35fda27739ba06e35e2ddea8192a2357d026bccbbfe0704b2338f928ba5d83f8"
+    }
+  },
+  "method": "py-spy record 25 Hz, nonblocking, 20 seconds, concurrent hy-smi samples. Sample fractions indicate Python stack residency, not wall-time attribution or hardware peak. No model calls initiated, no decoding settings changed.",
+  "samples": 437,
+  "sample_errors": 4,
+  "counts": {
+    "json_allowed_tokens": 223,
+    "model_forward": 108,
+    "prefix_mask_assignment": 104,
+    "other": 2
+  },
+  "top_frames": [
+    [
+      "_collect_allowed_tokens (lmformatenforcer/tokenenforcer.py:143)",
+      185
+    ],
+    [
+      "__call__ (transformers/generation/logits_process.py:1544)",
+      104
+    ],
+    [
+      "forward (torch/nn/modules/linear.py:134)",
+      17
+    ],
+    [
+      "torch_recurrent_gated_delta_rule (transformers/models/qwen3_5/modeling_qwen3_5.py:419)",
+      16
+    ],
+    [
+      "enforce (locomo4.py:71)",
+      11
+    ],
+    [
+      "_norm (transformers/models/qwen3_5/modeling_qwen3_5.py:814)",
+      11
+    ],
+    [
+      "extend (lmformatenforcer/tokenlist.py:39)",
+      6
+    ],
+    [
+      "get_allowed_characters (lmformatenforcer/characterlevelparser.py:171)",
+      5
+    ]
+  ],
+  "hcu_pct": {
+    "n": 20,
+    "mean": 19.545,
+    "median": 0.0,
+    "max": 90.0
+  },
+  "token_filter_sample_pct": 74.8283752860412,
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/stacks.txt": "4eb48617d47ed9179c8d3fd1cc84d59709c641e3cf176b4c586e8f3952d1e94b",
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/end.txt": "cea3d682c962310ec6372b03e5659c8ba4f15885ebd12d43bad9b51691655028",
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/start.txt": "3d157a891f29e6537caf695513051499d1d918e75105d065f1657cc54574a048",
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/sampler.log": "0d79c0c97ebd1d4b5e5b3f4a7dc77d3932ef8649a2db921723f6ba0230108b80",
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/device.txt": "d4ff119ed0e2a74bace67e8babbaaf4cbb869034f14b8577695aef20b1cb9f44",
+    "benchmarks/reproduction/experiments/locomo-amem-tps-20261212-2334.json": "3423cae486f74458b13af7cdb0d230434a655b03560a3f11c14181e7803f053a",
+    "runs/locomo-4b-official-20261212/first/profile-20261212-2336/confirmed-batch.json": "dc9e07f7b84e0f02d407fb92d78abf94f20cd0a866e3fe95c78239f7ca5b1f95"
+  },
+  "additional_model_usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "timing_reference": {
+    "batches": 6,
+    "requests": 18,
+    "input_tokens": 24859,
+    "output_tokens": 12451,
+    "length_stops": 0,
+    "seconds": 1904.205047674477,
+    "aggregate_output_tps": 6.538686584832797,
+    "steps_per_second": 2.9860229637265507
+  },
+  "sampled_batch": {
+    "path": "runs/locomo-4b-official-20261212/first/amem/evolve/0028.json",
+    "sha256": "829d25a61a6f8fa041c243914449bc66ee9ba9d0d2ed87c21454bbf009fe7049",
+    "recorded": "2026-12-12T23:36:55.475523+08:00",
+    "seconds": 251.88012001663446,
+    "rows": [
+      {
+        "input_tokens": 1288,
+        "output_tokens": 574,
+        "finish": "eos",
+        "padded": 1288,
+        "limit": 4096
+      },
+      {
+        "input_tokens": 1252,
+        "output_tokens": 652,
+        "finish": "eos",
+        "padded": 1288,
+        "limit": 4096
+      },
+      {
+        "input_tokens": 1156,
+        "output_tokens": 530,
+        "finish": "eos",
+        "padded": 1288,
+        "limit": 4096
+      }
+    ],
+    "live_output_tps": 7.0813809232611,
+    "aggregate_tps": 6.971570443447588,
+    "info": "Batch completed after the live samples. All three lanes still active at the final sample (each reply longer than sampled decode progress)."
+  }
+}

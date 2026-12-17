@@ -1,0 +1,6 @@
+﻿method,tasks,choice_hits,choice_pct,answerable_hits,appropriate_clarifications,build_tokens,input_tokens,output_tokens,total_tokens,fresh
+source_v1,600,293,48.8333,293,0,57340,502112,12074,514186,1
+diary_v1,600,71,11.8333,41,30,976376,1124017,224171,1348188,0
+typed_v1,600,293,48.8333,293,0,57340,502112,12072,514184,0
+lightmem,600,87,14.5,72,15,1720764,2315423,428630,2744053,0
+lightmem_covered,600,103,17.1667,84,19,2067254,2676121,494545,3170666,0

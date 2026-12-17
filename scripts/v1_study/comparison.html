@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>AgentOS · 同题证据对照</title><link rel="icon" href="data:,">
+<style>
+:root{--ink:#183932;--v:#146c56;--alt:#47669b;--low:#566c65;--pale:#e6f4ed;--bl:#eaf0fa;--line:#dbe4dc;--paper:#f6f7f2;--orange:#974c22;--mono:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.65 Inter,"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+header{background:white;border-bottom:1px solid var(--line)}main,.head{width:min(1300px,92%);margin:auto}
+.head,.head div,.rows,.actions,.line,.label,.evidence h3,.legend{display:flex;align-items:center;gap:12px}
+.head{height:62px;justify-content:space-between}.brand{font-size:20px;letter-spacing:-.5px}.head .slash{color:#b2c6ba}.dot{background:var(--v);height:8px;width:8px;border-radius:50%}
+h1,h2,h3,p,details,pre{margin:0}small,.sub,.head,.label{color:var(--low);font-size:13px}strong,b,h1,h2,h3{color:var(--ink)}a{color:var(--v);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(23px,2.4vw,34px);letter-spacing:-1px;line-height:1.44;margin:2px 0 8px}h2{font-size:18px;line-height:1.5}h3{font-size:16px;line-height:1.65}
+.kicker,.num,.raw,.id{font:12px/1.5 var(--mono);letter-spacing:.05em}.kicker{color:var(--v);font-weight:bold}
+.hero{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:28px 0 20px}
+button,select,input{border:1px solid #cedbd3;border-radius:8px;font:inherit;color:var(--ink);padding:8px 12px;max-width:100%;background:white;min-width:0}
+button,select,summary{cursor:pointer}button:hover,select:hover{border-color:#729883;background:#f6faf7}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c87b3f;outline-offset:1px}
+button:disabled{cursor:default;opacity:.45}select{font-weight:600}label{display:grid;gap:5px;font-size:13px;color:var(--low)}.hero select{min-width:232px;font-size:14px}
+.dashboard,.twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:19px 23px;min-width:0}
+.line,.label,.evidence h3{justify-content:space-between}.badge{font-size:12px;line-height:1.45;color:var(--v);background:var(--pale);padding:4px 9px;border-radius:6px;display:inline-block;font-weight:600}
+#left,.v{color:var(--v)}#right,.o{color:var(--alt)}#left,#right{font-size:clamp(28px,2.3vw,36px);line-height:1.24;font-weight:650;letter-spacing:-.8px}
+.numbers .num{font-size:14px;color:var(--low);display:block;margin-top:3px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:18px 0}
+.numbers b,.label b{overflow-wrap:anywhere}.numbers b{display:block;margin-bottom:3px}.horizontal{height:11px;display:flex;overflow:hidden;border-radius:4px;margin:12px 0 10px}
+#split{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:10px}#split b{font-size:19px;display:block}#split small{line-height:1.4}
+.legend{font-size:12px;gap:14px;flex-wrap:wrap}.legend b:before{content:"";display:inline-block;height:8px;width:8px;border-radius:2px;background:currentColor;margin-right:6px}
+#breakdown{margin:13px 0 8px;display:grid;gap:3px}.type{display:grid;grid-template-columns:94px minmax(45px,1fr) 92px;gap:13px;align-items:center;font-size:13px;padding:3px 6px;border:1px solid transparent;text-align:left}
+.type[aria-pressed=true]{background:#f0f6f2;border-color:#bfd7c9}.bars{display:grid;gap:4px}.bars i{display:block;height:6px;border-radius:3px;position:relative;background:#edf1ec}.bars i span{display:block;height:100%;border-radius:3px}.type .num{text-align:right;font-size:14px;letter-spacing:0}
+#summary{margin-top:9px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--low)}
+.cost{display:grid;grid-template-columns:1.18fr 1fr 1fr 1fr;gap:14px;margin:16px 0 20px;align-items:center;background:#153e35;color:#eff8f2;padding:19px 24px;border-radius:14px}
+.cost b,.cost small{color:#fff}.cost b{font-size:15px}.cost small{display:block;color:#d7eae1;margin-bottom:4px}.cost .num{letter-spacing:0;font-size:15px;font-weight:600}#caption{color:#dbebde;font-size:12px;margin-top:2px}
+.filters{display:flex;align-items:end;gap:10px;flex-wrap:wrap;margin:14px 0}.filters input{max-width:190px}.filters .reset{font-size:13px}
+.actions{flex-wrap:wrap;gap:6px;justify-content:flex-end}.actions button{padding:6px 12px}.actions .num{min-width:82px;text-align:center}
+#qbody{background:#f7f9f5;border-radius:12px;border:1px solid #e3ebe3;padding:16px 19px;overflow-wrap:anywhere}
+#question{font-size:18px;margin:6px 0;font-weight:650}.target{display:block;color:var(--v);font-weight:600}
+#qbody .label{flex-wrap:wrap}.id{color:var(--low);letter-spacing:0}
+details{margin-top:10px}summary{color:var(--v);font-size:13px;font-weight:600}.opt{margin-top:5px;display:grid;grid-template-columns:1fr 1fr;gap:4px 15px;font-size:13px}
+#compare{margin:14px 0}.evidence{border-top:4px solid var(--v)}.evidence.alt{border-top-color:var(--alt)}.alt h3{color:var(--alt)}.evidence h3{flex-wrap:wrap}
+.pred{font-size:16px;font-weight:650;margin:7px 0;overflow-wrap:anywhere}.raw{background:#f6f8f4;border-radius:5px;overflow:auto;max-height:120px;white-space:pre-wrap;overflow-wrap:anywhere;letter-spacing:0;padding:10px}
+.fail{color:var(--orange);background:#fff0e4}.records{font-size:13px;overflow-y:auto;max-height:460px;padding-right:6px;line-height:1.75;overflow-wrap:anywhere;scrollbar-width:thin}
+.records div{border-top:1px solid var(--line);padding:8px 0;white-space:pre-wrap}.records time{font-family:var(--mono);color:var(--low);margin-right:6px}mark{background:#fff0bc;color:#583515;padding:1px 3px;border-radius:3px}
+#empty{text-align:center;padding:20px;color:var(--low)}[hidden]{display:none!important}.footer{padding:6px 0 29px;color:var(--low);font-size:12px}.footer p{margin:4px 0}.footer a{margin-right:12px}
+@media(max-width:970px){.dashboard,.twocol{grid-template-columns:1fr}.hero{align-items:flex-start;flex-wrap:wrap}.cost{grid-template-columns:1fr 1fr}.head{height:53px}.line{flex-wrap:wrap}.opt{grid-template-columns:1fr}}
+@media(max-width:590px){main,.head{width:94%}.panel,.cost{padding:15px}.head small{display:none}.hero{gap:10px;padding:18px 0}.hero select{width:100%;min-width:0}.hero label{width:100%}#split small{font-size:11px}.numbers{gap:7px}.filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.filters input,.filters button{width:100%;max-width:none}.actions{justify-content:flex-start}.cost{grid-template-columns:1fr;gap:10px}.cost small{margin:0}.type{grid-template-columns:76px minmax(38px,1fr) 72px;gap:6px}.type .num{font-size:12px}.label{font-size:12px}.evidence h3{gap:4px}.id{font-size:11px}#question{font-size:16px}#qbody{padding:12px}.records{max-height:330px}}
+</style></head>
+<body><header><div class="head"><div><strong class="brand">AgentOS</strong><span class="slash">/</span>实验对照</div>
+<div><small><span class="dot" style="display:inline-block"></span> 本机只读</small><a href="agent-memory.html">记忆回放台 ↗</a></div></div></header>
+<main>
+<section class="hero"><div><div class="kicker">TASK RESUMPTION &nbsp; / &nbsp; 600 REQUESTS</div>
+<h1>同一道题，两份记忆</h1>
+<p class="sub">50 个模拟项目 · 100 段历史 · 同一 Qwen3.5-4B BF16 读取器 · 每题一次回答</p></div>
+<label>选择对照方法<select id="arm"></select></label></section>
+<div class="dashboard">
+<section class="panel"><div class="line"><h2>记忆选择正确率</h2><b id="delta" class="badge"></b></div>
+<div class="numbers"><div><b class="v">V1 证据</b><span id="left"></span><span class="num" id="ln"></span></div>
+<div><b class="o" id="other"></b><span id="right"></span><span class="num" id="rn"></span></div></div>
+<div class="horizontal" id="stack"></div><div id="split"></div>
+<p class="sub" id="budget"></p></section>
+<section class="panel"><div class="line"><h2>题型对照</h2><div class="legend"><b class="v">V1</b><b class="o">对照</b></div></div>
+<div id="breakdown"></div><p id="summary">每类 100 题，数字表示选对的题数。点选一行可在下方查看题目。</p></section></div>
+<div class="cost"><div><b>4B 用量</b><p id="caption">同一批 600 题，V1 / 对照</p></div>
+<div><small>平均每题证据 token</small><div class="num" id="ev"></div></div>
+<div><small>建库生成的输入与输出 token</small><div class="num" id="writer"></div></div>
+<div><small>全流程输入与输出 token</small><div class="num" id="overall"></div></div></div>
+<section class="panel" id="questions">
+<div class="line"><h2>核对单题</h2><div class="actions"><button id="prev">上一题</button><span class="num" id="pos"></span><button id="next">下一题</button><button id="pair">看配对历史</button></div></div>
+<div class="filters">
+<label>题型<select id="kind"><option value="">全部题型</option></select></label>
+<label>结果<select id="outcome"><option value="">全部结果</option><option value="1">只有 V1 对</option><option value="2">只有对照对</option><option value="0">双方都对</option><option value="3">双方都错</option></select></label>
+<label>语言<select id="lang"><option value="">中英双语</option><option value="zh">中文</option><option value="en">英文</option></select></label>
+<label>原分段覆盖<select id="miss"><option value="">全部历史</option><option value="yes">有遗漏日</option><option value="no">无遗漏日</option></select></label>
+<label>搜索请求或项目<input id="search" placeholder="项目、请求或题号"></label>
+<button class="reset" id="reset">清除筛选</button></div>
+<p id="empty" hidden>没有满足条件的记录，请调整筛选条件。</p>
+<div id="qbody"><div class="label"><span id="info"></span><span id="qid" class="id"></span></div>
+<div id="question"></div><div class="target" id="gold"></div>
+<details><summary>完整候选列表</summary><div class="opt" id="options"></div></details></div></section>
+<div id="compare" class="twocol" aria-live="polite"></div>
+<div class="footer">
+<p>以上全部数字均为统一读取结果。模型根据证据选择一个任务、三项材料的完整组合，或 Q 追问。按选项严格判分，格式无效计错。上方统计显示全体题目，筛选只改变单题浏览范围。</p>
+<p>V1 使用结构化事件，LightMem 处理按日序列化的记录。补齐组保留了最后一轮被覆盖的分段。V1 原生规划不调用这个选项读取器，成绩另列在报告中。</p>
+<p>全流程包括写入、统一意图识别和选项读取。按各方法所需调用分别计量，含复用回执，不含向量编码、压缩或租机费用。各行不能相加作为实际消耗。</p>
+<p><a href="report.md">研究报告</a><a href="comparison.csv" download>下载汇总 CSV</a><a href="picks.csv" download>下载逐题选项 CSV</a></p></div>
+</main>
+<script id="payload" type="application/json"><!--DATA--></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("payload").textContent);
+const A=data.arms[0], n=data.rows.length;
+let B=data.arms[1], seq=[], idx=0;
+const filters=["kind","outcome","lang","miss","search"];
+const number=v=>v.toLocaleString("en-US");
+const node=(name,style="",s="")=>{const x=document.createElement(name);x.className=style;x.textContent=s;return x;};
+function outcome(r){
+  const good=r.methods[A].correct, other=r.methods[B].correct;
+  return good?(other?0:1):(other?2:3);
+}
+function draw(){
+  const bins=[0,0,0,0], colors=["#b0c1ba","#146c56","#496b97","#d89561"];
+  for(const row of data.rows)bins[outcome(row)]++;
+  const left=bins[0]+bins[1],right=bins[0]+bins[2],gap=(left-right)*100/n;
+  const rate=x=>(100*x/n).toFixed(2)+"%";
+  $("left").textContent=rate(left); $("right").textContent=rate(right);
+  $("ln").textContent=left+" / "+n; $("rn").textContent=right+" / "+n;
+  $("other").textContent=data.methods[B];
+  $("delta").textContent="V1 "+(gap>0?"+":"")+gap.toFixed(2)+" 个百分点";
+  $("stack").replaceChildren();$("split").replaceChildren();
+  ["双方都对","只有 V1 对","只有对照对","双方都错"].forEach((text,i)=>{
+    const bar=node("div");bar.style.width=bins[i]/n*100+"%";bar.style.background=colors[i];
+    const caption=node("div");caption.append(node("small","",text),node("b","",bins[i]));
+    $("stack").append(bar);$("split").append(caption);
+  });
+  $("budget").textContent=["lightmem_60","covered_60","full_journal"].includes(B)?
+    "预算敏感性检查。V1 最多 12 条、1,536 个证据 token。对照放宽到前 60 条记忆或完整日记。":
+    "两边最多各取 12 条完整证据，证据预算 1,536 token。当前问题和选项完全相同。";
+  $("breakdown").replaceChildren();
+  for(const [kind,name] of Object.entries(data.kinds)){
+    const pair=[A,B].map(k=>data.rows.filter(r=>r.kind===kind&&r.methods[k].correct).length);
+    const line=node("button","type"),bars=node("span","bars");
+    line.dataset.kind=kind;
+    line.append(node("span","",name));
+    ["#146c56","#496b97"].forEach((color,i)=>{
+      const fill=node("span");fill.style.background=color;fill.style.width=pair[i]+"%";
+      const full=node("i");full.append(fill);bars.append(full);
+    });
+    const score=node("span","num");
+    score.append(node("b","v",pair[0]),document.createTextNode(" / "),node("b","o",pair[1]));
+    line.append(bars,score);line.onclick=()=>{$("kind").value=$("kind").value===kind?"":kind;filter();};
+    $("breakdown").append(line);
+  }
+  const ev=k=>Math.round(data.rows.reduce((s,r)=>s+r.methods[k].tokens,0)/n);
+  $("ev").textContent=[A,B].map(k=>number(ev(k))).join(" / ");
+  $("writer").textContent=[A,B].map(k=>number(data.writers[k])).join(" / ");
+  $("overall").textContent=[A,B].map(k=>number(data.costs[k])).join(" / ");
+}
+function showEvidence(row,k){
+  const m=row.methods[k], other=k!==A;
+  const section=node("section","panel evidence"+(other?" alt":""));
+  const title=node("h3","",data.methods[k]);
+  title.append(node("span","badge"+(m.correct?"":" fail"),m.correct?"选对":m.pick?"选错":"无效输出"));
+  const answer=node("div","pred",m.pick?m.pick+" · "+row.options[m.pick]:"无有效选项");
+  const meter=node("p","sub",m.used+" 条证据 · "+number(m.tokens)+" token · 预算跳过 "+m.skipped+" 条");
+  section.append(title,answer,meter);
+  const raw=node("details");
+  raw.append(node("summary","","模型原答 · 输入 "+number(m.input)+" / 输出 "+m.output+" token"),node("pre","raw",m.raw));
+  section.append(raw);
+  const list=node("div","records");list.tabIndex=0;list.setAttribute("aria-label","完整证据 "+data.methods[k]);
+  for(const line of data.texts[m.record].split("\n")){
+    const rec=node("div");
+    if(/^\d{4}-\d{2}-\d{2} /.test(line)){rec.append(node("time","",line.slice(0,10)),document.createTextNode(line.slice(11)));}
+    else rec.textContent=line;
+    list.append(rec);
+  }
+  const detail=node("details");detail.open=true;
+  detail.append(node("summary","","送入读取器的全部记录"),list);section.append(detail);
+  return section;
+}
+function focusRow(){
+  const r=seq[idx];
+  $("empty").hidden=!!r;$("qbody").hidden=!r;
+  $("prev").disabled=idx<=0;$("next").disabled=idx>=seq.length-1;$("pair").disabled=!r;
+  $("pos").textContent=(seq.length?idx+1:0)+" / "+seq.length;
+  $("compare").replaceChildren();
+  if(!r)return;
+  $("info").textContent=r.project+" · "+(r.world?"历史 B":"历史 A")+" · "+r.days+" 天后 · "+data.kinds[r.kind]+" · 原分段缺 "+r.missed+" 天";
+  $("qid").textContent=r.id;
+  $("question").textContent=r.query;
+  $("gold").textContent="参考选择  "+r.target+" · "+r.options[r.target];
+  $("options").replaceChildren(...Object.entries(r.options).map(([k,v])=>node("div","",k+" · "+v)));
+  $("compare").append(showEvidence(r,A),showEvidence(r,B));
+}
+function filter(keepId){
+  const q=$("search").value.trim().toLowerCase();
+  seq=data.rows.filter(r=>(!$("kind").value||$("kind").value===r.kind)
+    &&(!$("lang").value||$("lang").value===r.language)
+    &&(!$("miss").value||$("miss").value===(r.missed?"yes":"no"))
+    &&(!$("outcome").value||$("outcome").value===String(outcome(r)))
+    &&(!q||[r.query,r.project,r.id].join(" ").toLowerCase().includes(q)));
+  idx=Math.max(0,seq.findIndex(r=>r.id===keepId));
+  for(const line of $("breakdown").children)line.setAttribute("aria-pressed",String(line.dataset.kind===$("kind").value));
+  focusRow();
+}
+for(const arm of data.arms.slice(1))$("arm").add(new Option(data.methods[arm],arm));
+for(const [k,v] of Object.entries(data.kinds))$("kind").add(new Option(v,k));
+for(const k of filters)$(k).addEventListener(k==="search"?"input":"change",()=>filter());
+$("prev").onclick=()=>{idx--;focusRow();};
+$("next").onclick=()=>{idx++;focusRow();};
+$("pair").onclick=()=>{
+  const r=seq[idx], mate=data.rows.find(s=>s.kind===r.kind&&s.cluster===r.cluster&&s.world!==r.world);
+  if(!seq.includes(mate))for(const key of ["outcome","miss","search"])$(key).value="";
+  filter(mate.id);
+};
+$("reset").onclick=()=>{for(const k of filters)$(k).value="";filter();};
+$("arm").onchange=()=>{const keep=seq[idx]?.id;B=$("arm").value;draw();filter(keep);};
+draw();filter();
+</script></body></html>

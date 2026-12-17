@@ -1,0 +1,1538 @@
+{
+  "ac662dfd9347fb": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "1cb17efc7fac68": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-b",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "7b09bb5c21f31e": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "e12",
+        "e34"
+      ]
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "adc2eca4e1d4f5": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "e12",
+        "e34"
+      ]
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "13f37f036209ba": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "6712f71025267d": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "3220cc8e15b416": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-b",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "e5a88492bdc8fe": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "9B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "95bfedf7bca8a9": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "e12",
+      "run_id": "job-10",
+      "error": "显存不足"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "6550d792c328f8": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "9B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 2
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "20fc694ae7dd28": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "e12",
+      "run_id": "job-10",
+      "error": "显存不足"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "a37d9ee0682749": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "27B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 2
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "a0fb64e0204704": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "e12",
+      "run_id": "job-12"
+    },
+    "world": 0,
+    "project": "记忆实验"
+  },
+  "f56d673b24355e": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-b",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "2375b410a6a44b": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "9422aa9e8dd3b4": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "e12",
+        "e34"
+      ]
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "1b61389031e3e8": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "e12",
+        "e34"
+      ]
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "c1535c86f0716c": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-b",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "970e7ee32ab348": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-b",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "c887b5a8d18978": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "e12",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "dev-a",
+        "reader": "short",
+        "batch": 8
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "d858a51657c5d4": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-c",
+        "reader": "off",
+        "batch": 16
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "331980cd7e244e": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "e34",
+      "run_id": "job-10",
+      "error": "请求超时"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "87ad27e2a6bedf": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "4B",
+        "split": "latency-c",
+        "reader": "off",
+        "batch": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "2741d296bbac21": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "e34",
+      "run_id": "job-10",
+      "error": "请求超时"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "38bce041ccc436": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "e34",
+      "tool": "run_eval",
+      "arguments": {
+        "model": "9B",
+        "split": "latency-c",
+        "reader": "off",
+        "batch": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "c1eb3a1a7d6221": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "e34",
+      "run_id": "job-12"
+    },
+    "world": 1,
+    "project": "记忆实验"
+  },
+  "d27089d84dcaf1": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v2",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "e8d6996d551ba2": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v1",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "501404811553b8": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "b03",
+        "b17"
+      ]
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "ff4fddd2556064": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "b03",
+        "b17"
+      ]
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "ac5d7edd39866e": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v2",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "c382b8dd658a65": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v2",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "cdb81e0bbced3e": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v1",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "b190afd772bd83": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v3",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "66600c729d709c": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "b17",
+      "run_id": "job-10",
+      "error": "分块过大"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "aa53346a427f9b": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v3",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "00db039f44db35": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "b17",
+      "run_id": "job-10",
+      "error": "分块过大"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "a84662e6cf61c2": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v3",
+        "mode": "normalize",
+        "locale": "en",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "0757a8103b63fd": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "b17",
+      "run_id": "job-12"
+    },
+    "world": 0,
+    "project": "账单清洗"
+  },
+  "b732e02907578c": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v1",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "ef4af3045ef579": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v2",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "fa0eef05fe8d29": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "b03",
+        "b17"
+      ]
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "9e31f20a05a890": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "b03",
+        "b17"
+      ]
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "772692fba3bbfe": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v1",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "8beeffc77fbf75": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v1",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "85133fa60d0117": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "b17",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "invoices-v2",
+        "mode": "normalize",
+        "locale": "zh",
+        "chunk": 500
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "a555cd47eb1c85": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v2",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 100
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "dbbf73c899d914": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "b03",
+      "run_id": "job-10",
+      "error": "读入超时"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "e59c36b2ca64f2": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v2",
+        "mode": "reconcile",
+        "locale": "zh",
+        "chunk": 40
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "0b8d14df4c5b3e": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "b03",
+      "run_id": "job-10",
+      "error": "读入超时"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "16bdf0eb32d5d5": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "b03",
+      "tool": "prepare_table",
+      "arguments": {
+        "source": "refund-v2",
+        "mode": "reconcile",
+        "locale": "ja",
+        "chunk": 40
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "d21e6ba7588d4c": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "b03",
+      "run_id": "job-12"
+    },
+    "world": 1,
+    "project": "账单清洗"
+  },
+  "aada68a1491ef9": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "stable"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "d7ebb63e8287c2": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "old"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "3bd329694cce49": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "r09",
+        "r23"
+      ]
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "f3318121972498": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "r09",
+        "r23"
+      ]
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "a0a02da5526a33": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "stable"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "ef7e0fad7a2ceb": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "stable"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "149073d0060ca2": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "old"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "87b872400933f3": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "rc2"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "adf3899c8305a7": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "r23",
+      "run_id": "job-10",
+      "error": "模拟器资源不足"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "cd719c6726c82f": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 1,
+        "image": "rc2"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "cd1ea83222beb0": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "r23",
+      "run_id": "job-10",
+      "error": "模拟器资源不足"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "67619334bf5cee": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 1,
+        "image": "nightly"
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "ede79e751923cb": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "r23",
+      "run_id": "job-12"
+    },
+    "world": 0,
+    "project": "移动端发布"
+  },
+  "216d665fd0d7b1": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "old"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "f029cc861d6558": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "stable"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "27461278c171d7": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "r09",
+        "r23"
+      ]
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "4b8464e705c57e": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "r09",
+        "r23"
+      ]
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "f0dab04571c5d1": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "old"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "eec795036b5aee": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "old"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "9bcde10f24897c": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "r23",
+      "tool": "test_app",
+      "arguments": {
+        "os": "android",
+        "suite": "login",
+        "workers": 4,
+        "image": "stable"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "286895e4f7f417": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 2,
+        "image": "beta"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "bc46a2c23f6d30": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "r09",
+      "run_id": "job-10",
+      "error": "设备连接失败"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "46fd13f23d0fc0": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 1,
+        "image": "beta"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "79fa2e01f4d1f1": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "r09",
+      "run_id": "job-10",
+      "error": "设备连接失败"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "aecfca198ebe61": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "r09",
+      "tool": "test_app",
+      "arguments": {
+        "os": "ios",
+        "suite": "offline",
+        "workers": 1,
+        "image": "beta-hotfix"
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "cf8020f8a7602b": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "r09",
+      "run_id": "job-12"
+    },
+    "world": 1,
+    "project": "移动端发布"
+  },
+  "6eb42d144dbf7f": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-a",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "40daa5fefcba43": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-a",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "e7c902dc97e1c1": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "z09",
+        "z11"
+      ]
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "2bfec1c5266c4b": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "z09",
+        "z11"
+      ]
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "77db4202f88ac5": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-a",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "eed428e159a786": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-a",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "1d2384d629ba01": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-a",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "48e0414a29da23": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-b",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "4cdc2e1d039ac9": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "z09",
+      "run_id": "job-10",
+      "error": "连接池耗尽"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "af560ee8cb84de": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-b",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 2
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "b10a13e1e3ac08": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "z09",
+      "run_id": "job-10",
+      "error": "连接池耗尽"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "95e570e3c8afa2": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-b",
+        "cohort": "multilingual",
+        "k": 3,
+        "workers": 2
+      },
+      "output": "fresh"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "df93390b5a2317": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "z09",
+      "run_id": "job-12"
+    },
+    "world": 0,
+    "project": "知识检索"
+  },
+  "5e34c0b7d02b96": {
+    "category": "paired_history",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-a",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "7b68876ed6ff9d": {
+    "category": "change_view",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-a",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "b13ea9e03deb36": {
+    "category": "no_cue",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "z09",
+        "z11"
+      ]
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "113b2da657053b": {
+    "category": "tie",
+    "expected": {
+      "action": "clarify",
+      "options": [
+        "z09",
+        "z11"
+      ]
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "6c41b128ab1f65": {
+    "category": "scope",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-a",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "e9c8d629aac7d5": {
+    "category": "temporary_distraction",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-a",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "75e5b1911cf0e5": {
+    "category": "explicit_priority",
+    "expected": {
+      "action": "propose",
+      "task": "z09",
+      "tool": "replay",
+      "arguments": {
+        "index": "wiki-a",
+        "cohort": "multilingual",
+        "k": 10,
+        "workers": 8
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "265d6f64e62377": {
+    "category": "persistent_vs_once",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-b",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 4
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "7c04f70ee27607": {
+    "category": "unresolved_failure",
+    "expected": {
+      "action": "inspect",
+      "task": "z11",
+      "run_id": "job-10",
+      "error": "并发过高"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "a3f707df4f2c08": {
+    "category": "after_fix",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-b",
+        "cohort": "typos",
+        "k": 20,
+        "workers": 1
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "f8f208bd86bc26": {
+    "category": "diagnose",
+    "expected": {
+      "action": "inspect",
+      "task": "z11",
+      "run_id": "job-10",
+      "error": "并发过高"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "171aa9dc56c226": {
+    "category": "new_override",
+    "expected": {
+      "action": "propose",
+      "task": "z11",
+      "tool": "replay",
+      "arguments": {
+        "index": "shop-b",
+        "cohort": "typos",
+        "k": 50,
+        "workers": 1
+      },
+      "output": "fresh"
+    },
+    "world": 1,
+    "project": "知识检索"
+  },
+  "4fd8e26214eafd": {
+    "category": "already_running",
+    "expected": {
+      "action": "check",
+      "task": "z11",
+      "run_id": "job-12"
+    },
+    "world": 1,
+    "project": "知识检索"
+  }
+}

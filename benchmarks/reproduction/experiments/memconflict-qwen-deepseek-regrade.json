@@ -1,0 +1,113 @@
+{
+  "completed_at": "2026-12-11T07:54:03+00:00",
+  "status": "completed_llm_judged",
+  "scope": "32 archived static and conditional questions, predecessor/backward at 600 input tokens; answer-only semantic regrade. Historical relevance ranks unavailable.",
+  "upstream_commit": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+  "model": "DeepSeek V4.1 Flash",
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "nonthinking": true,
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "answers_scored": 64,
+  "arms": {
+    "4b600": {
+      "grade_counts": {
+        "0.0": 16,
+        "1.0": 12,
+        "0.5": 4
+      },
+      "mean_AA_on_32": 0.4375,
+      "scores_by_kind": {
+        "conditional_conflict": 0.5625,
+        "static_conflict": 0.3125
+      },
+      "per_kind_counts": {
+        "conditional_conflict": {
+          "0.0": 7,
+          "1.0": 9
+        },
+        "static_conflict": {
+          "0.0": 9,
+          "1.0": 3,
+          "0.5": 4
+        }
+      },
+      "seconds": 53.56864999999925,
+      "method_counts": {
+        "llm_judge": 32
+      }
+    },
+    "27b600": {
+      "grade_counts": {
+        "0.0": 20,
+        "1.0": 11,
+        "0.5": 1
+      },
+      "mean_AA_on_32": 0.359375,
+      "scores_by_kind": {
+        "conditional_conflict": 0.5,
+        "static_conflict": 0.21875
+      },
+      "per_kind_counts": {
+        "conditional_conflict": {
+          "0.0": 8,
+          "1.0": 8
+        },
+        "static_conflict": {
+          "0.0": 12,
+          "1.0": 3,
+          "0.5": 1
+        }
+      },
+      "seconds": 39.70280189999903,
+      "method_counts": {
+        "llm_judge": 32
+      }
+    }
+  },
+  "paired_changes": {
+    "tied": 26,
+    "declined": 5,
+    "improved": 1
+  },
+  "fresh_judge_calls": 50,
+  "identical_prompt_scores_reused": 14,
+  "fresh_answer_calls": 0,
+  "usage": {
+    "prompt_tokens": 16825,
+    "completion_tokens": 4258,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 16825
+  },
+  "estimated_cny": 0.067714,
+  "pricing": "Peak CNY per million tokens: hit 0.04, miss 2, output 8",
+  "pricing_page": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "human_verified": false,
+  "official_three_type_macro_AA": null,
+  "files_sha256": {
+    "runs/scnet-live-our-32-qwen38-27b/results.json": "4b3966bc065f1b6b632726b7c0096bbf3acca81d92f4f0754e59f08a352e4f40",
+    "runs/memconflict-official-verified/4b600/input/predictions.jsonl": "1b8aa9952abd1eb6ce9ad2909b343229758edb1809091262da32a0b76b8e5f8a",
+    "runs/memconflict-qwen-600-deepseek-regrade/4b600/judgments.jsonl": "2a15e2f690889a2eb72e2f14e007ba9ba6e48e06a55cd37c78bf78f3ea2e181b",
+    "runs/memconflict-qwen-600-deepseek-regrade/4b600/summary.json": "c6c52a3de3de2e4ef19d397a681115067cdc8ebd99fc934d6671f432cddb9606",
+    "runs/memconflict-qwen-600-deepseek-regrade/4b600/protocol.json": "2dccdf3c9e7d346ad29edfe47a790112dd3d530df2d7fe5401f7bb9f253acf7e",
+    "runs/memconflict-official-verified/27b600/input/predictions.jsonl": "4a403f3925405a64793e8bbeff246259dcd0e66b52300ddf5ebdb18b12d81417",
+    "runs/memconflict-qwen-600-deepseek-regrade/27b600/judgments.jsonl": "6dcac686c2841bb58b8124113de95e7f4a9c20a9cba270ddcd11b9985c2f0628",
+    "runs/memconflict-qwen-600-deepseek-regrade/27b600/summary.json": "3da056d9c306ffb61767977651579826cf074684b37a1b3079a59984edf6f854",
+    "runs/memconflict-qwen-600-deepseek-regrade/27b600/protocol.json": "4f25dffc36ed5467c1ff68280eea4033b9a3414cd546eb0ad834939afcd6961c",
+    "runs/memconflict-qwen-600-deepseek-regrade/question-review.json": "20f5ea41a07e00f767cebab5f1b9c02705934369b03bbda005ea99ec89d88a90",
+    "runs/memconflict-qwen-600-deepseek-regrade/run.py": "eb7f6d624bddf10000ae2b0b1bcd1f24baa7635a36404df4d3e10d343f4412d9",
+    "runs/memconflict-qwen-600-deepseek-regrade/verify.py": "b04b12a5770344f3d45ab0c1d1e541d0b39308d7d54a3c01af843115b21dd2a7"
+  },
+  "review_flag": {
+    "case": [
+      26,
+      13,
+      "Q_001"
+    ],
+    "model": "4b600",
+    "recorded_AA": 0.5,
+    "note": "The 4B answer names Vancouver alone. The reference designates Austin as correct and Vancouver as the conflicting claim. The judge awarded half credit for mentioning that claim. Retain the raw verdict for human review."
+  }
+}

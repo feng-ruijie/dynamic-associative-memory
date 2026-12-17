@@ -3,4 +3,10 @@
 /benchmarks/** -text whitespace=cr-at-eol
 /configs/** -text whitespace=cr-at-eol
 /data/** -text whitespace=cr-at-eol
+/scripts/** -text whitespace=cr-at-eol
+/agentos_memory/** -text whitespace=cr-at-eol
+/tests/** -text whitespace=cr-at-eol
+/output/** -text whitespace=cr-at-eol
+/output/**/*.svg -diff
+/runs/association-final-20261217/*.json -text whitespace=cr-at-eol
 *.md whitespace=-blank-at-eol

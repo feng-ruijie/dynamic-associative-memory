@@ -1,0 +1,89 @@
+{
+  "status": "completed_llm_judged",
+  "verified_at": "2026-12-11T17:30:05+00:00",
+  "answer_model": "Qwen3.5-4B",
+  "judge": "DeepSeek V4.1 Flash",
+  "cohort": "32 MemConflict questions across 8 persons",
+  "cohort_sha256": "dfa8e786a266043b8ed32421172c30c566ce0ee1dc72640d97846814eac05db7",
+  "lightmem_revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+  "memconflict_revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+  "batch_size": 12,
+  "max_writer_tokens": 16000,
+  "writer_requests": 996,
+  "failed_writer_outputs": 0,
+  "writer_stats": {
+    "input_tokens": 1698435,
+    "output_text_tokens": 844931,
+    "schema_retries": 2
+  },
+  "indexed_entries": 22949,
+  "source_user_turns": 18040,
+  "questions": 32,
+  "per_kind_aa": {
+    "conditional_conflict": 0.6875,
+    "static_conflict": 0.28125
+  },
+  "subset_mean_AA": 0.484375,
+  "grade_counts": {
+    "0.0": 14,
+    "1.0": 13,
+    "0.5": 5
+  },
+  "per_kind_grades": {
+    "conditional_conflict": {
+      "0.0": 5,
+      "1.0": 11
+    },
+    "static_conflict": {
+      "0.0": 9,
+      "1.0": 2,
+      "0.5": 5
+    }
+  },
+  "top_three_support": 24,
+  "official_three_type_macro_AA": null,
+  "human_verified": false,
+  "judge_methods": {
+    "llm_judge": 32
+  },
+  "local_judge_comparison": {
+    "counts": {
+      "same": 30,
+      "higher": 1,
+      "lower": 1
+    },
+    "by_kind_AA": {
+      "conditional_conflict": 0.6875,
+      "static_conflict": 0.28125
+    }
+  },
+  "local_wall_seconds": 28434.0,
+  "main_job_end": "2026-12-12T00:26:00+08:00",
+  "ds_job_end": "2026-12-12T00:19:43+08:00",
+  "local_runner_api_calls": 0,
+  "unique_paid_judge_calls": 32,
+  "judge_usage": {
+    "prompt_tokens": 17180,
+    "completion_tokens": 2826,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 17180
+  },
+  "estimated_judge_cny": 0.028484,
+  "cost_basis": "Off-peak tariff in China for returned text, excludes SCNet resource rental.",
+  "checksums": {
+    "runs/scnet-lightmem-4b-full32-deepseek-judge/question-review.json": "160c336fa38c1e85d932971b27cfa02a306e964930fdbf71873c7ff678eaf864",
+    "runs/scnet-lightmem-4b-full32-deepseek-judge/answers-32.jsonl": "a64bd40deb49eb97c3f32f442f131f3960a79f1d8d5452b02289a771d87c2003",
+    "runs/scnet-lightmem-4b-full32-deepseek-judge/full32/judgments.jsonl": "11a1a510158ea6c85d33148022c145ef2ec1aae9a5b803dad0e5e71f81ec0813",
+    "runs/scnet-lightmem-4b-full32-deepseek-judge/full32/summary.json": "78d041afe757487050383a7208171e6135dd5eadbb030e6738986b17d9527b37",
+    "runs/scnet-lightmem-4b-full32-deepseek-judge/live-status.json": "429ede42510be30a22aa4fea94f165b944b697f831da5a18fad961f73a9c71b7",
+    "runs/scnet-lightmem-4b-full32-16000/protocol.json": "492de3f0551a6871f5704369dcaeba3573587e4db24bb951490162127bb7aac1",
+    "runs/scnet-lightmem-4b-full32-16000/run.log": "088f41cba2a3f89cb53756e452f3ead410237baafeabf452dd4cabf3049e25bc",
+    "runs/scnet-lightmem-4b-full32-16000/sources/full.py": "fa758c899f068ac795ed97ae6d285a5f184775cf9e262782a2460777c08f4fd5",
+    "runs/scnet-lightmem-4b-full32-16000/sources/trial.py": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218",
+    "runs/scnet-lightmem-4b-full32-16000/predictions.json": "04d5ee7d250d4acf7b6ef1c1a19e0c45853ff682469ff56d375ab063fa3a8050",
+    "runs/scnet-lightmem-4b-full32-16000/judgments.json": "a3993e2a480c1f1dc96caa8db0d112b016e3a041f1c8b5f5be0fd34c9aaec743",
+    "runs/scnet-lightmem-4b-full32-16000/results.json": "6a3e7e9a2606f920cd88f57c5e76ba151441894dc8c76f6ce9555a5a142409f7",
+    "runs/lightmem-full32-final-bundle/verified-run.tar.gz": "889902697d39af2424810ef01b7205aec22bd7173a1c38a0d1db40ca74f2d177",
+    "runs/lightmem-full32-final-bundle/verify.py": "f2b43d046bc3f9f5ddd1278a96bd9724af208a06f476d450e89ed58bda019027"
+  }
+}

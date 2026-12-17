@@ -1,0 +1,465 @@
+{
+  "status": "intermediate",
+  "recorded": "2026-12-13T00:40:45.119559+08:00",
+  "root": "/root/private_data/dynamic-associative-memory-scnet/runs/locomo-deepseek-96-20261212",
+  "cohort": {
+    "conv-26": {
+      "profile": 0,
+      "indices": [
+        1,
+        2,
+        3,
+        17,
+        19,
+        23,
+        26,
+        28,
+        30,
+        38,
+        42,
+        46,
+        50,
+        55,
+        58,
+        59,
+        60,
+        61,
+        63,
+        64,
+        67,
+        69,
+        75,
+        80,
+        82,
+        85,
+        97,
+        98,
+        118,
+        123,
+        146,
+        149
+      ],
+      "turns": 419
+    },
+    "conv-42": {
+      "profile": 3,
+      "indices": [
+        3,
+        4,
+        10,
+        11,
+        12,
+        14,
+        18,
+        24,
+        31,
+        36,
+        40,
+        45,
+        49,
+        52,
+        59,
+        60,
+        65,
+        67,
+        68,
+        73,
+        79,
+        83,
+        84,
+        87,
+        116,
+        135,
+        143,
+        154,
+        164,
+        165,
+        176,
+        184
+      ],
+      "turns": 629
+    },
+    "conv-49": {
+      "profile": 8,
+      "indices": [
+        2,
+        3,
+        9,
+        19,
+        21,
+        24,
+        27,
+        29,
+        31,
+        35,
+        37,
+        38,
+        41,
+        43,
+        46,
+        47,
+        49,
+        57,
+        60,
+        63,
+        65,
+        72,
+        75,
+        82,
+        100,
+        111,
+        118,
+        130,
+        133,
+        138,
+        149,
+        150
+      ],
+      "turns": 509
+    }
+  },
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "metrics": [
+    "Blind semantic binary accuracy, same DeepSeek Flash judge",
+    "LoCoMo eval_question_answering F1 x100. Fixed 96 original question IDs, equal weight."
+  ],
+  "ledger": {
+    "amem/conv-26/analysis": {
+      "calls": 419,
+      "completion": 33430,
+      "hits": 55424,
+      "length": 0,
+      "prompt": 147131,
+      "units": 22653548
+    },
+    "amem/conv-26/answer": {
+      "calls": 32,
+      "completion": 373,
+      "hits": 4608,
+      "length": 0,
+      "prompt": 719012,
+      "units": 71598816
+    },
+    "amem/conv-26/evolution": {
+      "calls": 419,
+      "completion": 569882,
+      "hits": 0,
+      "length": 0,
+      "prompt": 965406,
+      "units": 324493400
+    },
+    "amem/conv-26/query": {
+      "calls": 32,
+      "completion": 611,
+      "hits": 0,
+      "length": 0,
+      "prompt": 4551,
+      "units": 699500
+    },
+    "amem/conv-42/analysis": {
+      "calls": 629,
+      "completion": 47703,
+      "hits": 81792,
+      "length": 0,
+      "prompt": 217650,
+      "units": 32830584
+    },
+    "amem/conv-42/evolution": {
+      "calls": 492,
+      "completion": 515762,
+      "hits": 0,
+      "length": 0,
+      "prompt": 973043,
+      "units": 303609100
+    },
+    "amem/conv-49/analysis": {
+      "calls": 509,
+      "completion": 39107,
+      "hits": 67072,
+      "length": 0,
+      "prompt": 177136,
+      "units": 26783344
+    },
+    "amem/conv-49/evolution": {
+      "calls": 409,
+      "completion": 514399,
+      "hits": 0,
+      "length": 0,
+      "prompt": 895824,
+      "units": 295342000
+    },
+    "lightmem/conv-26/answer": {
+      "calls": 32,
+      "completion": 443,
+      "hits": 7168,
+      "length": 0,
+      "prompt": 84773,
+      "units": 7952036
+    },
+    "lightmem/conv-26/extract": {
+      "calls": 21,
+      "completion": 22691,
+      "hits": 20480,
+      "length": 0,
+      "prompt": 50266,
+      "units": 12095960
+    },
+    "lightmem/conv-26/update": {
+      "calls": 6,
+      "completion": 160,
+      "hits": 768,
+      "length": 0,
+      "prompt": 3785,
+      "units": 367236
+    },
+    "lightmem/conv-42/answer": {
+      "calls": 32,
+      "completion": 446,
+      "hits": 8192,
+      "length": 0,
+      "prompt": 84345,
+      "units": 7810084
+    },
+    "lightmem/conv-42/extract": {
+      "calls": 26,
+      "completion": 27367,
+      "hits": 33280,
+      "length": 0,
+      "prompt": 65150,
+      "units": 14200360
+    },
+    "lightmem/conv-42/update": {
+      "calls": 33,
+      "completion": 1007,
+      "hits": 14464,
+      "length": 0,
+      "prompt": 21210,
+      "units": 1106328
+    },
+    "lightmem/conv-49/answer": {
+      "calls": 32,
+      "completion": 345,
+      "hits": 8320,
+      "length": 0,
+      "prompt": 80899,
+      "units": 7412540
+    },
+    "lightmem/conv-49/extract": {
+      "calls": 24,
+      "completion": 25306,
+      "hits": 30720,
+      "length": 0,
+      "prompt": 57221,
+      "units": 12833940
+    },
+    "lightmem/conv-49/update": {
+      "calls": 17,
+      "completion": 585,
+      "hits": 6784,
+      "length": 0,
+      "prompt": 10879,
+      "units": 657068
+    },
+    "project/conv-26/answer": {
+      "calls": 32,
+      "completion": 743,
+      "hits": 0,
+      "length": 0,
+      "prompt": 70008,
+      "units": 7298000
+    },
+    "project/conv-26/linking": {
+      "calls": 418,
+      "completion": 43163,
+      "hits": 0,
+      "length": 0,
+      "prompt": 558764,
+      "units": 73141600
+    },
+    "project/conv-26/retained_notes": {
+      "calls": 105,
+      "completion": 25745,
+      "hits": 0,
+      "length": 0,
+      "prompt": 57668,
+      "units": 16064800
+    },
+    "project/conv-42/answer": {
+      "calls": 32,
+      "completion": 685,
+      "hits": 0,
+      "length": 0,
+      "prompt": 70103,
+      "units": 7284300
+    },
+    "project/conv-42/linking": {
+      "calls": 628,
+      "completion": 67928,
+      "hits": 0,
+      "length": 0,
+      "prompt": 766667,
+      "units": 103837900
+    },
+    "project/conv-42/retained_notes": {
+      "calls": 158,
+      "completion": 36345,
+      "hits": 0,
+      "length": 0,
+      "prompt": 83004,
+      "units": 22838400
+    },
+    "project/conv-49/answer": {
+      "calls": 32,
+      "completion": 971,
+      "hits": 0,
+      "length": 0,
+      "prompt": 70277,
+      "units": 7416100
+    },
+    "project/conv-49/linking": {
+      "calls": 508,
+      "completion": 47813,
+      "hits": 0,
+      "length": 0,
+      "prompt": 680268,
+      "units": 87152000
+    },
+    "project/conv-49/retained_notes": {
+      "calls": 128,
+      "completion": 29330,
+      "hits": 0,
+      "length": 0,
+      "prompt": 67536,
+      "units": 18485600
+    }
+  },
+  "calls": 5205,
+  "estimated_cny": 14.85964544,
+  "pending": 2,
+  "job_progress": {
+    "amem/conv-26/status.json": {
+      "elapsed": 2083.6923646256328,
+      "n": 32,
+      "native_failures": {
+        "evolve": 2
+      },
+      "parse_errors": 0,
+      "stage": "complete",
+      "time": "2026-12-13T00:40:30.193277+08:00",
+      "turns": 419,
+      "verification": "verification-1797091591060590834"
+    },
+    "amem/conv-42/status.json": {
+      "completed": 492,
+      "elapsed": 1977.204826015979,
+      "stage": "evolution",
+      "time": "2026-12-13T00:40:41.020194+08:00"
+    },
+    "amem/conv-49/status.json": {
+      "completed": 409,
+      "elapsed": 1980.0142052918673,
+      "stage": "evolution",
+      "time": "2026-12-13T00:40:42.868287+08:00"
+    },
+    "lightmem/conv-26/status.json": {
+      "elapsed": 95.27033424377441,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:10:47.927067+08:00"
+    },
+    "lightmem/conv-42/status.json": {
+      "elapsed": 12.659466814249754,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:15:20.929116+08:00"
+    },
+    "lightmem/conv-49/status.json": {
+      "elapsed": 104.50015334412456,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:17:05.439280+08:00"
+    },
+    "project/conv-26/status.json": {
+      "elapsed": 88.03474216908216,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:12:45.582228+08:00"
+    },
+    "project/conv-42/status.json": {
+      "elapsed": 99.63091578707099,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:14:25.222237+08:00"
+    },
+    "project/conv-49/status.json": {
+      "elapsed": 37.16951523721218,
+      "n": 32,
+      "stage": "complete",
+      "time": "2026-12-13T00:17:21.281631+08:00"
+    }
+  },
+  "committed": {
+    "protocol.json": "3f051af5214e8e64ba1c92d0d74594072deb47bd7f34189a41857159bb7b2c14",
+    "cohort.json": "418d6df868865734a8c7551375f8a3eb242a2c39d85778241ba860b861aa1759",
+    "judge/rubric.json": "ae1243d6cb7aaa0357025f5fec73ab7adffbd3c13f6bcdbf6cf5c61d5b91fbcb",
+    "ds_core.py": "87480b2d3e51a4574b7541a60600398648365cc534a39c3770d6aebdb723cb04",
+    "project.py": "ce8fe38444a9c6535a732e118f02351d7369bacb34cab8573100dab99f462b97",
+    "amem.py": "0f84b45726669d38912fa8376a2cfa43e310daafe8c1602d828f7a1ef7449789",
+    "lightmem.py": "0709d8eb4635e57a0b1fea94d2e4e3c7533d467cf022fe256894d9a8a1add9e0",
+    "judge.py": "ee986d6bd59760c8aee75a9c185c42f46971fcdd33ab4c2d7928770c077976f6",
+    "amem/conv-26/answers.json": "793c2dddd585e71bbdd58be1dcc081f23f80f9fb87b597cdf28e3cdf642a1464",
+    "lightmem/conv-26/answers.json": "eb3859553e9803cd509eda38749f3b89a2b1af259fa2f2746341f5f92f5c0765",
+    "lightmem/conv-42/answers.json": "c55cf87c3418f34a53e36fdefac5a8e573097c81469177f5b6f3429baf349189",
+    "lightmem/conv-49/answers.json": "12f5e0fc0f7fcf06790fa17c116c0fc5b2f15c9a67c953736a7bf34867acbba2",
+    "project/conv-26/answers.json": "2a760aeedf1809d6bdcda45bdb3a29fe1c2635547216050d6d7672e5f85ca354",
+    "project/conv-42/answers.json": "8de62a9874db060277fca5300c804e299c45b8cefc9770dead2457fcb8c9ac46",
+    "project/conv-49/answers.json": "6429046a8b9515cfbd7fe7d83ed668ef3d3bed44aea2959ccf6c3d1cfee9d6a5"
+  },
+  "exit_codes": {
+    "prepare": "0",
+    "lightmem-all": "1",
+    "project-all": "1",
+    "prepare-budget1": "0",
+    "lightmem-resume": "0",
+    "prepare-budget2": "0",
+    "prepare-budget3": "0",
+    "prepare-budget4": "0",
+    "prepare-budget5": "0",
+    "prepare-budget6": "0",
+    "segment": "0",
+    "project-resume": "0",
+    "amem-26": "0"
+  },
+  "network_errors": [
+    {
+      "phase": "lightmem/conv-42/update/f9e68cccd5aa569bc4c447485ec627008694732cee07074e301f2e2e5d44bbc6.json",
+      "error": {
+        "failures": [
+          {
+            "status": 522,
+            "time": "2026-12-13T00:12:36.208106+08:00"
+          }
+        ],
+        "request_sha256": "52baa5f403d1cf3c9748a1263cae6e7b82335a05051c88b2b79a6f5f3d794079"
+      },
+      "request_hash_matches": true
+    },
+    {
+      "phase": "project/conv-49/linking/475.json",
+      "error": {
+        "failures": [
+          {
+            "status": 522,
+            "time": "2026-12-13T00:15:31.269843+08:00"
+          }
+        ],
+        "request_sha256": "6b9463607a245585efbff1d49ff0d411a6844fb21db9660f57b5a8748580dda1"
+      },
+      "request_hash_matches": true
+    }
+  ],
+  "artifacts": {
+    "runs/locomo-deepseek-96-20261212/snapshots/locomo-deepseek-96-checkpoint-20261213-004045.json": "3701f207a9adb266bdd7119060fad666b17b88f51405baf94b56de86c9a9b4f9"
+  }
+}

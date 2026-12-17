@@ -1,0 +1,333 @@
+{
+  "recorded": "2026-12-13T02:12:45.453327+08:00",
+  "status": "stopped_by_request",
+  "protocol": {
+    "cohort": {
+      "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+      "cohorts": {
+        "conv-26": {
+          "run": "official_pilot_40",
+          "profile": 0,
+          "indices": [
+            1,
+            2,
+            3,
+            17,
+            19,
+            23,
+            26,
+            28,
+            30,
+            38,
+            42,
+            46,
+            50,
+            55,
+            58,
+            59,
+            60,
+            61,
+            63,
+            64,
+            67,
+            69,
+            75,
+            80,
+            82,
+            85,
+            97,
+            98,
+            118,
+            123,
+            146,
+            149,
+            152,
+            155,
+            160,
+            162,
+            172,
+            176,
+            186,
+            197
+          ]
+        },
+        "conv-42": {
+          "run": "official_replication_42",
+          "profile": 3,
+          "indices": [
+            3,
+            4,
+            10,
+            11,
+            12,
+            14,
+            18,
+            24,
+            31,
+            36,
+            40,
+            45,
+            49,
+            52,
+            59,
+            60,
+            65,
+            67,
+            68,
+            73,
+            79,
+            83,
+            84,
+            87,
+            116,
+            135,
+            143,
+            154,
+            164,
+            165,
+            176,
+            184,
+            212,
+            213,
+            216,
+            230,
+            234,
+            236,
+            239,
+            248
+          ]
+        },
+        "conv-49": {
+          "run": "official_replication_49",
+          "profile": 8,
+          "indices": [
+            2,
+            3,
+            9,
+            19,
+            21,
+            24,
+            27,
+            29,
+            31,
+            35,
+            37,
+            38,
+            41,
+            43,
+            46,
+            47,
+            49,
+            57,
+            60,
+            63,
+            65,
+            72,
+            75,
+            82,
+            100,
+            111,
+            118,
+            130,
+            133,
+            138,
+            149,
+            150,
+            159,
+            162,
+            169,
+            172,
+            178,
+            181,
+            184,
+            187
+          ]
+        }
+      },
+      "commit": "f9a173dec325d84fcc97e7828775c7b241c33466",
+      "files": {
+        "load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+        "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+        "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+        "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c"
+      },
+      "encoder": {
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "model_safetensors_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "device": "cpu"
+      }
+    },
+    "weights": [
+      "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    ],
+    "model": {
+      "model": "Qwen3.5-4B",
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16",
+      "attention": "eager",
+      "parameters_by_dtype": {
+        "torch.bfloat16": 723
+      },
+      "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+    },
+    "seed": 42,
+    "thinking": false,
+    "window": 32768,
+    "output": 4096,
+    "lightmem_writer": 16000,
+    "amem_k": 10,
+    "amem_refresh_index": false,
+    "legacy_c5_reference": false,
+    "lightmem_combined_k": 60,
+    "lightmem_categories": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lightmem_revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "primary": "Common 96 category 1-4 questions, A-MEM score_prediction F1. Additional A-MEM C5 separately.",
+    "transport": "local HF BF16, no cloud, eager attention, author prompts. Store EOS, retries, all tokens.",
+    "code": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89"
+  },
+  "dialogue_sizes": {
+    "conv-26": {
+      "source_turns": 419,
+      "writer_requests": 21,
+      "represented_turns": 419,
+      "segmentation_cumulative_seconds": 51.22013387084007
+    },
+    "conv-42": {
+      "source_turns": 629,
+      "writer_requests": 26,
+      "represented_turns": 629,
+      "segmentation_cumulative_seconds": 103.22492690384388
+    },
+    "conv-49": {
+      "source_turns": 509,
+      "writer_requests": 24,
+      "represented_turns": 509,
+      "segmentation_cumulative_seconds": 151.51998813450336
+    }
+  },
+  "logical_counts": {
+    "multi_hop": 24,
+    "temporal": 24,
+    "open_domain": 24,
+    "single_hop": 24,
+    "adversarial": 24
+  },
+  "source": "LoCoMo, original dialogue and question indices. Separate loaders. A-MEM score_prediction F1 x100.",
+  "scope": "Terminated on user request. Completed analysis and only committed evolution calls. Last interrupted generation excluded. No A-MEM answers or scores. Other artifacts unaffected.",
+  "billing": "Existing SCNet instance. No model API calls. No instance price available.",
+  "costs": {
+    "amem/analyze": {
+      "reused_rows": 1557,
+      "new_rows": 0,
+      "unique_requests": 1557,
+      "batches": 49,
+      "seconds": 2016.3818065524101,
+      "attempts": 1557,
+      "input_tokens": 445320,
+      "max_input_tokens": 347,
+      "output_tokens": 155689,
+      "max_output_tokens": 151,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 2,
+      "errors": [
+        {
+          "file": "0832.json",
+          "index": 27,
+          "error": "Invalid control character at: line 7 column 163 (char 238)"
+        },
+        {
+          "file": "0992.json",
+          "index": 1,
+          "error": "Invalid control character at: line 7 column 143 (char 231)"
+        }
+      ],
+      "unresolved_batch_logs": []
+    },
+    "amem/evolve": {
+      "reused_rows": 39,
+      "new_rows": 105,
+      "unique_requests": 144,
+      "batches": 48,
+      "seconds": 17948.73840533197,
+      "attempts": 144,
+      "input_tokens": 187434,
+      "max_input_tokens": 2487,
+      "output_tokens": 105228,
+      "max_output_tokens": 4096,
+      "length_stops": 5,
+      "constrained": 144,
+      "rejected": 0,
+      "non_eos": 5,
+      "errors": [],
+      "unresolved_batch_logs": []
+    }
+  },
+  "exit_codes": {
+    "lightmem": 1,
+    "selfjudge": 0,
+    "light_replay": 0,
+    "amem": 143
+  },
+  "policy": "First model output including malformed and length-limited text. The rejected field counts initial transport flags only. No filtering based on scores or response validity.",
+  "amem/progress": {
+    "time": "2026-12-13T02:08:27.089552+08:00",
+    "elapsed": 15408.828838083893,
+    "step": 48,
+    "counts": {
+      "writes": 144,
+      "evolved": 135,
+      "strengthen": 132,
+      "update_neighbor": 50,
+      "neighbor_length_mismatch": 27
+    },
+    "failures": {
+      "evolve": 6,
+      "invalid_link": 1
+    },
+    "notes": {
+      "conv-26": 48,
+      "conv-42": 48,
+      "conv-49": 48
+    }
+  },
+  "progress": {
+    "time": "2026-12-13T02:08:27.089552+08:00",
+    "elapsed": 15408.828838083893,
+    "step": 48,
+    "counts": {
+      "writes": 144,
+      "evolved": 135,
+      "strengthen": 132,
+      "update_neighbor": 50,
+      "neighbor_length_mismatch": 27
+    },
+    "failures": {
+      "evolve": 6,
+      "invalid_link": 1
+    },
+    "notes": {
+      "conv-26": 48,
+      "conv-42": 48,
+      "conv-49": 48
+    }
+  },
+  "exit_code": 143,
+  "stop_time": "2026-12-13T02:12:03+08:00",
+  "remote_path": "/root/private_data/dynamic-associative-memory-scnet/runs/locomo-4b-official-20261212/first",
+  "confirmed_stopped": true,
+  "score_present": false,
+  "committed_receipts_sha256": "3844cc111075115d27038590a2ac1ecb1aad509e4bb6e8383da80a38b4c6a085",
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/amem/stopped-20261213.json": "ff720a795b89dd21d5417cda3dc55d7d61c51225793d288e3097288947da4f82",
+    "runs/locomo-4b-official-20261212/first/stopped-receipts-20261213.tar.gz": "60feaf4cab8e54e0b5ae201e54be705677b17c94f72c0e0e15cf4418cf7ebd36"
+  },
+  "prior_retry_costs_note": "Aggregate covers only the requested first-pass data. An interrupted batch is not priced. Earlier trial transports are tracked independently."
+}

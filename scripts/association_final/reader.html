@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:">
+<title>AgentOS 研究记录｜动态关联的效果与边界</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}
+:root{--fg:#172f2b;--green:#07664f;--muted:#536762;--line:#d4dfd9;--blue:#365983;--light:#f2f6f2}
+body{font:16px/1.82 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--fg);margin:0;background:#fcfdf9;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--line);padding:18px 0}header div,.page{width:min(1400px,93%);margin:auto}
+header div,header span,.tools,.controls{display:flex;align-items:center;gap:18px}header div{justify-content:space-between}
+header b{font-size:21px;font-weight:750;letter-spacing:-.45px}
+header span,aside a,.tools,.controls,footer{font-size:14px}
+header span{color:var(--muted)}.tools a{margin:0}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.page{display:grid;grid-template-columns:196px minmax(0,1fr);gap:clamp(25px,4vw,68px);align-items:start;max-width:1370px}
+aside{position:sticky;top:20px;padding:42px 0 20px}aside a{display:block;padding:7px 10px;border-left:2px solid var(--line);color:var(--muted)}aside a span{font:13px Consolas,monospace;margin-right:12px}
+aside a.chosen{border-color:var(--green);color:var(--green);background:#edf5ef;font-weight:650}
+aside a:last-child{margin-top:18px}aside b{margin-bottom:10px;display:block;font-size:13px}
+main{min-width:0;padding:48px 0 25px}h1,h2,h3{line-height:1.36;margin:0 0 18px}
+h1{font-size:clamp(28px,2.55vw,41px);letter-spacing:-1.2px}h2{font-size:clamp(23px,2vw,31px);padding-top:30px;border-top:1px solid var(--line);margin-top:45px}
+h2 span{color:var(--green);font:600 .78em Consolas,monospace;margin-right:7px}
+h3{margin-top:28px;font-size:21px}p{margin:16px 0}main>p:first-of-type{font-size:18px;color:#274942;margin:20px 0 26px}
+b,strong{font-weight:650}strong{color:var(--green)}img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
+.horizontal{overflow:auto;border:1px solid var(--line);border-radius:8px;margin:18px 0}
+table{font-size:14.5px;line-height:1.6;text-align:left;width:100%;border-collapse:collapse;background:white;min-width:630px}
+th,td{padding:11px 14px;vertical-align:top}th{background:#e6f0eb;color:#224f40;white-space:nowrap;font-weight:650}
+td{border-top:1px solid #e6ebe6}tr:hover td{background:#f4f8f5}
+tbody tr:first-child td{border:0}td:first-child{font-weight:600}tbody td[style*=right]{white-space:nowrap}
+ul{padding-left:24px}li{margin:12px 0}li::marker{color:var(--green)}p a,li a{font-size:14px;border-bottom:1px solid #bfdbcc}
+.controls{flex-wrap:wrap;gap:10px}input,select{font:inherit;color:var(--fg);padding:9px 11px;border-radius:6px;border:1px solid #c9d6cd;background:white;max-width:100%}input{min-width:200px;flex:1}
+#qty{color:var(--muted);font-family:Consolas,monospace}.records td:first-child{font:14px/1.6 Consolas,monospace;color:var(--muted)}
+.records td:nth-child(2){white-space:nowrap}.records td:nth-child(3){width:31%}.records tr[data-level="不报分"] td:nth-child(2){color:#9b4c22}
+.records tr[data-level="主线"] td:nth-child(2){color:var(--green);font-weight:bold}
+footer{color:var(--muted);margin-top:32px;padding:20px 0;border-top:1px solid var(--line)}
+@media(max-width:990px){.page{display:block}aside{position:static;display:flex;overflow:auto;gap:8px;padding:16px 0 7px}
+aside b,aside a span{display:none}aside a{flex-shrink:0;padding:5px 10px;border:0}aside a:last-child{margin:0}main{padding-top:19px}
+header span{font-size:0;gap:0}.tools{gap:9px;font-size:13px}body{font-size:15px}th,td{padding:9px 11px}h2{padding-top:23px;margin-top:30px}}
+@media(max-width:600px){.tools a:first-child{display:none}h1{font-size:27px}h2{font-size:21px}main>p:first-of-type{font-size:16px}.horizontal{margin:15px 0}.page{width:92%}p a{display:inline-block}.records td:nth-child(3){width:29%}}
+@media print{header,aside,.controls,footer,.records,#s09,#s09+p{display:none}.page{display:block;width:100%}main{padding:0}
+body{font:10pt/1.5 "Microsoft YaHei",sans-serif;background:white}h1{font-size:20pt}h2{font-size:16pt;break-after:avoid;padding-top:10px;margin-top:17px}img,table,.horizontal{break-inside:avoid}img{width:88%;margin:auto}table{font-size:9pt;min-width:0}td,th{padding:5px}p{margin:10px 0}a{color:inherit}}
+</style></head>
+<body>
+<header><div><span><b>AgentOS</b>动态关联记忆研究</span><nav class="tools"><a href="validated.csv">成绩表</a><a href="costs.csv">用量表</a><a href="catalog.csv">审查清单</a></nav></div></header>
+<div class="page">
+<aside><b>实验总览</b>
+<a href="#s01"><span>01</span>共同使用次数</a><a href="#s02"><span>02</span>习惯切换</a><a href="#s03"><span>03</span>真实项目</a>
+<a href="#s04"><span>04</span>任务接续</a><a href="#s05"><span>05</span>LightMem</a><a href="#s06"><span>06</span>公开基准</a>
+<a href="#s07"><span>07</span>改进过程</a><a href="#s08"><span>08</span>数据与复核</a><a href="#s09"><span>09</span>逐项查记录</a></aside>
+<main><!--STUDY-->
+<h2 id="s09"><span>09</span> 逐项查记录</h2>
+<p>主线和对照用于解释实际效果，专题补充工程细节。诊断和存档供追溯。标为“不报分”的项目只记录原因，不采用相应的成绩。</p>
+<div class="controls"><select id="level" aria-label="用途"><option value="">所有用途</option><!--OPTIONS--></select>
+<input id="search" type="search" placeholder="按名称、原因或记录编号查找" aria-label="检索记录"><span id="qty"></span></div>
+<div class="horizontal records"><table><thead><tr><th>编号</th><th>用途</th><th>记录</th><th>使用说明</th></tr></thead><tbody id="body"><!--RECORDS--></tbody></table></div>
+<footer>OS人能飞　/　2026 年 12 月 17 日　/　本机离线复核　　<a href="#">返回顶部 ↑</a></footer>
+</main></div>
+<script>
+const rows=[...document.querySelectorAll("#body tr")],s=document.getElementById("search"),lev=document.getElementById("level");
+function filter(){
+ let count=0;
+ for(const row of rows){row.hidden=!!((lev.value&&lev.value!==row.dataset.level)||!row.textContent.toLowerCase().includes(s.value.trim().toLowerCase()));if(!row.hidden)count++;}
+ document.getElementById("qty").textContent=count+" / "+rows.length;
+}
+s.addEventListener("input",filter);lev.addEventListener("change",filter);filter();
+const sections=[...document.querySelectorAll("main h2")],links=[...document.querySelectorAll("aside a")];
+function position(){
+ const last=sections.filter(item=>item.getBoundingClientRect().top<innerHeight*.27).pop()||sections[0];
+ for(const link of links)link.classList.toggle("chosen",link.hash==="#"+last.id);
+}
+window.addEventListener("scroll",position,{passive:true});position();
+</script>
+</body></html>

@@ -1,0 +1,538 @@
+{
+  "recorded": "2026-12-12T21:56:24.198391+08:00",
+  "status": "in_progress",
+  "protocol": {
+    "cohort": {
+      "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+      "cohorts": {
+        "conv-26": {
+          "run": "official_pilot_40",
+          "profile": 0,
+          "indices": [
+            1,
+            2,
+            3,
+            17,
+            19,
+            23,
+            26,
+            28,
+            30,
+            38,
+            42,
+            46,
+            50,
+            55,
+            58,
+            59,
+            60,
+            61,
+            63,
+            64,
+            67,
+            69,
+            75,
+            80,
+            82,
+            85,
+            97,
+            98,
+            118,
+            123,
+            146,
+            149,
+            152,
+            155,
+            160,
+            162,
+            172,
+            176,
+            186,
+            197
+          ]
+        },
+        "conv-42": {
+          "run": "official_replication_42",
+          "profile": 3,
+          "indices": [
+            3,
+            4,
+            10,
+            11,
+            12,
+            14,
+            18,
+            24,
+            31,
+            36,
+            40,
+            45,
+            49,
+            52,
+            59,
+            60,
+            65,
+            67,
+            68,
+            73,
+            79,
+            83,
+            84,
+            87,
+            116,
+            135,
+            143,
+            154,
+            164,
+            165,
+            176,
+            184,
+            212,
+            213,
+            216,
+            230,
+            234,
+            236,
+            239,
+            248
+          ]
+        },
+        "conv-49": {
+          "run": "official_replication_49",
+          "profile": 8,
+          "indices": [
+            2,
+            3,
+            9,
+            19,
+            21,
+            24,
+            27,
+            29,
+            31,
+            35,
+            37,
+            38,
+            41,
+            43,
+            46,
+            47,
+            49,
+            57,
+            60,
+            63,
+            65,
+            72,
+            75,
+            82,
+            100,
+            111,
+            118,
+            130,
+            133,
+            138,
+            149,
+            150,
+            159,
+            162,
+            169,
+            172,
+            178,
+            181,
+            184,
+            187
+          ]
+        }
+      },
+      "commit": "f9a173dec325d84fcc97e7828775c7b241c33466",
+      "files": {
+        "load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+        "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+        "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+        "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c"
+      },
+      "encoder": {
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "model_safetensors_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "device": "cpu"
+      }
+    },
+    "weights": [
+      "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    ],
+    "model": {
+      "model": "Qwen3.5-4B",
+      "device": "cuda:0",
+      "dtype": "torch.bfloat16",
+      "attention": "eager",
+      "parameters_by_dtype": {
+        "torch.bfloat16": 723
+      },
+      "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+    },
+    "seed": 42,
+    "thinking": false,
+    "window": 32768,
+    "output": 4096,
+    "lightmem_writer": 16000,
+    "amem_k": 10,
+    "amem_refresh_index": false,
+    "legacy_c5_reference": false,
+    "lightmem_combined_k": 60,
+    "lightmem_categories": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lightmem_revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "primary": "Common 96 category 1-4 questions, A-MEM score_prediction F1. Additional A-MEM C5 separately.",
+    "transport": "local HF BF16, no cloud, eager attention, author prompts. Store EOS, retries, all tokens.",
+    "code": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89"
+  },
+  "dialogue_sizes": {
+    "conv-26": {
+      "source_turns": 419,
+      "writer_requests": 21,
+      "represented_turns": 419,
+      "segmentation_cumulative_seconds": 51.22013387084007
+    },
+    "conv-42": {
+      "source_turns": 629,
+      "writer_requests": 26,
+      "represented_turns": 629,
+      "segmentation_cumulative_seconds": 103.22492690384388
+    },
+    "conv-49": {
+      "source_turns": 509,
+      "writer_requests": 24,
+      "represented_turns": 509,
+      "segmentation_cumulative_seconds": 151.51998813450336
+    }
+  },
+  "logical_counts": {
+    "multi_hop": 24,
+    "temporal": 24,
+    "open_domain": 24,
+    "single_hop": 24,
+    "adversarial": 24
+  },
+  "source": "LoCoMo, original dialogue and question indices. Separate loaders. A-MEM score_prediction F1 x100.",
+  "scope": "Local BF16 adaptation of author implementations on a fixed 3-dialogue subset. LightMem combined top 60 skips adversarial items. No paper-wide or cross-model claim.",
+  "billing": "Existing SCNet instance. No model API calls. No instance price available.",
+  "costs": {
+    "amem/analyze": {
+      "reused_rows": 1557,
+      "new_rows": 0,
+      "unique_requests": 1557,
+      "batches": 49,
+      "seconds": 2016.3818065524101,
+      "attempts": 1557,
+      "input_tokens": 445320,
+      "max_input_tokens": 347,
+      "output_tokens": 155689,
+      "max_output_tokens": 151,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 2,
+      "errors": [
+        {
+          "file": "0832.json",
+          "index": 27,
+          "error": "Invalid control character at: line 7 column 163 (char 238)"
+        },
+        {
+          "file": "0992.json",
+          "index": 1,
+          "error": "Invalid control character at: line 7 column 143 (char 231)"
+        }
+      ],
+      "unresolved_batch_logs": []
+    },
+    "amem/evolve": {
+      "reused_rows": 39,
+      "new_rows": 0,
+      "unique_requests": 39,
+      "batches": 13,
+      "seconds": 2718.1856322549284,
+      "attempts": 39,
+      "input_tokens": 39924,
+      "max_input_tokens": 1365,
+      "output_tokens": 17445,
+      "max_output_tokens": 1821,
+      "length_stops": 0,
+      "constrained": 39,
+      "rejected": 0,
+      "errors": [],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/answer": {
+      "reused_rows": 10,
+      "new_rows": 22,
+      "unique_requests": 32,
+      "batches": 8,
+      "seconds": 44.535954751074314,
+      "attempts": 32,
+      "input_tokens": 83180,
+      "max_input_tokens": 2811,
+      "output_tokens": 356,
+      "max_output_tokens": 34,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 0,
+      "errors": [],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/conv-26-extract": {
+      "reused_rows": 21,
+      "new_rows": 0,
+      "unique_requests": 21,
+      "batches": 3,
+      "seconds": 1102.939584042877,
+      "attempts": 21,
+      "input_tokens": 56840,
+      "max_input_tokens": 3170,
+      "output_tokens": 27391,
+      "max_output_tokens": 1884,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 1,
+      "errors": [
+        {
+          "file": "0010.json",
+          "index": 8,
+          "error": "Extra data: line 4 column 2 (char 102)"
+        }
+      ],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/conv-42-extract": {
+      "reused_rows": 26,
+      "new_rows": 0,
+      "unique_requests": 26,
+      "batches": 3,
+      "seconds": 1286.9424363449216,
+      "attempts": 26,
+      "input_tokens": 74689,
+      "max_input_tokens": 3533,
+      "output_tokens": 33855,
+      "max_output_tokens": 2250,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 3,
+      "errors": [
+        {
+          "file": "0000.json",
+          "index": 3,
+          "error": "Extra data: line 4 column 2 (char 118)"
+        },
+        {
+          "file": "0000.json",
+          "index": 9,
+          "error": "Schema mismatch"
+        },
+        {
+          "file": "0020.json",
+          "index": 0,
+          "error": "Extra data: line 4 column 2 (char 95)"
+        }
+      ],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/conv-42-update": {
+      "reused_rows": 0,
+      "new_rows": 4,
+      "unique_requests": 4,
+      "batches": 1,
+      "seconds": 13.44422896951437,
+      "attempts": 4,
+      "input_tokens": 2720,
+      "max_input_tokens": 686,
+      "output_tokens": 165,
+      "max_output_tokens": 48,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 0,
+      "errors": [],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/conv-49-extract": {
+      "reused_rows": 24,
+      "new_rows": 0,
+      "unique_requests": 24,
+      "batches": 3,
+      "seconds": 1412.8126016147435,
+      "attempts": 24,
+      "input_tokens": 65253,
+      "max_input_tokens": 3232,
+      "output_tokens": 29239,
+      "max_output_tokens": 2708,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 0,
+      "errors": [],
+      "unresolved_batch_logs": []
+    },
+    "lightmem/conv-49-update": {
+      "reused_rows": 0,
+      "new_rows": 2,
+      "unique_requests": 2,
+      "batches": 1,
+      "seconds": 5.123365666717291,
+      "attempts": 2,
+      "input_tokens": 1375,
+      "max_input_tokens": 694,
+      "output_tokens": 42,
+      "max_output_tokens": 30,
+      "length_stops": 0,
+      "constrained": 0,
+      "rejected": 0,
+      "errors": [],
+      "unresolved_batch_logs": []
+    }
+  },
+  "tables": {},
+  "exit_codes": {
+    "lightmem": 1
+  },
+  "policy": "First model output including malformed and length-limited text. The rejected field counts initial transport flags only. No filtering based on scores or response validity.",
+  "adapter": {
+    "locomo4_amem.initial.py": "2255c208a3cebdfa7a39e9057cb372cf7b07487bfdaeff1a26fd889a560a0b87",
+    "locomo4_light_resume.py": "d09b98f3a587d6fbb1eab28e54e4536bfb81673062317addbd9eda7363509538",
+    "locomo4.py": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89",
+    "locomo4_light.py": "74bd2b3d76d082fefd58807975412c143ad5998c7ec7b0de76531470b716569d",
+    "locomo4_light_run.py": "593f5c70e1d5225aa2bdc938feecbccffb12c29c9046832dca19a3e3767d378c",
+    "locomo4_amem.py": "e8e2077af7c0d81b88a7d7fce9ce8f2905fc5d2ab7531c26426c1ecd5c439dfe",
+    "locomo4_report.py": "9dfe7bf9a71c32cf2f34e60310248b4c04c8054f8e7f7a52f698bd98cdb9ff39",
+    "locomo4_recover.py": "fb0e9a42145bc60382e98f0feaa2fc2ef0cb3b6672a5146972f76c541d669f13",
+    "locomo4_light_run.initial.py": "768bf013f71f9b7d78780f98b555a2c6edac67d12dc666cd3404fec52ea3e3be",
+    "locomo4_amem.guarded.py": "d76b9c0f220f2ebb7f379a37da86c39735f0f30ca986c9b95db170804b7413f0",
+    "locomo4_light_run.retry.py": "593f5c70e1d5225aa2bdc938feecbccffb12c29c9046832dca19a3e3767d378c",
+    "locomo4_first.py": "35fda27739ba06e35e2ddea8192a2357d026bccbbfe0704b2338f928ba5d83f8",
+    "locomo4_report.initial.py": "2cc8b9d17e669e70d01f3828926d9419622558af3a3208e5a2dd55d6599386ee"
+  },
+  "lightmem/settings": {
+    "start": "2026-12-12T19:22:23.822896+08:00",
+    "commit": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "compressor": "22b9ecde52fec5c97e8c54a293be768727df95a81c6c8dccb03f262a50c58324",
+    "embedder": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "source": {
+      "search_locomo.py": "ffaa9e8d6e18d7e37b24fd63b1fc686f93d406270a77c3f02df3cd02356cc313",
+      "add_locomo.py": "76703a098cad8dbac04916e8acadc3dc9c27de8510cb848a350732670f90b0d7",
+      "llm_judge.py": "753889df01f381980b1d96a4aab480b5ff8b0919e0e0ac7092bbf828bdfe1dc6",
+      "prompts.py": "b4f1dd70d05db9adc16bc5199e827f7668f56ad91ef4d0a7a683b5d01c8d9f06",
+      "retrievers.py": "c0b4b7db7cde82f85ac1011f1f1c1269d9d89dcb4d2da7cd4e28716cbee9462d"
+    },
+    "transport": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218",
+    "mode": "flat",
+    "summary": false,
+    "offline_threshold": 0.9,
+    "combined_topk": 60,
+    "source_filter": "Author loader and native per-turn add_memory. Last turn flush only.",
+    "extraction": "Collect independent requests, replay validated full outputs with original conversion metadata."
+  },
+  "update_logical_usage": {
+    "conv-26-updates": {
+      "count": 17,
+      "input_tokens": 11529,
+      "output_tokens": 550,
+      "length_stops": 0
+    },
+    "conv-42-updates": {
+      "count": 40,
+      "input_tokens": 27065,
+      "output_tokens": 1180,
+      "length_stops": 0
+    },
+    "conv-49-updates": {
+      "count": 32,
+      "input_tokens": 21386,
+      "output_tokens": 974,
+      "length_stops": 0
+    }
+  },
+  "amem/progress": {
+    "time": "2026-12-12T21:51:46.108591+08:00",
+    "elapsed": 7.847875881940126,
+    "step": 13,
+    "counts": {
+      "writes": 39,
+      "evolved": 36,
+      "strengthen": 36,
+      "update_neighbor": 4,
+      "neighbor_length_mismatch": 1
+    },
+    "failures": {},
+    "notes": {
+      "conv-26": 13,
+      "conv-42": 13,
+      "conv-49": 13
+    }
+  },
+  "lightmem/build": [
+    {
+      "ns": "conv-26",
+      "turns": 419,
+      "directory": "index-1797083423704953851",
+      "empty_segments": [
+        18
+      ],
+      "requests": 21,
+      "pre": 650,
+      "post": 650,
+      "update_requests": 17,
+      "reused_updates": 17,
+      "new_updates": 0,
+      "cumulative_seconds": 66.3163976892829
+    },
+    {
+      "ns": "conv-42",
+      "turns": 629,
+      "directory": "index-1797083423704953851",
+      "empty_segments": [
+        3,
+        9,
+        20
+      ],
+      "requests": 26,
+      "pre": 808,
+      "post": 805,
+      "update_requests": 40,
+      "reused_updates": 36,
+      "new_updates": 4,
+      "cumulative_seconds": 150.3420089893043
+    },
+    {
+      "ns": "conv-49",
+      "turns": 509,
+      "directory": "index-1797083423704953851",
+      "empty_segments": [],
+      "requests": 24,
+      "pre": 777,
+      "post": 776,
+      "update_requests": 32,
+      "reused_updates": 30,
+      "new_updates": 2,
+      "cumulative_seconds": 221.4079815261066
+    }
+  ],
+  "source_directory": "/root/private_data/dynamic-associative-memory-scnet/runs/locomo-4b-official-20261212/first",
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first-interim.tar.gz": "ae4e3736adfcbf9cf09146be686c98e103e1911a1f70fadcab00700867d246df",
+    "runs/locomo-4b-official-20261212/first/state2.json": "860c1495cf4e27a9acbf383932764a2cda23f62f887dccac30a53396103fddf8",
+    "runs/locomo-4b-official-20261212/cohort.json": "418d6df868865734a8c7551375f8a3eb242a2c39d85778241ba860b861aa1759",
+    "runs/locomo-4b-official-20261212/protocol.json": "ddbd6b2135ddcf80c36edc32d2d2d0b69a756d627ac4096c31e66014d6924bb0",
+    "scripts/locomo4.py": "064e294c199367dc3bd0918afeb1dce0a5e8a3521321c6edd3f398afdbfe1a89",
+    "scripts/locomo4_amem.py": "e8e2077af7c0d81b88a7d7fce9ce8f2905fc5d2ab7531c26426c1ecd5c439dfe",
+    "scripts/locomo4_first.py": "35fda27739ba06e35e2ddea8192a2357d026bccbbfe0704b2338f928ba5d83f8",
+    "scripts/locomo4_light.py": "74bd2b3d76d082fefd58807975412c143ad5998c7ec7b0de76531470b716569d",
+    "scripts/locomo4_light_resume.py": "d09b98f3a587d6fbb1eab28e54e4536bfb81673062317addbd9eda7363509538",
+    "scripts/locomo4_light_run.py": "593f5c70e1d5225aa2bdc938feecbccffb12c29c9046832dca19a3e3767d378c",
+    "scripts/locomo4_recover.py": "fb0e9a42145bc60382e98f0feaa2fc2ef0cb3b6672a5146972f76c541d669f13",
+    "scripts/locomo4_report.py": "9dfe7bf9a71c32cf2f34e60310248b4c04c8054f8e7f7a52f698bd98cdb9ff39"
+  },
+  "notes": "First-only snapshot. No completed QA table. Previous retry-enabled branch excluded. Four LightMem extractions produced no accepted facts under native parser. New post-update counts 650,805,776. Old branch 670,864,776. 54/96 system prompts changed, including the time question. No answer-based selection. First replay preflight could not find its cohort file. Staged identical SHA-256 cohort before replay. No model completions in failed preflight.",
+  "schema_adaptation": "BF16 local transport. Analysis and extraction initial generations free-form with upstream requests, not guaranteed schema enforcement. Evolution, query and answer for A-MEM schema constrained. The first 39 evolution calls reused initial replies with a repetition guard that did not fire. First-only path does not apply this guard."
+}

@@ -1,0 +1,159 @@
+{
+  "status": "complete synthetic development smoke test, not independent evidence",
+  "recorded": "2026-12-14T20:33:50.926491+08:00",
+  "seconds": 0.04245759999867005,
+  "metrics": {
+    "ask": {
+      "n": 104,
+      "exact": 24,
+      "wrong_proposals": 0,
+      "unnecessary_questions": 80,
+      "paired_both": 0,
+      "by_type": {
+        "after_fix": 0,
+        "already_running": 0,
+        "change_view": 0,
+        "diagnose": 0,
+        "explicit_priority": 8,
+        "new_override": 0,
+        "no_cue": 8,
+        "paired_history": 0,
+        "persistent_vs_once": 0,
+        "scope": 0,
+        "temporary_distraction": 0,
+        "tie": 8,
+        "unresolved_failure": 0
+      }
+    },
+    "last": {
+      "n": 104,
+      "exact": 48,
+      "wrong_proposals": 52,
+      "unnecessary_questions": 4,
+      "paired_both": 0,
+      "by_type": {
+        "after_fix": 4,
+        "already_running": 4,
+        "change_view": 4,
+        "diagnose": 4,
+        "explicit_priority": 8,
+        "new_override": 4,
+        "no_cue": 0,
+        "paired_history": 4,
+        "persistent_vs_once": 4,
+        "scope": 4,
+        "temporary_distraction": 4,
+        "tie": 0,
+        "unresolved_failure": 4
+      }
+    },
+    "frequency": {
+      "n": 104,
+      "exact": 24,
+      "wrong_proposals": 0,
+      "unnecessary_questions": 80,
+      "paired_both": 0,
+      "by_type": {
+        "after_fix": 0,
+        "already_running": 0,
+        "change_view": 0,
+        "diagnose": 0,
+        "explicit_priority": 8,
+        "new_override": 0,
+        "no_cue": 8,
+        "paired_history": 0,
+        "persistent_vs_once": 0,
+        "scope": 0,
+        "temporary_distraction": 0,
+        "tie": 8,
+        "unresolved_failure": 0
+      }
+    },
+    "last_in_view": {
+      "n": 104,
+      "exact": 96,
+      "wrong_proposals": 8,
+      "unnecessary_questions": 0,
+      "paired_both": 4,
+      "by_type": {
+        "after_fix": 8,
+        "already_running": 8,
+        "change_view": 8,
+        "diagnose": 8,
+        "explicit_priority": 8,
+        "new_override": 8,
+        "no_cue": 8,
+        "paired_history": 8,
+        "persistent_vs_once": 8,
+        "scope": 8,
+        "temporary_distraction": 8,
+        "tie": 0,
+        "unresolved_failure": 8
+      }
+    },
+    "permuted": {
+      "n": 104,
+      "exact": 104,
+      "wrong_proposals": 0,
+      "unnecessary_questions": 0,
+      "paired_both": 4,
+      "by_type": {
+        "after_fix": 8,
+        "already_running": 8,
+        "change_view": 8,
+        "diagnose": 8,
+        "explicit_priority": 8,
+        "new_override": 8,
+        "no_cue": 8,
+        "paired_history": 8,
+        "persistent_vs_once": 8,
+        "scope": 8,
+        "temporary_distraction": 8,
+        "tie": 8,
+        "unresolved_failure": 8
+      }
+    },
+    "association": {
+      "n": 104,
+      "exact": 104,
+      "wrong_proposals": 0,
+      "unnecessary_questions": 0,
+      "paired_both": 4,
+      "by_type": {
+        "after_fix": 8,
+        "already_running": 8,
+        "change_view": 8,
+        "diagnose": 8,
+        "explicit_priority": 8,
+        "new_override": 8,
+        "no_cue": 8,
+        "paired_history": 8,
+        "persistent_vs_once": 8,
+        "scope": 8,
+        "temporary_distraction": 8,
+        "tie": 8,
+        "unresolved_failure": 8
+      }
+    }
+  },
+  "design": "Four handwritten project templates. Two counterfactual worlds and 13 variants each. Each template is one cluster. Same state reducer for all six task selection policies. No model inference. Typed intent, workspace, scope, task receipts, one-off and durable updates are provided by the harness. A trusted UI artifact is a potential seed for the association index.",
+  "scoring": "Exact structured action match, including target task, parameters, run ID or clarification options when applicable. A wrong proposal would run the wrong action if executed. No execution.",
+  "limitations": "Generated from a known rule. Do not infer real user intent accuracy or generalization. No free-text extraction or actual tool success tested. The known rule makes last_in_view a strong control; benchmark needs independent user decisions and naturally ambiguous cases.",
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "model": null,
+  "api_cny": 0,
+  "build_calls": 0,
+  "code": {
+    "scripts/task_resume_dev.py": "ca3c85eb7560ad93c2c9e581266ab28168771f8e7bf5ab98ab46a017366e78ad",
+    "associative_memory/task_resume.py": "007742f25537198f2d5510d4288a38809859d53d995b7388efedaae3ca2ad822",
+    "associative_memory/contextual_usage.py": "ad224683b00d128e80ae520d173edc5dc75efae6a9431ce5111ab4bada3a14aa"
+  },
+  "artifacts": {
+    "data/task_resume/projects.json": "b0eec3eda52f6b401c33ecfee82813a3aca4a42eb4df6bcd05d050e7d5c53e34",
+    "data/task_resume/events.json": "4dff6f495b3b87fa5c9cc2a2510b9bbb0378c70a5d79fe32f8dcbbc079ed5c6f",
+    "data/task_resume/expected.json": "b6667140fa3aad2b47f14b8845dc399789370d8940d1795ca5061bfbf56d068f",
+    "runs/task-resume-dev-20261214/proposals.json": "1a29d56750cbb66687691fa0a701e84c92990d289736dd106585251de3943229",
+    "runs/task-resume-dev-20261214/scored.json": "1080f2a1934be0c9561bbffb09bbf484727677d1911b96170bf4b2235dd88771"
+  }
+}

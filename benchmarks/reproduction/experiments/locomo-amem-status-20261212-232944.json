@@ -1,0 +1,95 @@
+{
+  "status": "intermediate",
+  "observed": "2026-12-12T23:29:44.489849+08:00",
+  "remote_dir": "/root/private_data/dynamic-associative-memory-scnet/runs/locomo-4b-official-20261212/first",
+  "pid": 10947,
+  "worker_present": true,
+  "amem_exit": null,
+  "amem_scores": false,
+  "lightmem_exit": "0",
+  "progress": {
+    "time": "2026-12-12T23:23:52.703026+08:00",
+    "elapsed": 5534.442333709449,
+    "step": 27,
+    "counts": {
+      "writes": 81,
+      "evolved": 75,
+      "strengthen": 75,
+      "update_neighbor": 15,
+      "neighbor_length_mismatch": 7
+    },
+    "failures": {
+      "evolve": 3
+    },
+    "notes": {
+      "conv-26": 27,
+      "conv-42": 27,
+      "conv-49": 27
+    }
+  },
+  "progress_sha256": "add705713bb2247b94c91165f89768d1858fbc00e4d18f4007c0a4603bcfbf1b",
+  "turns": {
+    "conv-26": 419,
+    "conv-42": 629,
+    "conv-49": 509
+  },
+  "expected_batches": 629,
+  "expected_qa": 120,
+  "policy_sha256": "6bbaaec75e6b9f80ec5d45925f97b1754bb76ad60719846d013240f8ae50b894",
+  "phases": {
+    "analyze": {
+      "rows": 1557,
+      "reused": 1557,
+      "input_tokens": 445320,
+      "output_tokens": 155689,
+      "length": 0,
+      "seconds": 2016.3818065524101
+    },
+    "evolve": {
+      "rows": 81,
+      "reused": 39,
+      "input_tokens": 95992,
+      "output_tokens": 48988,
+      "length": 2,
+      "seconds": 8176.840359777212
+    },
+    "query": {
+      "rows": 0,
+      "reused": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "length": 0,
+      "seconds": 0
+    },
+    "answer": {
+      "rows": 0,
+      "reused": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "length": 0,
+      "seconds": 0
+    }
+  },
+  "eta": {
+    "all": {
+      "n": 27,
+      "mean_batch_seconds": 302.84593925100785,
+      "remaining_hours": 50.642570952529645
+    },
+    "latest_six": {
+      "n": 6,
+      "mean_batch_seconds": 259.51957347678643,
+      "remaining_hours": 43.39743978695151
+    },
+    "fresh": {
+      "n": 14,
+      "mean_batch_seconds": 389.9039091087346,
+      "remaining_hours": 65.20059813429395
+    }
+  },
+  "artifacts": {
+    "runs/locomo-4b-official-20261212/first/amem/locomo-amem-status-20261212-232944.json": "53b5585f83b41527c02b6d319444c06ad85e9b3870a14fc0c0d4cf4ffb49d984"
+  },
+  "model": "Qwen3.5-4B BF16, thinking off, MiniLM CPU, LoCoMo 3 dialogues, first outputs, A-MEM upstream, 4096 output limit",
+  "scope": "Mid-run check. Phase totals for committed batches only, including reused first outputs. Seconds sum original batch calls, not job wall time. No new inference, retries or grading. Failures per native counters. ETA assumes unchanged seconds per batch until all dialogues finish. Future batch sizes, output lengths and load vary. Excludes subsequent QA and verification."
+}

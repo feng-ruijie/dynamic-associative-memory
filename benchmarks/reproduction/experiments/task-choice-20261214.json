@@ -1,0 +1,625 @@
+{
+  "time": "2026-12-14T20:46:34.331158+08:00",
+  "seconds": 1.6375000000007276,
+  "protocol": {
+    "status": "Synthetic only. Predict task identity; no language parsing or tool calls.",
+    "generator": "Two reusable workflows and two views per person. Each prior cycle has one success of each task in random order. A hidden correspondence between view and task flips with the stated probability per cycle. The history follows the current correspondence with person-specific probability uniform from .65 to .95. The next request samples a fresh intent from the same process. No algorithm receives the latent state or probability.",
+    "seed": 914203,
+    "people_per_setting": 1024,
+    "flip_rates": [
+      0.0,
+      0.03,
+      0.1,
+      0.25
+    ],
+    "cycles": 12,
+    "methods": [
+      "latest",
+      "last_in_view",
+      "majority_in_view",
+      "weighted_in_view",
+      "shuffled",
+      "adaptive"
+    ],
+    "primary": "All users pooled equally, forced choice, random tie-break fixed per user; unit is one independent simulated person. Compare adaptive posterior with last_in_view, majority and shuffled. Report all settings regardless of outcome, never infer real-user performance.",
+    "risk": "Separate sensitivity only. Ask if predicted error times wrong-cost is no cheaper than 1 clarification.",
+    "program": "f82d4afdea31af2c6d6adc7072cb2dd6a7052f86cc3af36f71f3d6aaa2f23ccf",
+    "filter": "72a06cf96aa1e63f21392391cf7f8c81f313bb670c0a0183a0f1e1c566eda718"
+  },
+  "status": "complete synthetic stress test; no real user inference",
+  "results": {
+    "overall": {
+      "rates": {
+        "latest": {
+          "n": 4096,
+          "correct": 2020,
+          "rate_pct": 49.31640625
+        },
+        "last_in_view": {
+          "n": 4096,
+          "correct": 2686,
+          "rate_pct": 65.576171875
+        },
+        "majority_in_view": {
+          "n": 4096,
+          "correct": 2689,
+          "rate_pct": 65.6494140625
+        },
+        "weighted_in_view": {
+          "n": 4096,
+          "correct": 2710,
+          "rate_pct": 66.162109375
+        },
+        "shuffled": {
+          "n": 4096,
+          "correct": 2068,
+          "rate_pct": 50.48828125
+        },
+        "adaptive": {
+          "n": 4096,
+          "correct": 2829,
+          "rate_pct": 69.0673828125
+        }
+      },
+      "differences_vs": {
+        "latest": {
+          "wins": 1430,
+          "losses": 621,
+          "points": 19.7509765625,
+          "approx95_points": [
+            17.669749088888533,
+            21.832204036111467
+          ]
+        },
+        "last_in_view": {
+          "wins": 359,
+          "losses": 216,
+          "points": 3.4912109375,
+          "approx95_points": [
+            2.3486234720948933,
+            4.633798402905106
+          ]
+        },
+        "majority_in_view": {
+          "wins": 396,
+          "losses": 256,
+          "points": 3.41796875,
+          "approx95_points": [
+            2.200456389680381,
+            4.635481110319619
+          ]
+        },
+        "weighted_in_view": {
+          "wins": 335,
+          "losses": 216,
+          "points": 2.9052734375,
+          "approx95_points": [
+            1.7854278304478857,
+            4.025119044552114
+          ]
+        },
+        "shuffled": {
+          "wins": 1393,
+          "losses": 632,
+          "points": 18.5791015625,
+          "approx95_points": [
+            16.50206095115446,
+            20.65614217384554
+          ]
+        },
+        "adaptive": {
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "approx95_points": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "clarification": {
+        "2": {
+          "ask": 0,
+          "right": 2829,
+          "wrong": 1267,
+          "mean_cost": 0.61865234375
+        },
+        "3": {
+          "ask": 2539,
+          "right": 1240,
+          "wrong": 317,
+          "mean_cost": 0.85205078125
+        },
+        "5": {
+          "ask": 3354,
+          "right": 611,
+          "wrong": 131,
+          "mean_cost": 0.978759765625
+        },
+        "10": {
+          "ask": 4096,
+          "right": 0,
+          "wrong": 0,
+          "mean_cost": 1.0
+        }
+      }
+    },
+    "by_rate": {
+      "0.0": {
+        "rates": {
+          "latest": {
+            "n": 1024,
+            "correct": 506,
+            "rate_pct": 49.4140625
+          },
+          "last_in_view": {
+            "n": 1024,
+            "correct": 709,
+            "rate_pct": 69.23828125
+          },
+          "majority_in_view": {
+            "n": 1024,
+            "correct": 784,
+            "rate_pct": 76.5625
+          },
+          "weighted_in_view": {
+            "n": 1024,
+            "correct": 787,
+            "rate_pct": 76.85546875
+          },
+          "shuffled": {
+            "n": 1024,
+            "correct": 514,
+            "rate_pct": 50.1953125
+          },
+          "adaptive": {
+            "n": 1024,
+            "correct": 782,
+            "rate_pct": 76.3671875
+          }
+        },
+        "differences_vs": {
+          "latest": {
+            "wins": 408,
+            "losses": 132,
+            "points": 26.953125,
+            "approx95_points": [
+              22.820945923671047,
+              31.085304076328956
+            ]
+          },
+          "last_in_view": {
+            "wins": 107,
+            "losses": 34,
+            "points": 7.12890625,
+            "approx95_points": [
+              4.897330658397618,
+              9.36048184160238
+            ]
+          },
+          "majority_in_view": {
+            "wins": 27,
+            "losses": 29,
+            "points": -0.1953125,
+            "approx95_points": [
+              -1.628315640462917,
+              1.2376906404629169
+            ]
+          },
+          "weighted_in_view": {
+            "wins": 21,
+            "losses": 26,
+            "points": -0.48828125,
+            "approx95_points": [
+              -1.8007965633907295,
+              0.8242340633907294
+            ]
+          },
+          "shuffled": {
+            "wins": 396,
+            "losses": 128,
+            "points": 26.171875,
+            "approx95_points": [
+              22.092168395629265,
+              30.251581604370735
+            ]
+          },
+          "adaptive": {
+            "wins": 0,
+            "losses": 0,
+            "points": 0,
+            "approx95_points": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "clarification": {
+          "2": {
+            "ask": 0,
+            "right": 782,
+            "wrong": 242,
+            "mean_cost": 0.47265625
+          },
+          "3": {
+            "ask": 476,
+            "right": 455,
+            "wrong": 93,
+            "mean_cost": 0.7373046875
+          },
+          "5": {
+            "ask": 694,
+            "right": 279,
+            "wrong": 51,
+            "mean_cost": 0.9267578125
+          },
+          "10": {
+            "ask": 1024,
+            "right": 0,
+            "wrong": 0,
+            "mean_cost": 1.0
+          }
+        }
+      },
+      "0.03": {
+        "rates": {
+          "latest": {
+            "n": 1024,
+            "correct": 493,
+            "rate_pct": 48.14453125
+          },
+          "last_in_view": {
+            "n": 1024,
+            "correct": 669,
+            "rate_pct": 65.33203125
+          },
+          "majority_in_view": {
+            "n": 1024,
+            "correct": 723,
+            "rate_pct": 70.60546875
+          },
+          "weighted_in_view": {
+            "n": 1024,
+            "correct": 734,
+            "rate_pct": 71.6796875
+          },
+          "shuffled": {
+            "n": 1024,
+            "correct": 506,
+            "rate_pct": 49.4140625
+          },
+          "adaptive": {
+            "n": 1024,
+            "correct": 747,
+            "rate_pct": 72.94921875
+          }
+        },
+        "differences_vs": {
+          "latest": {
+            "wins": 383,
+            "losses": 129,
+            "points": 24.8046875,
+            "approx95_points": [
+              20.746897593618662,
+              28.862477406381338
+            ]
+          },
+          "last_in_view": {
+            "wins": 119,
+            "losses": 41,
+            "points": 7.6171875,
+            "approx95_points": [
+              5.2402856929116375,
+              9.994089307088364
+            ]
+          },
+          "majority_in_view": {
+            "wins": 70,
+            "losses": 46,
+            "points": 2.34375,
+            "approx95_points": [
+              0.2862410521895325,
+              4.401258947810467
+            ]
+          },
+          "weighted_in_view": {
+            "wins": 54,
+            "losses": 41,
+            "points": 1.26953125,
+            "approx95_points": [
+              -0.5953557048239723,
+              3.134418204823972
+            ]
+          },
+          "shuffled": {
+            "wins": 369,
+            "losses": 128,
+            "points": 23.53515625,
+            "approx95_points": [
+              19.516943846209813,
+              27.553368653790187
+            ]
+          },
+          "adaptive": {
+            "wins": 0,
+            "losses": 0,
+            "points": 0,
+            "approx95_points": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "clarification": {
+          "2": {
+            "ask": 0,
+            "right": 747,
+            "wrong": 277,
+            "mean_cost": 0.541015625
+          },
+          "3": {
+            "ask": 534,
+            "right": 400,
+            "wrong": 90,
+            "mean_cost": 0.78515625
+          },
+          "5": {
+            "ask": 789,
+            "right": 201,
+            "wrong": 34,
+            "mean_cost": 0.9365234375
+          },
+          "10": {
+            "ask": 1024,
+            "right": 0,
+            "wrong": 0,
+            "mean_cost": 1.0
+          }
+        }
+      },
+      "0.1": {
+        "rates": {
+          "latest": {
+            "n": 1024,
+            "correct": 515,
+            "rate_pct": 50.29296875
+          },
+          "last_in_view": {
+            "n": 1024,
+            "correct": 693,
+            "rate_pct": 67.67578125
+          },
+          "majority_in_view": {
+            "n": 1024,
+            "correct": 622,
+            "rate_pct": 60.7421875
+          },
+          "weighted_in_view": {
+            "n": 1024,
+            "correct": 628,
+            "rate_pct": 61.328125
+          },
+          "shuffled": {
+            "n": 1024,
+            "correct": 528,
+            "rate_pct": 51.5625
+          },
+          "adaptive": {
+            "n": 1024,
+            "correct": 696,
+            "rate_pct": 67.96875
+          }
+        },
+        "differences_vs": {
+          "latest": {
+            "wins": 345,
+            "losses": 164,
+            "points": 17.67578125,
+            "approx95_points": [
+              13.4933329850222,
+              21.8582295149778
+            ]
+          },
+          "last_in_view": {
+            "wins": 62,
+            "losses": 59,
+            "points": 0.29296875,
+            "approx95_points": [
+              -1.8134523084057868,
+              2.399389808405787
+            ]
+          },
+          "majority_in_view": {
+            "wins": 152,
+            "losses": 78,
+            "points": 7.2265625,
+            "approx95_points": [
+              4.356285882205989,
+              10.096839117794012
+            ]
+          },
+          "weighted_in_view": {
+            "wins": 136,
+            "losses": 68,
+            "points": 6.640625,
+            "approx95_points": [
+              3.93590247173638,
+              9.34534752826362
+            ]
+          },
+          "shuffled": {
+            "wins": 345,
+            "losses": 177,
+            "points": 16.40625,
+            "approx95_points": [
+              12.148070379402915,
+              20.664429620597087
+            ]
+          },
+          "adaptive": {
+            "wins": 0,
+            "losses": 0,
+            "points": 0,
+            "approx95_points": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "clarification": {
+          "2": {
+            "ask": 0,
+            "right": 696,
+            "wrong": 328,
+            "mean_cost": 0.640625
+          },
+          "3": {
+            "ask": 693,
+            "right": 266,
+            "wrong": 65,
+            "mean_cost": 0.8671875
+          },
+          "5": {
+            "ask": 895,
+            "right": 100,
+            "wrong": 29,
+            "mean_cost": 1.015625
+          },
+          "10": {
+            "ask": 1024,
+            "right": 0,
+            "wrong": 0,
+            "mean_cost": 1.0
+          }
+        }
+      },
+      "0.25": {
+        "rates": {
+          "latest": {
+            "n": 1024,
+            "correct": 506,
+            "rate_pct": 49.4140625
+          },
+          "last_in_view": {
+            "n": 1024,
+            "correct": 615,
+            "rate_pct": 60.05859375
+          },
+          "majority_in_view": {
+            "n": 1024,
+            "correct": 560,
+            "rate_pct": 54.6875
+          },
+          "weighted_in_view": {
+            "n": 1024,
+            "correct": 561,
+            "rate_pct": 54.78515625
+          },
+          "shuffled": {
+            "n": 1024,
+            "correct": 520,
+            "rate_pct": 50.78125
+          },
+          "adaptive": {
+            "n": 1024,
+            "correct": 604,
+            "rate_pct": 58.984375
+          }
+        },
+        "differences_vs": {
+          "latest": {
+            "wins": 294,
+            "losses": 196,
+            "points": 9.5703125,
+            "approx95_points": [
+              5.372049031755944,
+              13.768575968244058
+            ]
+          },
+          "last_in_view": {
+            "wins": 71,
+            "losses": 82,
+            "points": -1.07421875,
+            "approx95_points": [
+              -3.4420253180369826,
+              1.2935878180369829
+            ]
+          },
+          "majority_in_view": {
+            "wins": 147,
+            "losses": 103,
+            "points": 4.296875,
+            "approx95_points": [
+              1.280468530744611,
+              7.313281469255389
+            ]
+          },
+          "weighted_in_view": {
+            "wins": 124,
+            "losses": 81,
+            "points": 4.19921875,
+            "approx95_points": [
+              1.4694612048535913,
+              6.928976295146408
+            ]
+          },
+          "shuffled": {
+            "wins": 283,
+            "losses": 199,
+            "points": 8.203125,
+            "approx95_points": [
+              4.0290035968476525,
+              12.377246403152348
+            ]
+          },
+          "adaptive": {
+            "wins": 0,
+            "losses": 0,
+            "points": 0,
+            "approx95_points": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "clarification": {
+          "2": {
+            "ask": 0,
+            "right": 604,
+            "wrong": 420,
+            "mean_cost": 0.8203125
+          },
+          "3": {
+            "ask": 836,
+            "right": 119,
+            "wrong": 69,
+            "mean_cost": 1.0185546875
+          },
+          "5": {
+            "ask": 976,
+            "right": 31,
+            "wrong": 17,
+            "mean_cost": 1.0361328125
+          },
+          "10": {
+            "ask": 1024,
+            "right": 0,
+            "wrong": 0,
+            "mean_cost": 1.0
+          }
+        }
+      }
+    }
+  },
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "api_cny": 0,
+  "build_calls": 0,
+  "artifacts": {
+    "runs/task-choice-20261214/intent.json": "3b415f13113e7840fb4fbe69fd3ce75c3048a9766b3d1a176a76a490647ab73e",
+    "runs/task-choice-20261214/lock.json": "8aeb91bf612b7a33f8b4a52685727399b716e3efcec14db605399fe885fb673b",
+    "runs/task-choice-20261214/observed.json": "dc7c5eae44a978123b55c49e93db96ae48dcc6b350371bb238b2bfc383f904c3",
+    "runs/task-choice-20261214/predictions.json": "9de8074e8c35deb01956b8db1bd935157600e7f72705936acc4e8b14ed3eaa44"
+  }
+}

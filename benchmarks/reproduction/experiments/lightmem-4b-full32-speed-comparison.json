@@ -1,0 +1,40 @@
+{
+  "status": "interim_speed_comparison",
+  "observed_at": "2026-12-11T16:49:09+08:00",
+  "cohort": "MemConflict 32 nonchange questions, LightMem Qwen3.5-4B",
+  "previous": {
+    "run": "runs/scnet-live-lightmem-nonchange/results.json",
+    "reported_elapsed_seconds": 8486.489676080644,
+    "writer_limit": 512,
+    "writer_output_tokens": 466712,
+    "writer_requests": 996,
+    "writer_batches": {
+      "size4": 1,
+      "size16": 62
+    },
+    "writer_generation_seconds": 5955.153,
+    "raw_invalid_json": 786
+  },
+  "current": {
+    "remote_root": "runs/scnet-lightmem-4b-full32-16000",
+    "writer_limit": 16000,
+    "completed_requests": 27,
+    "writer_output_tokens": 22413,
+    "batch_sizes": [
+      12,
+      2,
+      12,
+      1
+    ],
+    "batch_seconds_rounded": [
+      213.3,
+      116.9,
+      200.9,
+      119.8
+    ],
+    "prior_identical_prompts": 27,
+    "prior_unparseable_for_matched_prompts": 21,
+    "new_unparseable_for_matched_prompts": 0
+  },
+  "scope": "Old elapsed time is the runner-reported trial elapsed time. Current snapshot covers four completed write batches. The per-batch times include batched generation and decoding; the two jobs use different caps and batch packing."
+}

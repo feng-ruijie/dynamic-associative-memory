@@ -1,0 +1,307 @@
+{
+  "status": "complete retrospective local accounting, no new generation or scoring",
+  "recorded_at": "2026-12-12T23:25:20.284067+08:00",
+  "elapsed_seconds": 1.7686738000011246,
+  "subset": "conv-26, conv-42, conv-49, 1557 turns. QA categories 1-4, 24 each. Same 96 question indices.",
+  "paired_config": "Local Qwen3.5-4B Q4_K_M, common project-normalized turns. Project: full retained notes plus content edges, compact static retrieval, 2000 evidence tokens. A-MEM: historical author algorithm, MiniLM, keyword expansion and top 10 plus links. Not the new BF16 replay.",
+  "units": "Logical LLM input and output by original receipt, including cache hits. QA includes keyword expansion where used. Excludes encoder, index, grading and other experimental arms. Embeddings listed separately for initial project notes only.",
+  "timing": "Logged seconds are summed client request times. Timing comparison uses conv-26 and conv-49 only, no build LLM cache hits on either side. The timestamp span additionally includes work between the first and last generation calls, e.g. note embeddings. Excludes setup before and finalization after. Neither measure is a full cold-build benchmark. conv-42 spans multiple days, 419 generation cache hits, excluded from timing.",
+  "separate": "LightMem first pass only, remote BF16, different loader, batched and partially replayed. Writer and offline update included. Not a controlled timing or model comparison. One answer reached 4096 tokens. Earlier retries and total physical cost are in the referenced LightMem ledger.",
+  "failures_historical_amem": {
+    "conv-26": {},
+    "conv-42": {},
+    "conv-49": {
+      "invalid_link": 3
+    }
+  },
+  "receipt_count": 5347,
+  "new_cost": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "build_seconds": 0
+  },
+  "summary": {
+    "ours": {
+      "build": {
+        "calls": 1945,
+        "input": 1929443,
+        "output": 188052,
+        "total": 2117495,
+        "cached": 419,
+        "logged_seconds": 2364.626
+      },
+      "qa": {
+        "calls": 96,
+        "input": 207160,
+        "output": 3400,
+        "total": 210560,
+        "cached": 0,
+        "logged_seconds": 118.717
+      },
+      "qa_per_question": {
+        "input": 2157.9166666666665,
+        "output": 35.416666666666664,
+        "total": 2193.3333333333335
+      },
+      "total_text_tokens": 2328055,
+      "uncached_pair": {
+        "calls": 1159,
+        "input": 1182965,
+        "output": 107225,
+        "total": 1290190,
+        "cached": 0,
+        "logged_seconds": 1898.801
+      },
+      "span_minutes": 39.871354249999996,
+      "context_tokens_per_question": 1987.34375
+    },
+    "amem": {
+      "build": {
+        "calls": 3114,
+        "input": 2530448,
+        "output": 1020858,
+        "total": 3551306,
+        "cached": 0,
+        "logged_seconds": 14018.4
+      },
+      "qa": {
+        "calls": 192,
+        "input": 474584,
+        "output": 2659,
+        "total": 477243,
+        "cached": 0,
+        "logged_seconds": 178.773
+      },
+      "qa_per_question": {
+        "input": 4943.583333333333,
+        "output": 27.697916666666668,
+        "total": 4971.28125
+      },
+      "total_text_tokens": 4028549,
+      "uncached_pair": {
+        "calls": 1856,
+        "input": 1535824,
+        "output": 628178,
+        "total": 2164002,
+        "cached": 0,
+        "logged_seconds": 8541.896
+      },
+      "span_minutes": 143.8888672216667,
+      "context_tokens_per_question": 4765.416666666667
+    },
+    "lightmem_separate_bf16": {
+      "build": {
+        "calls": 160,
+        "input": 256762,
+        "output": 93189,
+        "total": 349951
+      },
+      "qa": {
+        "calls": 96,
+        "input": 246822,
+        "output": 5129,
+        "total": 251951
+      },
+      "qa_per_question": {
+        "input": 2571.0625,
+        "output": 53.427083333333336,
+        "total": 2624.4895833333335
+      },
+      "total_text_tokens": 601902,
+      "answer_limit_hits": 1
+    }
+  },
+  "ours_reduction_pct_vs_historical_amem": {
+    "build": {
+      "calls": 37.54014129736674,
+      "input": 23.750932641176583,
+      "output": 81.57902470275003,
+      "total": 40.37418910113632
+    },
+    "qa": {
+      "calls": 50.0,
+      "input": 56.3491394568717,
+      "output": -27.867619405791654,
+      "total": 55.879918615883305
+    },
+    "all_tokens": 42.21107897657445,
+    "build_request_seconds_two_dialogues": 77.7707314628977,
+    "build_span_two_dialogues": 72.29017434088452
+  },
+  "by_dialogue": {
+    "conv-26": {
+      "turns": 419,
+      "ours": {
+        "build": {
+          "calls": 523,
+          "input": 536751,
+          "output": 51901,
+          "total": 588652,
+          "cached": 0,
+          "logged_seconds": 947.463
+        },
+        "qa": {
+          "calls": 32,
+          "input": 68975,
+          "output": 1113,
+          "total": 70088,
+          "cached": 0,
+          "logged_seconds": 39.755
+        },
+        "span_seconds": 1336.463,
+        "initial_note_embeddings": {
+          "calls": 419,
+          "input": 29757,
+          "output": 0,
+          "total": 29757,
+          "cached": 0,
+          "logged_seconds": 375.181
+        }
+      },
+      "amem": {
+        "build": {
+          "calls": 838,
+          "input": 694012,
+          "output": 279382,
+          "total": 973394,
+          "cached": 0,
+          "logged_seconds": 3716.65
+        },
+        "qa": {
+          "calls": 64,
+          "input": 171948,
+          "output": 844,
+          "total": 172792,
+          "cached": 0,
+          "logged_seconds": 62.924
+        },
+        "span_seconds": 3757.556
+      }
+    },
+    "conv-42": {
+      "turns": 629,
+      "ours": {
+        "build": {
+          "calls": 786,
+          "input": 746478,
+          "output": 80827,
+          "total": 827305,
+          "cached": 419,
+          "logged_seconds": 465.825
+        },
+        "qa": {
+          "calls": 32,
+          "input": 69134,
+          "output": 1069,
+          "total": 70203,
+          "cached": 0,
+          "logged_seconds": 36.597
+        },
+        "initial_note_embeddings": {
+          "calls": 629,
+          "input": 39251,
+          "output": 0,
+          "total": 39251,
+          "cached": 629,
+          "logged_seconds": 5.02
+        }
+      },
+      "amem": {
+        "build": {
+          "calls": 1258,
+          "input": 994624,
+          "output": 392680,
+          "total": 1387304,
+          "cached": 0,
+          "logged_seconds": 5476.504
+        },
+        "qa": {
+          "calls": 64,
+          "input": 137210,
+          "output": 846,
+          "total": 138056,
+          "cached": 0,
+          "logged_seconds": 50.784
+        }
+      }
+    },
+    "conv-49": {
+      "turns": 509,
+      "ours": {
+        "build": {
+          "calls": 636,
+          "input": 646214,
+          "output": 55324,
+          "total": 701538,
+          "cached": 0,
+          "logged_seconds": 951.338
+        },
+        "qa": {
+          "calls": 32,
+          "input": 69051,
+          "output": 1218,
+          "total": 70269,
+          "cached": 0,
+          "logged_seconds": 42.365
+        },
+        "span_seconds": 1055.818,
+        "initial_note_embeddings": {
+          "calls": 509,
+          "input": 32502,
+          "output": 0,
+          "total": 32502,
+          "cached": 0,
+          "logged_seconds": 89.956
+        }
+      },
+      "amem": {
+        "build": {
+          "calls": 1018,
+          "input": 841812,
+          "output": 348796,
+          "total": 1190608,
+          "cached": 0,
+          "logged_seconds": 4825.246
+        },
+        "qa": {
+          "calls": 64,
+          "input": 165426,
+          "output": 969,
+          "total": 166395,
+          "cached": 0,
+          "logged_seconds": 65.065
+        },
+        "span_seconds": 4875.776
+      }
+    }
+  },
+  "sha256": {
+    "benchmarks/reproduction/experiments/closeout-review-20261212.json": "e61b3d71f20a2502234767e5d71d3c95014b6e41c69268bb0fa75e874f8c4802",
+    "benchmarks/reproduction/experiments/locomo-lightmem-4b-first-20261212.json": "60dc734b8ab3f0192eb7053b28a76f4b48d4ed12781338a92c4d03b37186982e",
+    "runs/locomo-cost-audit-20261212/audit.py": "bf8d6be162d77c718128e803703303a35d8d0f06bda7c4ee17347fe18190bb29",
+    "runs/official_pilot_40/inference.json": "e6834ec73706c055ce4ec8727ea56d056afbf2b439f83412a0d91d07eb4736bd",
+    "runs/opt_holdout_v1/model_calls.json": "6c7860c4c07ebe5aae1b0bd66f1c972b3102556e9acae0d591e8e14655ec10ef",
+    "runs/official_pilot_40/author_build.json": "c8509a91bfa0a130151cc44ebf5394589b444d8121ae24ae0de1842d348687b2",
+    "benchmarks/reproduction/conv-26/questions.json": "62ed3613a24c2dda3c2af81280735e34a0d9f40c35be79db248ccfe9194e4f00",
+    "runs/official_replication_42/inference.json": "4a5d76d85705b5cfee3b1dedf573203183477c5ea0580a03c5582dbebf367ede",
+    "runs/official_replication_42/our_build_calls.json": "d3d6d90044b2aa87e8a3083057bdd414983d22d2782bb7157180c9bde47c0982",
+    "runs/official_replication_42/author_build.json": "980302f45a751aa158d0c970e9d28f8ea5ca4ec80707321ea972077198ada885",
+    "benchmarks/reproduction/conv-42/questions.json": "8320a6dbab125f880a61dfe709eec32005996994b7ff5a8bbcf102a809fe7405",
+    "runs/official_replication_49/inference.json": "ed82367ba858e8ad53cc2d18304f515e8842440b5a9b34a0b816dcac5a139648",
+    "runs/official_replication_49/our_build_calls.json": "2838274de7652e305fdf605d85502647e9aa09357187709539fba2e2f429fbe9",
+    "runs/official_replication_49/author_build.json": "01fde28c6e9997afd463f550553c573f964f6d022a6a8ad3887fa704b8311053",
+    "benchmarks/reproduction/conv-49/questions.json": "074e82851ca1d295e5ab5df5847efe27a3fe86e23e11dc473e4691f1e617fc61",
+    "runs/locomo-cost-audit-20261212/verified-requests.json": "d3a976f3d0fdf0a1091a7b60b27042ae61789b0ff4b3841f76fc0c39ce40d0a6",
+    "runs/locomo-cost-audit-20261212/paired-qa-costs.json": "8369b76bdbb9f9fe984edb5cd57fa27d9d2b99487a20cb46ad9e5da213a1f7d7",
+    "runs/locomo-4b-official-20261212/first/lightmem/scores.json": "b3758930b2547337c75fe5e2abdb07ca4b9b0d5c9d2017800e6671c096a03535",
+    "runs/locomo-cost-audit-20261212/summary.json": "37fada925c5278460664dabb1f858d6bf5653cdafab15bb479a0961400fd65d3"
+  },
+  "qa_comparison": {
+    "scope": "Project vs historical paired A-MEM, full logical LLM input + output tokens per query. LightMem question keys and categories also checked for identity, execution not paired.",
+    "ours_fewer": 96,
+    "tied": 0,
+    "ours_more": 0
+  },
+  "conclusion": "The historical project used fewer model tokens at build and for all 96 queries vs the matched historical A-MEM run. Both cache-free dialogues show shorter construction spans. End-to-end cold build time is unresolved. Remote LightMem had lower construction token counts than the historical project."
+}

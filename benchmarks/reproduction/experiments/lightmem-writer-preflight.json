@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-12-11T08:07:32.856077+00:00",
+  "status": "completed_offline_replay_and_source_review",
+  "dataset": "MemConflict 32-question frozen cohort",
+  "historical_model": "Qwen3.5-4B",
+  "revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+  "old_output_cap": 512,
+  "upstream_locomo_example_cap": 16000,
+  "current_trial_default_output_cap": 16000,
+  "writer_receipts": 63,
+  "extraction_calls": 996,
+  "strict_reply_counts": {
+    "invalid": 786,
+    "complete": 196,
+    "empty": 14
+  },
+  "salvage_reply_counts": {
+    "recovered": 785,
+    "complete": 196,
+    "invalid": 1,
+    "empty": 14
+  },
+  "declared_source_ids_absent_from_prompt": 0,
+  "parseable_facts": 12359,
+  "new_model_calls": 0,
+  "new_api_cost_cny": 0,
+  "limits": "Historical writer outputs have no API finish_reason. Valid source IDs indicate addressability, not factual entailment. This is not a live Flash write/read benchmark.",
+  "sources": {
+    "locomo_sample": "https://github.com/zjunlp/LightMem/blob/80211869f55e9c2276a7e7f564356d6cb03b7d8c/experiments/locomo/add_locomo.py#L184-L193",
+    "deepseek_manager": "https://github.com/zjunlp/LightMem/blob/80211869f55e9c2276a7e7f564356d6cb03b7d8c/src/lightmem/factory/memory_manager/deepseek.py#L293-L306",
+    "json_mode": "https://api-docs.deepseek.com/zh-cn/guides/json_mode/",
+    "silent_missing_memory": "https://github.com/zjunlp/LightMem/issues/34",
+    "topic_segmentation": "https://github.com/zjunlp/LightMem/issues/55",
+    "authors_replication": "https://github.com/zjunlp/LightMem/issues/61#issuecomment-4397947852",
+    "independent_reproduction": "https://arxiv.org/abs/2607.29104"
+  },
+  "replay_file": "runs/lightmem-write-preflight/replay.json",
+  "replay_sha256": "4de1880906acc6fcf737fbeb05eece8fa06f0370aac6c87c1d2aa389318ff103"
+}

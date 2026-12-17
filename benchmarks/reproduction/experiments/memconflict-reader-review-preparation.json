@@ -1,0 +1,44 @@
+{
+  "prepared_at": "2026-12-11T07:08:20+00:00",
+  "status": "prepared_unscored",
+  "scope": "Retrospective development comparison on 32 known MemConflict questions",
+  "questions": 32,
+  "questions_per_type": {
+    "static_conflict": 16,
+    "conditional_conflict": 16
+  },
+  "records": 96,
+  "conditions": [
+    "4B-600",
+    "4B-1400",
+    "27B-600"
+  ],
+  "retrieval": "predecessor",
+  "reader": "backward",
+  "source_sha256": {
+    "runs/scnet-live-memconflict-predecessor/results.json": "ad9f1002b8452a6cd92d7c34b39d94cb1cf40a977132eaf95b6f9459559c2089",
+    "runs/scnet-live-our-32-qwen38-27b/results.json": "4b3966bc065f1b6b632726b7c0096bbf3acca81d92f4f0754e59f08a352e4f40",
+    ".local/datasets/memconflict/Step4_4.jsonl": "8ef9ec8589eccb86f63ab3a819a9180217405351a8d5846866721ea74babe092"
+  },
+  "artifacts": {
+    "runs/memconflict-reader-review-packet/packet.json": "e134498bd8320293364a13fb12be5b3a8922c15878330ade144268f12fe3f13f",
+    "runs/memconflict-reader-review-packet/linkage.json": "c381867a356c054031bb1a7d392ae325accbc0c61019878642535a2c46f9fd6b"
+  },
+  "review": {
+    "rubric": "https://github.com/TaoZhen1110/MemConflict/blob/ec51d5d36e87f7665d1337f3a88cbde95fc2a964/Evaluation/eval_scoring.py",
+    "status": "Awaiting judge and human verification",
+    "metrics": [
+      "static_answer_accuracy",
+      "conditional_answer_accuracy"
+    ],
+    "evidence_order": "The exact chronological context sent to the reader. Top-K relevance ranking is unavailable for this replay.",
+    "pairings": [
+      "4B-600 vs 27B-600: same evidence and prompt",
+      "4B-600 vs 4B-1400: same model and prompt; input budget changes"
+    ],
+    "cost": {
+      "new_inference_calls": 0,
+      "new_api_charges": 0
+    }
+  }
+}

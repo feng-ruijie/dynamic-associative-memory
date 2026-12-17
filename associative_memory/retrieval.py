@@ -12,6 +12,8 @@ from typing import Any
 import numpy as np
 
 from .config import Config
+from .contextual_usage import ContextualUsage, Selection, combine, promote
+from .semantic_replay import SemanticReplay, rescore
 from .embedding import representation
 from .budget import count_tokens
 from .evidence import hybrid_scores, include_adjacent, source_context
@@ -80,6 +82,17 @@ class Retriever:
         self.store = store
         self.encoder = encoder
         self.config = config
+        self._history = None
+
+    def _contextual_history(self, run_id, step):
+        # Store support rows are append-only. Reload after any committed change.
+        key = (run_id, step)
+        if self._history is None or self._history[0] != key:
+            events = (Selection(identity, text, nodes)
+                      for identity, text, nodes, _ in self.store.support_selections(run_id))
+            index = SemanticReplay if self.config.usage_ranking == 'semantic' else ContextualUsage
+            self._history = key, index(events, retention=self.config.retention)
+        return self._history[1]
 
     def _similarities(self, query: str, records: dict[str, dict], raw_mode: bool):
         ids = sorted(records)
@@ -190,7 +203,27 @@ class Retriever:
                         }
                     )
 
-        if mode == "dynamic":
+        contextual = mode == "dynamic" and self.config.usage_ranking == 'contextual'
+        semantic_replay = mode == "dynamic" and self.config.usage_ranking == 'semantic'
+        recall = {}
+        if semantic_replay and run["support_step"] and self.config.beta_usage and self.config.usage_degree_cap:
+            history = self._contextual_history(run_id, run["support_step"])
+            recall = history.activate(history.similarities(query, self.encoder), relevance, set(seeds),
+                                      limit=self.config.history_query_k or self.config.seed_k,
+                                      degree=self.config.usage_degree_cap,
+                                      allow_unseeded=bool(self.config.history_query_k))
+            for target, vote in recall.items():
+                paths.setdefault(target, []).append(vote)
+                candidates.add(target)
+        elif contextual and run["support_step"] and self.config.beta_usage:
+            history = self._contextual_history(run_id, run["support_step"])
+            extra = history.paths(query, {s: relevance[s] for s in seeds}, records,
+                                  self.config.usage_degree_cap, learning_rate=self.config.learning_rate,
+                                  max_weight=self.config.max_weight)
+            for target, votes in extra.items():
+                candidates.add(target)
+                paths.setdefault(target, []).extend(votes)
+        elif mode == "dynamic" and not contextual and not semantic_replay:
             usage: dict[str, dict[str, float]] = {}
             for edge in self.store.list_usage_edges(run_id, effective=True):
                 lo, hi = edge["node_lo"], edge["node_hi"]
@@ -219,16 +252,28 @@ class Retriever:
                         }
                     )
 
+        if (mode == "dynamic" and not semantic_replay and run["support_step"] and self.config.history_query_k
+                and self.config.beta_usage and self.config.usage_degree_cap):
+            history = self._contextual_history(run_id, run["support_step"])
+            extra = history.recall_pairs(query, set(seeds), relevance, self.config.usage_degree_cap,
+                                         self.config.history_query_k, learning_rate=self.config.learning_rate,
+                                         max_weight=self.config.max_weight)
+            for target, votes in extra.items():
+                candidates.add(target)
+                paths.setdefault(target, []).extend(votes)
+
         ranked: list[dict] = []
         for item_id in sorted(candidates):
             item_paths = paths.get(item_id, [])
             semantic_score = max((p["contribution"] for p in item_paths if p["kind"] == "semantic"), default=0.0)
-            usage_score = max((p["contribution"] for p in item_paths if p["kind"] == "usage"), default=0.0)
-            score = relevance[item_id] + self.config.beta_semantic * semantic_score + self.config.beta_usage * usage_score
+            usage_score = (combine(item_paths) if contextual else
+                           max((p["contribution"] for p in item_paths if p["kind"] == "usage"), default=0.0))
+            bonus = 0. if semantic_replay else self.config.beta_usage * usage_score
+            score = relevance[item_id] + self.config.beta_semantic * semantic_score + bonus
             if compact:
                 # Give content links a bounded boost; broad links alone should not
                 # displace strong direct hits. Keep learned usage weights separate.
-                score = relevance[item_id] + self.config.beta_semantic * semantic_score * relevance[item_id] + self.config.beta_usage * usage_score
+                score = relevance[item_id] + self.config.beta_semantic * semantic_score * relevance[item_id] + bonus
             ranked.append(
                 {
                     "memory_id": item_id,
@@ -244,6 +289,29 @@ class Retriever:
         if compact:
             ranked = include_adjacent(ranked, records, source_by_id, seeds)
             candidates.update(row['memory_id'] for row in ranked)
+        if semantic_replay and recall:
+            base = {r['memory_id']:r['score'] for r in ranked}
+            extra = rescore(base, recall, k=self.config.max_selected_nodes,
+                            slots=self.config.promotion_slots or self.config.max_selected_nodes,
+                            gain=self.config.beta_usage)
+            for row in ranked:
+                if row['memory_id'] in extra:
+                    row['promotion_bonus'] = extra[row['memory_id']]
+                    row['score'] += row['promotion_bonus']
+            ranked.sort(key=lambda r:(-r['score'],r['memory_id']))
+        elif mode == "dynamic" and self.config.promotion_slots:
+            support = {r['memory_id']:r['usage_score'] for r in ranked if r['usage_score']>0}
+            baseline = {r['memory_id']:r['score']-self.config.beta_usage*r['usage_score'] for r in ranked}
+            extra = promote(baseline, support, k=self.config.max_selected_nodes,
+                            slots=self.config.promotion_slots, beta=self.config.beta_usage,
+                            learning_rate=self.config.learning_rate/self.config.max_weight)
+            for row in ranked:
+                mid = row['memory_id']
+                if mid in extra:
+                    row['promotion_bonus'] = extra[mid]
+                    row['score'] += extra[mid]
+            if extra:
+                ranked.sort(key=lambda r:(-r['score'],r['memory_id']))
 
         selected_records: list[dict] = []
         selected_ids: list[str] = []

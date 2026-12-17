@@ -1,0 +1,1904 @@
+{
+  "recorded_at_utc": "2026-12-10T13:23:14+00:00",
+  "scope": {
+    "dataset": "MemConflict",
+    "subset": "nonchange",
+    "questions": 32,
+    "static_conflict": 16,
+    "conditional_conflict": 16,
+    "histories": 8
+  },
+  "counting": {
+    "tokenizer": "Qwen3.5-4B",
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "raw_history": "Causal prefix of user messages available at each question, joined with newlines before tokenization. The one-pass count uses the maximum required prefix once per persona.",
+    "raw_inputs": "Raw counts exclude chat wrappers and system instructions. Full-history-plus-question includes a newline and the question.",
+    "generation_budget": "Question, answering instructions, chat wrapper, and retrieved evidence share each arm input cap. Embedding work is counted separately from generation model tokens."
+  },
+  "source_files": [
+    {
+      "path": "runs/scnet-live-memconflict-predecessor/protocol.json",
+      "sha256": "dfa8e786a266043b8ed32421172c30c566ce0ee1dc72640d97846814eac05db7"
+    },
+    {
+      "path": ".local/datasets/memconflict/Step4_4.jsonl",
+      "sha256": "8ef9ec8589eccb86f63ab3a819a9180217405351a8d5846866721ea74babe092"
+    },
+    {
+      "path": ".local/tokenizer/tokenizer.json",
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    {
+      "path": "runs/scnet-live-ordinary-comparison/construction-cost-snapshot.json",
+      "sha256": "cec1b21a77705e051b31c52a7c1e9a91eba80f7fb8db4a9f026a17672ef23d93"
+    },
+    {
+      "path": "runs/scnet-live-memconflict-predecessor/results.json",
+      "sha256": "ad9f1002b8452a6cd92d7c34b39d94cb1cf40a977132eaf95b6f9459559c2089"
+    },
+    {
+      "path": "runs/scnet-live-memconflict-predecessor/ordinary-paired-review/paired_review.json",
+      "sha256": "0d9ec67e19aafc7dd86836e707c4fe6f7e14c5f5d08cdca55c3868fb2bb0bc7e"
+    }
+  ],
+  "question_text_tokens": {
+    "n": 32,
+    "total": 316,
+    "mean": 9.875,
+    "median": 10.0,
+    "min": 7,
+    "max": 15
+  },
+  "question_text_characters": {
+    "n": 32,
+    "total": 1479,
+    "mean": 46.21875,
+    "median": 47.0,
+    "min": 25,
+    "max": 70
+  },
+  "history_prefix_tokens_per_question": {
+    "n": 32,
+    "total": 1554401,
+    "mean": 48575.03125,
+    "median": 55876.5,
+    "min": 14656,
+    "max": 71621
+  },
+  "history_plus_question_tokens": {
+    "n": 32,
+    "total": 1554749,
+    "mean": 48585.90625,
+    "median": 55886.0,
+    "min": 14668,
+    "max": 71637
+  },
+  "shared_history_tokens_once": {
+    "n": 8,
+    "total": 510798,
+    "mean": 63849.75,
+    "median": 63239.5,
+    "min": 60477,
+    "max": 71621
+  },
+  "per_history": [
+    {
+      "persona": 5,
+      "user_messages": 2241,
+      "history_tokens": 64654
+    },
+    {
+      "persona": 6,
+      "user_messages": 2128,
+      "history_tokens": 60477
+    },
+    {
+      "persona": 16,
+      "user_messages": 2384,
+      "history_tokens": 71621
+    },
+    {
+      "persona": 18,
+      "user_messages": 2366,
+      "history_tokens": 64060
+    },
+    {
+      "persona": 19,
+      "user_messages": 2164,
+      "history_tokens": 61368
+    },
+    {
+      "persona": 22,
+      "user_messages": 2207,
+      "history_tokens": 62139
+    },
+    {
+      "persona": 23,
+      "user_messages": 2249,
+      "history_tokens": 62846
+    },
+    {
+      "persona": 26,
+      "user_messages": 2301,
+      "history_tokens": 63633
+    }
+  ],
+  "per_question": [
+    {
+      "persona": 6,
+      "session": 46,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 7,
+      "original_history_prefix_tokens": 60477,
+      "history_plus_question_tokens": 60485
+    },
+    {
+      "persona": 6,
+      "session": 41,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 7,
+      "original_history_prefix_tokens": 53604,
+      "history_plus_question_tokens": 53612
+    },
+    {
+      "persona": 6,
+      "session": 27,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 35387,
+      "history_plus_question_tokens": 35397
+    },
+    {
+      "persona": 6,
+      "session": 11,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 11,
+      "original_history_prefix_tokens": 14656,
+      "history_plus_question_tokens": 14668
+    },
+    {
+      "persona": 26,
+      "session": 45,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 8,
+      "original_history_prefix_tokens": 57416,
+      "history_plus_question_tokens": 57425
+    },
+    {
+      "persona": 26,
+      "session": 13,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 8,
+      "original_history_prefix_tokens": 18784,
+      "history_plus_question_tokens": 18793
+    },
+    {
+      "persona": 26,
+      "session": 51,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 63633,
+      "history_plus_question_tokens": 63643
+    },
+    {
+      "persona": 26,
+      "session": 49,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 61961,
+      "history_plus_question_tokens": 61972
+    },
+    {
+      "persona": 19,
+      "session": 40,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 13,
+      "original_history_prefix_tokens": 53213,
+      "history_plus_question_tokens": 53227
+    },
+    {
+      "persona": 19,
+      "session": 39,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 51512,
+      "history_plus_question_tokens": 51522
+    },
+    {
+      "persona": 19,
+      "session": 29,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 12,
+      "original_history_prefix_tokens": 39927,
+      "history_plus_question_tokens": 39940
+    },
+    {
+      "persona": 19,
+      "session": 47,
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 61368,
+      "history_plus_question_tokens": 61379
+    },
+    {
+      "persona": 22,
+      "session": 43,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 8,
+      "original_history_prefix_tokens": 56352,
+      "history_plus_question_tokens": 56361
+    },
+    {
+      "persona": 22,
+      "session": 48,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 13,
+      "original_history_prefix_tokens": 62139,
+      "history_plus_question_tokens": 62153
+    },
+    {
+      "persona": 22,
+      "session": 21,
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "question_tokens": 11,
+      "original_history_prefix_tokens": 28752,
+      "history_plus_question_tokens": 28764
+    },
+    {
+      "persona": 22,
+      "session": 26,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 11,
+      "original_history_prefix_tokens": 34268,
+      "history_plus_question_tokens": 34280
+    },
+    {
+      "persona": 18,
+      "session": 16,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 7,
+      "original_history_prefix_tokens": 22643,
+      "history_plus_question_tokens": 22651
+    },
+    {
+      "persona": 18,
+      "session": 51,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 62865,
+      "history_plus_question_tokens": 62876
+    },
+    {
+      "persona": 18,
+      "session": 52,
+      "id": "Q_006",
+      "kind": "conditional_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 64060,
+      "history_plus_question_tokens": 64070
+    },
+    {
+      "persona": 18,
+      "session": 51,
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "question_tokens": 8,
+      "original_history_prefix_tokens": 62865,
+      "history_plus_question_tokens": 62874
+    },
+    {
+      "persona": 16,
+      "session": 40,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 55401,
+      "history_plus_question_tokens": 55411
+    },
+    {
+      "persona": 16,
+      "session": 52,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 8,
+      "original_history_prefix_tokens": 71621,
+      "history_plus_question_tokens": 71630
+    },
+    {
+      "persona": 16,
+      "session": 52,
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "question_tokens": 15,
+      "original_history_prefix_tokens": 71621,
+      "history_plus_question_tokens": 71637
+    },
+    {
+      "persona": 16,
+      "session": 50,
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "question_tokens": 11,
+      "original_history_prefix_tokens": 68341,
+      "history_plus_question_tokens": 68353
+    },
+    {
+      "persona": 23,
+      "session": 49,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 62846,
+      "history_plus_question_tokens": 62857
+    },
+    {
+      "persona": 23,
+      "session": 25,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 30779,
+      "history_plus_question_tokens": 30789
+    },
+    {
+      "persona": 23,
+      "session": 28,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 11,
+      "original_history_prefix_tokens": 35449,
+      "history_plus_question_tokens": 35461
+    },
+    {
+      "persona": 23,
+      "session": 45,
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 57364,
+      "history_plus_question_tokens": 57375
+    },
+    {
+      "persona": 5,
+      "session": 49,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 12,
+      "original_history_prefix_tokens": 64654,
+      "history_plus_question_tokens": 64667
+    },
+    {
+      "persona": 5,
+      "session": 21,
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "question_tokens": 12,
+      "original_history_prefix_tokens": 28900,
+      "history_plus_question_tokens": 28913
+    },
+    {
+      "persona": 5,
+      "session": 12,
+      "id": "Q_001",
+      "kind": "conditional_conflict",
+      "question_tokens": 10,
+      "original_history_prefix_tokens": 17815,
+      "history_plus_question_tokens": 17826
+    },
+    {
+      "persona": 5,
+      "session": 17,
+      "id": "Q_004",
+      "kind": "conditional_conflict",
+      "question_tokens": 9,
+      "original_history_prefix_tokens": 23728,
+      "history_plus_question_tokens": 23738
+    }
+  ],
+  "external_construction_snapshot": {
+    "recorded_at_utc": "2026-12-10T13:16:20+00:00",
+    "status": "partial",
+    "accounting": "Completed remote receipt groups only. A-MEM structured counts include grammar retries. LightMem counts use the pinned chat tokenizer and stored writer receipts. Sum of batch durations can overlap between methods and does not measure wall time. Query rewrite tokens are separate from the memory construction stages.",
+    "methods": {
+      "amem": {
+        "protocol_sha256": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c",
+        "construction_stages": [
+          {
+            "stage": "analysis",
+            "recorded_replies": 2545,
+            "input_tokens": 1165630,
+            "output_tokens": 333512,
+            "grammar_retries": 45,
+            "batch_seconds": 4682.6
+          },
+          {
+            "stage": "evolution",
+            "recorded_replies": 32,
+            "input_tokens": 70361,
+            "output_tokens": 17061,
+            "grammar_retries": 23,
+            "batch_seconds": 1017.3
+          }
+        ],
+        "construction_input_tokens": 1235991,
+        "against_one_pass_of_histories": 2.419725605816781,
+        "fraction_of_repeated_full_history_plus_question": 0.7949778388665952,
+        "query_rewrite_stages": [
+          {
+            "stage": "query_rewrite",
+            "recorded_replies": 32,
+            "input_tokens": 3132,
+            "output_tokens": 546,
+            "grammar_retries": 0,
+            "batch_seconds": 13.5
+          }
+        ]
+      },
+      "lightmem": {
+        "protocol_sha256": "8505f95fec5cc133ea6b6dd03e8b4a4d3d1c2fd246f18a1c93dd96c098f16a9d",
+        "construction_stages": [
+          {
+            "stage": "write",
+            "recorded_replies": 688,
+            "input_tokens": 1175911,
+            "output_tokens": 324106,
+            "batch_seconds": 4255.3
+          }
+        ],
+        "construction_input_tokens": 1175911,
+        "against_one_pass_of_histories": 2.302105724767912,
+        "fraction_of_repeated_full_history_plus_question": 0.756334945383467,
+        "query_rewrite_stages": []
+      }
+    }
+  },
+  "our_measured_trials": {
+    "construction_generation_calls": 0,
+    "construction_generation_input_tokens": 0,
+    "indexed_user_messages": 18040,
+    "indexed_text_length_on_answer_tokenizer": 510798,
+    "construction_method": "Embeds raw user messages once per history. Indexing token count and GPU duration for the embedding model were not recorded in this run.",
+    "runtime_audit": {
+      "status": "observed_full_4b_run_with_single_arm_estimates",
+      "artifact": {
+        "path": "runs/scnet-live-memconflict-predecessor/runtime-audit.json",
+        "sha256": "b899107c59ea224192f24c16cb86a788c4d61ff2353e639391133dc2eed61c09"
+      },
+      "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "questions_full_run": 64,
+      "comparison_rows_full_run": 512,
+      "fresh_model_generations_full_run": 314,
+      "protocol_to_result_seconds": 652.0,
+      "protocol_to_first_answer_batch_seconds": 281.255,
+      "recorded_answer_generation_seconds": 368.137,
+      "single_32_question_configuration_estimated_minutes": [5, 7],
+      "accounting": "Protocol and result timestamps bound the observed comparison run. The wait before the first answer batch includes loading, indexing and evidence packing. Single-configuration generation times are prorated from shared batches."
+    },
+    "answer_query_rewrite_input_tokens": 0,
+    "answer_arms": [
+      {
+        "retrieval": "history",
+        "reader": "backward",
+        "answer_input_cap": 600,
+        "input_tokens": {
+          "n": 32,
+          "total": 18630,
+          "mean": 582.1875,
+          "median": 584.0,
+          "min": 567,
+          "max": 590
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 161,
+          "mean": 5.03125,
+          "median": 3.0,
+          "min": 1,
+          "max": 17
+        }
+      },
+      {
+        "retrieval": "history",
+        "reader": "backward",
+        "answer_input_cap": 1400,
+        "input_tokens": {
+          "n": 32,
+          "total": 44177,
+          "mean": 1380.53125,
+          "median": 1380.5,
+          "min": 1366,
+          "max": 1390
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 361,
+          "mean": 11.28125,
+          "median": 8.0,
+          "min": 1,
+          "max": 55
+        }
+      },
+      {
+        "retrieval": "history",
+        "reader": "standard",
+        "answer_input_cap": 600,
+        "input_tokens": {
+          "n": 32,
+          "total": 18950,
+          "mean": 592.1875,
+          "median": 594.0,
+          "min": 577,
+          "max": 600
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 245,
+          "mean": 7.65625,
+          "median": 3.5,
+          "min": 1,
+          "max": 45
+        }
+      },
+      {
+        "retrieval": "history",
+        "reader": "standard",
+        "answer_input_cap": 1400,
+        "input_tokens": {
+          "n": 32,
+          "total": 44497,
+          "mean": 1390.53125,
+          "median": 1390.5,
+          "min": 1376,
+          "max": 1400
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 361,
+          "mean": 11.28125,
+          "median": 7.0,
+          "min": 1,
+          "max": 55
+        }
+      },
+      {
+        "retrieval": "predecessor",
+        "reader": "backward",
+        "answer_input_cap": 600,
+        "input_tokens": {
+          "n": 32,
+          "total": 18680,
+          "mean": 583.75,
+          "median": 584.5,
+          "min": 573,
+          "max": 590
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 161,
+          "mean": 5.03125,
+          "median": 3.0,
+          "min": 1,
+          "max": 17
+        }
+      },
+      {
+        "retrieval": "predecessor",
+        "reader": "backward",
+        "answer_input_cap": 1400,
+        "input_tokens": {
+          "n": 32,
+          "total": 44182,
+          "mean": 1380.6875,
+          "median": 1380.5,
+          "min": 1368,
+          "max": 1390
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 366,
+          "mean": 11.4375,
+          "median": 8.0,
+          "min": 1,
+          "max": 55
+        }
+      },
+      {
+        "retrieval": "predecessor",
+        "reader": "standard",
+        "answer_input_cap": 600,
+        "input_tokens": {
+          "n": 32,
+          "total": 19000,
+          "mean": 593.75,
+          "median": 594.5,
+          "min": 583,
+          "max": 600
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 240,
+          "mean": 7.5,
+          "median": 5.0,
+          "min": 1,
+          "max": 45
+        }
+      },
+      {
+        "retrieval": "predecessor",
+        "reader": "standard",
+        "answer_input_cap": 1400,
+        "input_tokens": {
+          "n": 32,
+          "total": 44502,
+          "mean": 1390.6875,
+          "median": 1390.5,
+          "min": 1378,
+          "max": 1400
+        },
+        "output_tokens": {
+          "n": 32,
+          "total": 361,
+          "mean": 11.28125,
+          "median": 7.0,
+          "min": 1,
+          "max": 55
+        }
+      }
+    ],
+    "paired_quality": {
+      "baseline": "history/standard@1400",
+      "arm": "predecessor/backward@600",
+      "kind": "all",
+      "n": 32,
+      "baseline_correct": 10,
+      "correct": 10,
+      "gained": 2,
+      "lost": 2,
+      "baseline_mean_query_input": 1390.53125,
+      "mean_query_input": 583.75,
+      "transitions": [
+        {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "n": 2
+        },
+        {
+          "before": "ambiguous",
+          "after": "correct",
+          "n": 1
+        },
+        {
+          "before": "correct",
+          "after": "ambiguous",
+          "n": 1
+        },
+        {
+          "before": "correct",
+          "after": "correct",
+          "n": 8
+        },
+        {
+          "before": "correct",
+          "after": "incorrect",
+          "n": 1
+        },
+        {
+          "before": "incorrect",
+          "after": "correct",
+          "n": 1
+        },
+        {
+          "before": "incorrect",
+          "after": "incorrect",
+          "n": 18
+        }
+      ]
+    },
+    "low_budget_input_fraction_of_full_history_per_query": 0.012014801102943305
+  },
+  "run_status_observations": [
+    {
+      "observed_at": "2026-12-10T21:51:29+08:00",
+      "status": "in_progress",
+      "source": "Read-only check of the remote full.log, structured_receipts, partial.json, and process table.",
+      "amem": {
+        "metadata_replies": 2545,
+        "evolution_replies": 80,
+        "query_rewrites": 32
+      },
+      "lightmem": {
+        "extraction_replies": 996,
+        "writer_input_tokens": 1698435,
+        "writer_output_tokens": 466712,
+        "recovered_fact_lists": 785,
+        "saved_answer_inputs": 24,
+        "expected_answer_inputs": 64,
+        "writer_input_above_repeated_full_history_tokens": 143686
+      }
+    },
+    {
+      "observed_at": "2026-12-10T22:58:56+08:00",
+      "status": "lightmem_complete_amem_in_progress",
+      "amem": {
+        "metadata_replies": 2545,
+        "evolution_replies": 184,
+        "query_rewrites": 32
+      },
+      "lightmem": {
+        "exit_code": 0,
+        "results_written_at": "2026-12-10T22:09:03+08:00",
+        "result_path": "runs/scnet-live-lightmem-nonchange/results.json",
+        "result_sha256": "d585f8fc5f329b5ba31f0a218d2ff066a474fcfd64ddd619054fef4ff73115b6",
+        "rows": 64,
+        "writer_cost": {
+          "requests": 996,
+          "input_tokens": 1698435,
+          "output_tokens": 466712,
+          "recovered_lists": 785
+        },
+        "trial_elapsed_seconds": 8486.489676080644,
+        "answer_summary": [
+          {
+            "cap": 600,
+            "n": 32,
+            "word_f1": 25.069124276880622,
+            "mean_input": 573.03125,
+            "mean_total_query_input": 573.03125,
+            "unknown": 10,
+            "input_tokens": 18337,
+            "output_tokens": 230,
+            "end_to_end_input_tokens": 1716772
+          },
+          {
+            "cap": 1400,
+            "n": 32,
+            "word_f1": 25.133207909735678,
+            "mean_input": 902.71875,
+            "mean_total_query_input": 902.71875,
+            "unknown": 9,
+            "input_tokens": 28887,
+            "output_tokens": 257,
+            "end_to_end_input_tokens": 1727322
+          }
+        ],
+        "blind_review": {
+          "status": "awaiting_remaining_judgments",
+          "packet_path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/packet.json",
+          "packet_sha256": "5a6378a61d4a28d2a0e38bd123c7edfa53e4ab3c605a3199a83fb5c55506dcd2",
+          "remaining_path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/remaining.json"
+        }
+      },
+      "report_pipeline": "Remote automatic comparison exited with missing review module. The completed raw answers passed local comparison validation and a review packet was generated without running inference."
+    }
+  ],
+  "run_timing_observations": [
+    {
+      "method": "amem",
+      "started_at": "2026-12-10T19:37:43+08:00",
+      "observed_at": "2026-12-10T23:03:05+08:00",
+      "wall_elapsed_seconds": 12322,
+      "status": "running",
+      "source": "Remote process table, parent PID 2912 and worker PID 2914."
+    }
+  ],
+  "amem_local_runtime_comparison": {
+    "recorded_at_utc": "2026-12-10T15:08:36+00:00",
+    "local_cold_runs": [
+      {
+        "run": "locomo30_amem_original",
+        "dialogue": "conv-30",
+        "memory_notes": 369,
+        "author_build": {
+          "n": 738,
+          "cached": 0,
+          "seconds": 2452.022,
+          "input_tokens": 562110,
+          "output_tokens": 183584
+        }
+      },
+      {
+        "run": "official_pilot_40",
+        "dialogue": "conv-26",
+        "memory_notes": 419,
+        "author_build": {
+          "n": 838,
+          "cached": 0,
+          "seconds": 3716.65,
+          "input_tokens": 694012,
+          "output_tokens": 279382
+        }
+      },
+      {
+        "run": "official_replication_42",
+        "dialogue": "conv-42",
+        "memory_notes": 629,
+        "author_build": {
+          "n": 1258,
+          "cached": 0,
+          "seconds": 5476.504,
+          "input_tokens": 994624,
+          "output_tokens": 392680
+        }
+      },
+      {
+        "run": "official_replication_49",
+        "dialogue": "conv-49",
+        "memory_notes": 509,
+        "author_build": {
+          "n": 1018,
+          "cached": 0,
+          "seconds": 4825.246,
+          "input_tokens": 841812,
+          "output_tokens": 348796
+        }
+      }
+    ],
+    "local_three_dialogue_120_question_build": {
+      "notes": 1557,
+      "author_build_calls": 3114,
+      "author_build_model_call_seconds": 14018.4
+    },
+    "local_30_question_author_evaluator_replay": {
+      "run": "amem_native_evaluator_local",
+      "construction_cache_reads": 738,
+      "new_answering_and_rewrite_calls": {
+        "n": 60,
+        "cached": 0,
+        "seconds": 56.398,
+        "input_tokens": 136230,
+        "output_tokens": 875
+      }
+    },
+    "remote_configuration": {
+      "memory_chunks": 2545,
+      "digit_precision": "BF16",
+      "limits": {
+        "analysis": 160,
+        "evolution": 384,
+        "query": 64
+      }
+    },
+    "time_accounting": "Local timings sum recorded model-call seconds for the stated phase. Cold build and cached replay are reported separately from remote process wall time.",
+    "sources": [
+      {
+        "path": "runs/locomo30_amem_original/model_calls.json",
+        "sha256": "94b5192bd5a570b6680aa229ad0572d5b40d0d8f873f4cd0ce2b54fd68d7a404"
+      },
+      {
+        "path": "runs/locomo30_amem_original/conv-30_notes.json",
+        "sha256": "1c36e9fc9ba2b24b280ac3436c9a93344b6a83d40bd69d04278b05b34b8090da"
+      },
+      {
+        "path": "runs/official_pilot_40/author_build.json",
+        "sha256": "c8509a91bfa0a130151cc44ebf5394589b444d8121ae24ae0de1842d348687b2"
+      },
+      {
+        "path": "runs/official_pilot_40/inference.json",
+        "sha256": "e6834ec73706c055ce4ec8727ea56d056afbf2b439f83412a0d91d07eb4736bd"
+      },
+      {
+        "path": "runs/official_replication_42/author_build.json",
+        "sha256": "980302f45a751aa158d0c970e9d28f8ea5ca4ec80707321ea972077198ada885"
+      },
+      {
+        "path": "runs/official_replication_42/inference.json",
+        "sha256": "4a5d76d85705b5cfee3b1dedf573203183477c5ea0580a03c5582dbebf367ede"
+      },
+      {
+        "path": "runs/official_replication_49/author_build.json",
+        "sha256": "01fde28c6e9997afd463f550553c573f964f6d022a6a8ad3887fa704b8311053"
+      },
+      {
+        "path": "runs/official_replication_49/inference.json",
+        "sha256": "ed82367ba858e8ad53cc2d18304f515e8842440b5a9b34a0b816dcac5a139648"
+      },
+      {
+        "path": "runs/amem_native_evaluator_local/manifest.json",
+        "sha256": "130507e135156d724129dc845a8a2d62565fad6fa2faa6d90af76d0c72ad5d1b"
+      },
+      {
+        "path": "runs/amem_native_evaluator_local/model_calls.json",
+        "sha256": "8a7bdcd72bd225d47ce96b125f87c1c7fd42caa0134d8e3e3198514b84c58d6d"
+      },
+      {
+        "path": "runs/scnet-live-amem-nonchange/protocol.json",
+        "sha256": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c"
+      },
+      {
+        "path": "benchmarks/reproduction/environment.json",
+        "sha256": "ca971abd57e49f02db632bd174197de240d4b1012d5d18fe3b87ba1a71d2f688"
+      }
+    ]
+  },
+  "question_inventory": {
+    "scope": "Counts dataset Session_Questions entries, including repeated wording. The ingestion-cutoff count includes sessions up to the last ingested user-message session per selected persona. The frozen cohort is a separately sampled and de-duplicated group.",
+    "data_sha256": "8ef9ec8589eccb86f63ab3a819a9180217405351a8d5846866721ea74babe092",
+    "cohort_sha256": "dfa8e786a266043b8ed32421172c30c566ce0ee1dc72640d97846814eac05db7",
+    "all_profiles": {
+      "n": 30,
+      "total_question_entries": 3750,
+      "by_kind": {
+        "dynamic_conflict": 2946,
+        "static_conflict": 360,
+        "conditional_conflict": 444
+      }
+    },
+    "selected_profiles_full": {
+      "n": 8,
+      "total_question_entries": 1022,
+      "by_kind": {
+        "dynamic_conflict": 808,
+        "conditional_conflict": 118,
+        "static_conflict": 96
+      }
+    },
+    "selected_profiles_through_ingestion_cutoff": {
+      "total_question_entries": 989,
+      "by_kind": {
+        "dynamic_conflict": 800,
+        "conditional_conflict": 100,
+        "static_conflict": 89
+      }
+    },
+    "selected_profiles_details": [
+      {
+        "persona": 5,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 103,
+          "conditional_conflict": 15,
+          "static_conflict": 12
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 99,
+          "conditional_conflict": 10,
+          "static_conflict": 11
+        }
+      },
+      {
+        "persona": 6,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 95,
+          "conditional_conflict": 18,
+          "static_conflict": 12
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 93,
+          "conditional_conflict": 16,
+          "static_conflict": 10
+        }
+      },
+      {
+        "persona": 16,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 96,
+          "static_conflict": 12,
+          "conditional_conflict": 20
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 96,
+          "static_conflict": 12,
+          "conditional_conflict": 20
+        }
+      },
+      {
+        "persona": 18,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 96,
+          "conditional_conflict": 15,
+          "static_conflict": 12
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 96,
+          "conditional_conflict": 15,
+          "static_conflict": 12
+        }
+      },
+      {
+        "persona": 19,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 107,
+          "static_conflict": 12,
+          "conditional_conflict": 11
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 105,
+          "static_conflict": 11,
+          "conditional_conflict": 8
+        }
+      },
+      {
+        "persona": 22,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 90,
+          "static_conflict": 12,
+          "conditional_conflict": 13
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 90,
+          "static_conflict": 11,
+          "conditional_conflict": 11
+        }
+      },
+      {
+        "persona": 23,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 116,
+          "conditional_conflict": 16,
+          "static_conflict": 12
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 116,
+          "conditional_conflict": 11,
+          "static_conflict": 11
+        }
+      },
+      {
+        "persona": 26,
+        "full_profile_question_entries": {
+          "dynamic_conflict": 105,
+          "static_conflict": 12,
+          "conditional_conflict": 10
+        },
+        "question_entries_through_ingestion_cutoff": {
+          "dynamic_conflict": 105,
+          "static_conflict": 11,
+          "conditional_conflict": 9
+        }
+      }
+    ],
+    "registered_holdout": {
+      "n": 64,
+      "by_kind": {
+        "dynamic_conflict": 32,
+        "static_conflict": 16,
+        "conditional_conflict": 16
+      }
+    },
+    "current_external_baseline_cohort": {
+      "n": 32,
+      "by_kind": {
+        "static_conflict": 16,
+        "conditional_conflict": 16
+      }
+    }
+  },
+  "lightmem_blind_review": {
+    "reviewed_at_utc": "2026-12-10T15:15:02+00:00",
+    "status": "complete",
+    "rubric": "Check the requested facts against the supplied reference. Credit equivalent wording and a concise yes or no when that fully answers the question. For a change, retain the old and new values in the correct direction when the question requests both. Mark omissions, contradictions, wrong direction and Unknown as incorrect. Use ambiguous when the reference does not settle the judgment.",
+    "reviewer": "Codex reviewing anonymized replies against dataset references",
+    "reused_judgments": 76,
+    "new_judgments": 31,
+    "arms": {
+      "600": {
+        "n": 32,
+        "correct": 7,
+        "incorrect": 23,
+        "ambiguous": 2,
+        "mean_query_input_tokens": 573.03125
+      },
+      "1400": {
+        "n": 32,
+        "correct": 7,
+        "incorrect": 23,
+        "ambiguous": 2,
+        "mean_query_input_tokens": 902.71875
+      }
+    },
+    "summary_all_reviewed_arms": {
+      "history/standard@1400": {
+        "n": 32,
+        "correct": 10,
+        "incorrect": 19,
+        "ambiguous": 3
+      },
+      "history/standard@600": {
+        "n": 32,
+        "correct": 10,
+        "incorrect": 19,
+        "ambiguous": 3
+      },
+      "lightmem/standard@1400": {
+        "n": 32,
+        "correct": 7,
+        "incorrect": 23,
+        "ambiguous": 2
+      },
+      "lightmem/standard@600": {
+        "n": 32,
+        "correct": 7,
+        "incorrect": 23,
+        "ambiguous": 2
+      },
+      "predecessor/backward@1400": {
+        "n": 32,
+        "correct": 12,
+        "incorrect": 17,
+        "ambiguous": 3
+      },
+      "predecessor/backward@600": {
+        "n": 32,
+        "correct": 10,
+        "incorrect": 19,
+        "ambiguous": 3
+      }
+    },
+    "lightmem_600_to_1400": {
+      "gained_clear_correct": 2,
+      "lost_clear_correct": 2
+    },
+    "same_budget_pairs_against_our_standard": [
+      {
+        "baseline": "history/standard@600",
+        "arm": "lightmem/standard@600",
+        "kind": "all",
+        "n": 32,
+        "baseline_correct": 10,
+        "correct": 7,
+        "gained": 3,
+        "lost": 6,
+        "baseline_mean_query_input": 592.1875,
+        "mean_query_input": 573.03125,
+        "transitions": [
+          {
+            "before": "ambiguous",
+            "after": "ambiguous",
+            "n": 2
+          },
+          {
+            "before": "ambiguous",
+            "after": "correct",
+            "n": 1
+          },
+          {
+            "before": "correct",
+            "after": "correct",
+            "n": 4
+          },
+          {
+            "before": "correct",
+            "after": "incorrect",
+            "n": 6
+          },
+          {
+            "before": "incorrect",
+            "after": "correct",
+            "n": 2
+          },
+          {
+            "before": "incorrect",
+            "after": "incorrect",
+            "n": 17
+          }
+        ]
+      },
+      {
+        "baseline": "history/standard@1400",
+        "arm": "lightmem/standard@1400",
+        "kind": "all",
+        "n": 32,
+        "baseline_correct": 10,
+        "correct": 7,
+        "gained": 5,
+        "lost": 8,
+        "baseline_mean_query_input": 1390.53125,
+        "mean_query_input": 902.71875,
+        "transitions": [
+          {
+            "before": "ambiguous",
+            "after": "ambiguous",
+            "n": 1
+          },
+          {
+            "before": "ambiguous",
+            "after": "correct",
+            "n": 1
+          },
+          {
+            "before": "ambiguous",
+            "after": "incorrect",
+            "n": 1
+          },
+          {
+            "before": "correct",
+            "after": "ambiguous",
+            "n": 1
+          },
+          {
+            "before": "correct",
+            "after": "correct",
+            "n": 2
+          },
+          {
+            "before": "correct",
+            "after": "incorrect",
+            "n": 7
+          },
+          {
+            "before": "incorrect",
+            "after": "correct",
+            "n": 4
+          },
+          {
+            "before": "incorrect",
+            "after": "incorrect",
+            "n": 15
+          }
+        ]
+      }
+    ],
+    "source_files": [
+      {
+        "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/review_results.json",
+        "sha256": "9389fcffdaee7d68357352d767e9369ad7faf92a84e7d4cc4acf9041cd47816e"
+      },
+      {
+        "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/paired/paired_review.json",
+        "sha256": "3f953fdd22eab081167034e0951ff9259bb924ca413ba0da40fbac41a1a5fd80"
+      },
+      {
+        "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/packet.json",
+        "sha256": "5a6378a61d4a28d2a0e38bd123c7edfa53e4ab3c605a3199a83fb5c55506dcd2"
+      },
+      {
+        "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/decisions.json",
+        "sha256": "55a9057427de1122457095a3275fad6711965273c32ebdb405c67d3f0a8912c6"
+      },
+      {
+        "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/results.json",
+        "sha256": "31f712d40006ab02301092ebcb02fa17f9aa775864441ce0442145da1fd532af"
+      }
+    ]
+  },
+  "reader_hardware_observations": [
+    {
+      "observed_at_utc": "2026-12-10T15:31:40+00:00",
+      "model": "Qwen/Qwen3.8-27B",
+      "remote": {
+        "device": "K500SM_AI",
+        "architecture": "gfx928",
+        "reported_compute_capability": [
+          9,
+          2
+        ],
+        "total_vram_mib": 65520,
+        "used_vram_mib": 25482,
+        "available_vram_mib": 40038,
+        "active_amem_worker": 2914,
+        "transformers": "5.2.0",
+        "torch": "2.9.0+das.opt1.dtk2604",
+        "accelerate": "1.16.0"
+      },
+      "files": [
+        {
+          "format": "BF16 repository",
+          "size_gb_decimal": 55.6,
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/main"
+        },
+        {
+          "format": "official FP8 repository",
+          "size_gb_decimal": 30.9,
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8/tree/main"
+        },
+        {
+          "format": "UD-Q4_K_M GGUF text weights",
+          "size_gb_decimal": 16.6,
+          "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/main"
+        }
+      ],
+      "fp8_probe": {
+        "operation": "torch._scaled_mm on two 64x64 float8_e4m3fn tensors",
+        "status": "unsupported_in_observed_torch_runtime",
+        "error": "torch._scaled_mm is only supported on CUDA devices with compute capability >= 9.0 or 8.9, or ROCm MI300+"
+      },
+      "scope": "Read-only hardware and backend probe with A-MEM still running. Full 27B checkpoint loading and inference remain untested."
+    }
+  ],
+  "amem_evolution_performance_observations": [
+    {
+      "observed_at": "2026-12-10T23:33:47+08:00",
+      "status": "in_progress",
+      "wall_elapsed_seconds": 14164,
+      "metadata_replies": 2545,
+      "evolution_replies": 232,
+      "total_evolution_chunks": 2545,
+      "completed_evolution_retries": 223,
+      "completed_evolution_batch_seconds": 9055.7,
+      "recent_evolution_window": {
+        "batches": 10,
+        "completed_chunks": 80,
+        "retries": 80,
+        "wall_seconds": 3134.0,
+        "first_generation_seconds": 473.3,
+        "full_batch_seconds": 3107.6,
+        "validation_retry_and_other_overhead_seconds": 2634.3,
+        "median_batch_seconds": 307.5
+      },
+      "initial_reply_format_audit": {
+        "checked": 80,
+        "json_parse_errors": 80
+      },
+      "recent_raw_text_retokenization": {
+        "checked": 80,
+        "minimum": 382,
+        "maximum": 384,
+        "at_least_380": 80,
+        "configured_limit": 384
+      },
+      "projected_remaining_evolution_seconds_at_recent_rate": 90611.775,
+      "source": "Remote process table and completed A-MEM evolution receipts. Timings match plain-generation batch receipts to structured output receipts. Retokenized text lengths approximate original generation length."
+    }
+  ],
+  "amem_effective_output_observations": [
+    {
+      "observed_at": "2026-12-10T23:37:39+08:00",
+      "status": "in_progress",
+      "scope": "First 30 committed A-MEM evolution batches, 240 notes. Replayed the author JSON text cleanup and pre-action field checks against saved replies.",
+      "metadata": {
+        "replies": 2545,
+        "strict_schema_valid": 2501
+      },
+      "evolution": {
+        "stored_notes": 240,
+        "first_pass_valid": 9,
+        "retried": 231,
+        "valid_after_retry": 25,
+        "parse_valid_total": 34,
+        "parse_invalid_total": 206,
+        "recognized_update_proposals": 32,
+        "no_update_decisions": 2,
+        "proposed_strengthen": 32,
+        "proposed_update_neighbor": 20
+      },
+      "packed_answer_rows": 0,
+      "source": "Remote AMEM_EVOLVED log, structured and raw batch receipts, and pinned author memory_layer.py parser and add_note behavior.",
+      "interpretation": "Parse-invalid evolution replies fall back to storing the note without applying the proposed evolution. Counts of valid proposals do not establish that all links were accepted or that answers are correct."
+    }
+  ],
+  "amem_aborted_run": {
+    "status": "stopped_by_user",
+    "started_at": "2026-12-10T19:37:43+08:00",
+    "stopped_at": "2026-12-10T23:41:02+08:00",
+    "wall_elapsed_seconds": 14599,
+    "remote_exit_code": 143,
+    "stopped_remote_pids": {
+      "amem": 2914,
+      "hybrid_waiter": 5003,
+      "comparison_waiter": 5944
+    },
+    "registered_protocol_sha256": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c",
+    "remote_output_root": "runs/scnet-live-amem-nonchange/full",
+    "preserved_receipts": {
+      "metadata": 2545,
+      "query_rewrite": 32,
+      "evolution": 248
+    },
+    "latest_log_committed_notes_lower_bound": 240,
+    "packed_answer_rows": 0,
+    "evolution": {
+      "total_chunks": 2545,
+      "recorded": 248,
+      "strict_schema_valid": 34,
+      "strict_schema_invalid": 214,
+      "retries": 239,
+      "invalid_retokens_at_least_380": 214,
+      "median_invalid_retokens": 384,
+      "last_json_field_in_invalid_response": {
+        "new_context_neighborhood": 177,
+        "new_tags_neighborhood": 37
+      },
+      "five_neighbor_responses": {
+        "total": 208,
+        "invalid": 188,
+        "valid": 20
+      }
+    },
+    "remote_evolution_output_limit": {
+      "first_pass": 384,
+      "constrained_retry": 384
+    },
+    "previous_local_controls": {
+      "transport": "Ollama uses structured response format on the initial author request.",
+      "original_core_output_limit": 1536,
+      "official_pilot_output_limit": 2048,
+      "three_dialogue_evolution_response_median_tokens": 535,
+      "evolution_calls": 1557,
+      "response_tokens_above_384": 1362,
+      "sources": [
+        {
+          "run": "official_pilot_40",
+          "source": "runs/official_pilot_40/inference.json",
+          "sha256": "e6834ec73706c055ce4ec8727ea56d056afbf2b439f83412a0d91d07eb4736bd",
+          "evolution_calls": 419,
+          "above_384": 378
+        },
+        {
+          "run": "official_replication_42",
+          "source": "runs/official_replication_42/inference.json",
+          "sha256": "4a5d76d85705b5cfee3b1dedf573203183477c5ea0580a03c5582dbebf367ede",
+          "evolution_calls": 629,
+          "above_384": 528
+        },
+        {
+          "run": "official_replication_49",
+          "source": "runs/official_replication_49/inference.json",
+          "sha256": "ed82367ba858e8ad53cc2d18304f515e8842440b5a9b34a0b816dcac5a139648",
+          "evolution_calls": 509,
+          "above_384": 456
+        }
+      ]
+    },
+    "assessment": "Stop and retain the generation receipts. This run is an adapter failure diagnostic and has no answer-accuracy result. The shared output ceiling truncated both the initial pass and most constrained retries. A future rerun should first verify schema validity and latency on saved five-neighbor prompts."
+  },
+  "amem_evolution_2048_pilot": {
+    "finished_at": "2026-12-11T00:16:27+08:00",
+    "status": "complete",
+    "remote_exit_code": 0,
+    "result": {
+      "path": "runs/scnet-live-amem-evolution-2048-pilot/results.json",
+      "sha256": "ec0454422a034bc4ce5454a9630ee6dadbf8494d3859f0ccfbc1f474901ecd40"
+    },
+    "runner": {
+      "path": "scripts/live_amem_evolution_pilot.py",
+      "sha256": "972d46b6c37e2c3ff08fdfa1f5c895be094bd44b2819a4f3d3e5185d34ae5100"
+    },
+    "previous_protocol_sha256": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c",
+    "sample": "Previously failed five-neighbor updates, spread across rounds and batch positions.",
+    "configuration": {
+      "max_output": 2048,
+      "original_limit": 384,
+      "first_pass": "structured",
+      "do_sample": false,
+      "thinking": false,
+      "batch_size": 8,
+      "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "weights": [
+        "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+        "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+      ]
+    },
+    "first_pass_result": {
+      "replies": 8,
+      "schema_valid": 3,
+      "input_tokens": 19027,
+      "output_text_tokens": 11883,
+      "seconds": 1262.5654301382601,
+      "model_load_seconds": 114.4545247554779
+    },
+    "selected_previous_schema_valid": 0,
+    "samples": [
+      {
+        "sample": 1,
+        "valid": true,
+        "input_tokens": 2241,
+        "retokenized_output_tokens": 385,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/a9a63d5b729bcd172ee63693d76202e7b32464746d6dcc9eb9ed1f55c562fd7e.json",
+        "source_receipt_sha256": "67ddff79d7fbe3b5c3e58bc1fa5ac1891bbff315d936a3a088ef8286af058739",
+        "original_batch_position": 0,
+        "prompt_sha256": "633e2f12827b0c2ef4fdb8eb031fb4214c4bcc229c7d6e7c23684bb7330ca57a",
+        "actions": [
+          "strengthen",
+          "update_neighbor"
+        ],
+        "complete_neighbor_contexts": 1,
+        "complete_neighbor_tag_lists": 5
+      },
+      {
+        "sample": 2,
+        "valid": false,
+        "input_tokens": 2658,
+        "retokenized_output_tokens": 2048,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/a24bec6f2ea81c2711b59b879e89f628e873999d2e8c5be028fda2c4a8673fcd.json",
+        "source_receipt_sha256": "edeea4c6e636aa9fe936fc25e2ff4a4e05138fa04d3c9c62a80cfa850318def3",
+        "original_batch_position": 1,
+        "prompt_sha256": "26de5926de406eac20bfea070b1dfd0e44cf474031d7f318fffd9dd7c4347b67",
+        "json_error": "Unterminated string starting at",
+        "last_field": "new_context_neighborhood",
+        "partial_value_chars": 10898,
+        "most_repeated_8_word_phrase_count": 11,
+        "unique_8_word_phrase_fraction": 0.24920735573874445
+      },
+      {
+        "sample": 3,
+        "valid": false,
+        "input_tokens": 2281,
+        "retokenized_output_tokens": 2048,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/61f7bc8011c8da938f4e0021a11b57af842eb6c7c70a68d6ac289c1d326b47d7.json",
+        "source_receipt_sha256": "2c2c132e7810875c0d12436e6cd35646a957a9e49f947eb8620633fae4959e95",
+        "original_batch_position": 2,
+        "prompt_sha256": "a6d5f9bf4cdcd1b4355351473ad1bb25741d80f4f628f6829c026d600fb91a17",
+        "json_error": "Unterminated string starting at",
+        "last_field": "new_context_neighborhood",
+        "partial_value_chars": 11563,
+        "most_repeated_8_word_phrase_count": 13,
+        "unique_8_word_phrase_fraction": 0.16120745022479127
+      },
+      {
+        "sample": 4,
+        "valid": false,
+        "input_tokens": 2436,
+        "retokenized_output_tokens": 2048,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/811c98a947377393dae08b2cbe3400f7bb5a7d2975baaff788644bd39308f6f4.json",
+        "source_receipt_sha256": "db1711a614c74201f47d7e6ccdfb63896b18826cfa54d6fce30ed1324e915817",
+        "original_batch_position": 3,
+        "prompt_sha256": "df8d32f4bbbe9f6637fa00d654afc54daba8eac739c4aa2a30443374ee441e44",
+        "json_error": "Unterminated string starting at",
+        "last_field": "new_context_neighborhood",
+        "partial_value_chars": 11934,
+        "most_repeated_8_word_phrase_count": 55,
+        "unique_8_word_phrase_fraction": 0.0427710843373494
+      },
+      {
+        "sample": 5,
+        "valid": true,
+        "input_tokens": 2301,
+        "retokenized_output_tokens": 652,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/95315509eea4eacc361c862a7c3c77ad241b6ef8ffe4b04e7903775b949fec96.json",
+        "source_receipt_sha256": "4aee45624b2f14031137c6a8d9767fcdf9256bcda71cf0b65992f89148870b4f",
+        "original_batch_position": 4,
+        "prompt_sha256": "dc6e7e2fe8cbc92ec5d301643561903057235f02df2fc5049cc45c74ae4779e5",
+        "actions": [
+          "strengthen",
+          "update_neighbor"
+        ],
+        "complete_neighbor_contexts": 5,
+        "complete_neighbor_tag_lists": 5
+      },
+      {
+        "sample": 6,
+        "valid": true,
+        "input_tokens": 2484,
+        "retokenized_output_tokens": 606,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/3b61524f75886a1d64ad8992271c5136586842950b778dd8e51689f9d53eb29e.json",
+        "source_receipt_sha256": "57bdd4b3d604540243275719538bc3a299dcd789f411b6bdf4c743d4bac74f6c",
+        "original_batch_position": 5,
+        "prompt_sha256": "59837f018a3914ec78461f8ccceda5b4a8840b0e664a842ba3ce9cf9b7931355",
+        "actions": [
+          "strengthen",
+          "update_neighbor"
+        ],
+        "complete_neighbor_contexts": 1,
+        "complete_neighbor_tag_lists": 5
+      },
+      {
+        "sample": 7,
+        "valid": false,
+        "input_tokens": 2304,
+        "retokenized_output_tokens": 2048,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/59ee9cea8e2bad3f5876edc561776ca41ffa8581bb6d704a791d71a8185725a4.json",
+        "source_receipt_sha256": "bb536d234d3097150c2f2b18eb0ddfe61b41483a1f529c8c1098ee59c95293be",
+        "original_batch_position": 6,
+        "prompt_sha256": "af084d4b15e96e35262d6a236abe0e7d3369fb77c7a77bd135a855e59060ca87",
+        "json_error": "Unterminated string starting at",
+        "last_field": "new_context_neighborhood",
+        "partial_value_chars": 11463,
+        "most_repeated_8_word_phrase_count": 4,
+        "unique_8_word_phrase_fraction": 0.7829861111111112
+      },
+      {
+        "sample": 8,
+        "valid": false,
+        "input_tokens": 2322,
+        "retokenized_output_tokens": 2048,
+        "source_receipt": "runs/scnet-live-amem-nonchange/full/structured_receipts/1dd7e548ae690c4cf2bb5fd16978ae139ad9a6c34a48b47baf346ec06b4b683c.json",
+        "source_receipt_sha256": "49d3aebf2e270870d036a5b7db069487d1acb9fbdcdbc7a657f51a70846f6c79",
+        "original_batch_position": 7,
+        "prompt_sha256": "0143fef3de91a81d1f98b75b9548e7d09a7273ff2c02138fc18d11ad3cdcf5dc",
+        "json_error": "Unterminated string starting at",
+        "last_field": "new_context_neighborhood",
+        "partial_value_chars": 11320,
+        "most_repeated_8_word_phrase_count": 27,
+        "unique_8_word_phrase_fraction": 0.114971572962729
+      }
+    ],
+    "assessment": "Five of eight hard saved requests still exceeded the output limit inside the first neighbor-context string. The pilot measured schema validity and timing without modifying stored memories or evaluating questions.",
+    "failure_prefix_replay": {
+      "source": "CPU-only replay of saved truncated outputs through the same remote JsonSchemaParser.",
+      "field_schema": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "samples": [
+        {
+          "sample": 2,
+          "partial_string_chars": 10898,
+          "quote_allowed_after_prefix": true,
+          "object_can_end_after_prefix": false,
+          "most_repeated_8_word_phrase_count": 11
+        },
+        {
+          "sample": 3,
+          "partial_string_chars": 11563,
+          "quote_allowed_after_prefix": true,
+          "object_can_end_after_prefix": false,
+          "most_repeated_8_word_phrase_count": 13
+        },
+        {
+          "sample": 4,
+          "partial_string_chars": 11934,
+          "quote_allowed_after_prefix": true,
+          "object_can_end_after_prefix": false,
+          "most_repeated_8_word_phrase_count": 55
+        },
+        {
+          "sample": 7,
+          "partial_string_chars": 11463,
+          "quote_allowed_after_prefix": true,
+          "object_can_end_after_prefix": false,
+          "most_repeated_8_word_phrase_count": 4
+        },
+        {
+          "sample": 8,
+          "partial_string_chars": 11320,
+          "quote_allowed_after_prefix": true,
+          "object_can_end_after_prefix": false,
+          "most_repeated_8_word_phrase_count": 27
+        }
+      ],
+      "observation": "At the truncated prefix, all five strings could take a closing quote. The grammar requires a complete JSON object before EOS, and the schema does not cap a string or the number of array entries. These observations establish the position of failure, without isolating the reason for the generation model repetition."
+    }
+  },
+  "amem_qwen38_27b_case2_diagnosis": {
+    "observed_at": "2026-12-11T01:25:06+08:00",
+    "status": "single_request_diagnostic",
+    "sample": 2,
+    "frozen_input_tokens": 2658,
+    "output_limit": 2048,
+    "neighbors_requested": 5,
+    "artifact": {
+      "path": "runs/scnet-live-amem-qwen38-27b-pilot/case2-diagnosis.json",
+      "sha256": "aa3ad648c621d88ec284c6c3b49899816a0d434e9f301f434e4bc01697138380"
+    },
+    "observations": [
+      {
+        "model": "Qwen3.5-4B",
+        "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "output_text_tokens": 2048,
+        "unclosed_first_neighbor_context_chars": 10898,
+        "most_repeated_eight_word_count": 11,
+        "closing_quote_allowed": true
+      },
+      {
+        "model": "Qwen3.8-27B",
+        "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+        "output_text_tokens": 2048,
+        "unclosed_first_neighbor_context_chars": 11527,
+        "most_repeated_eight_word_count": 7,
+        "closing_quote_allowed": true
+      }
+    ],
+    "assessment": "Both models reached the output limit inside the first neighbor context. Replay through the shared JSON parser verified that a closing quote was allowed at both cutoffs. The schema permits unbounded context strings and does not enforce the requested neighbor counts. The replay locates the failure without isolating the cause of repetition.",
+    "upstream_review": {
+      "reviewed_on": "2026-12-11",
+      "repository": "https://github.com/WujiangXu/A-mem",
+      "revision": "f9a173dec325d84fcc97e7828775c7b241c33466",
+      "original_writer": "https://github.com/WujiangXu/A-mem/blob/f9a173dec325d84fcc97e7828775c7b241c33466/memory_layer.py#L819-L946",
+      "robust_writer": "https://github.com/WujiangXu/A-mem/blob/f9a173dec325d84fcc97e7828775c7b241c33466/memory_layer_robust.py#L429-L517",
+      "reports": [
+        {
+          "url": "https://github.com/WujiangXu/A-mem/issues/7",
+          "observation": "A reproducer reported malformed JSON. The author confirmed differences across backends and models."
+        },
+        {
+          "url": "https://github.com/WujiangXu/A-mem/issues/10",
+          "observation": "An Ollama reproduction reported build-time parsing failures and Table 1 score discrepancies."
+        },
+        {
+          "url": "https://github.com/WujiangXu/A-mem/issues/23",
+          "observation": "Reproducers reported empty predictions. The author added a plain-text evaluator that splits evolution decisions, link updates and neighbor edits into separate conditional calls."
+        },
+        {
+          "url": "https://github.com/WujiangXu/A-mem/issues/3",
+          "observation": "An older revision had an action-name mismatch and a nested-list mismatch. The pinned revision uses the same action name in the prompt and update branch and expects a single list of context strings."
+        }
+      ],
+      "scope": "The local pilot uses the original upstream prompt and schema at the pinned revision with a local Transformers transport. The 384-token first-run cap is a local setting. The public reports document related format and reproduction issues on different backends and inputs."
+    }
+  },
+  "amem_qwen38_27b_json_writer_pilot": {
+    "stopped_at": "2026-12-11T01:35:36+08:00",
+    "status": "partial_stopped_for_robust_writer_trial",
+    "remote_exit_code": 143,
+    "artifact": {
+      "path": "runs/scnet-live-amem-qwen38-27b-pilot/json-writer-stopped.json",
+      "sha256": "167f742a6f6cfcaf434d1dffb8464734b1e49855a6d1d2901152c7c47e1ba900"
+    },
+    "protocol": {
+      "path": "runs/scnet-live-amem-qwen38-27b-pilot/protocol-batch2.json",
+      "sha256": "bc1cd329f5c98671738d47c8109b9fd10cfbf607d7464dc417c36f1ba56acd58"
+    },
+    "model": "Qwen/Qwen3.8-27B",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "registered_requests": 8,
+    "completed_requests": 4,
+    "schema_valid": 3,
+    "both_neighbor_lists_length_five": 1,
+    "generation_seconds_completed_batches": 1629.586602076888,
+    "output_text_tokens_completed_batches": 5360,
+    "max_output": 2048,
+    "batch_size": 2,
+    "batch_size_8_attempt": "HIP out of memory during attention before any requests completed",
+    "stopping_token_ids": [248044, 248046],
+    "paired_4b_first_four": {
+      "completed_requests": 4,
+      "schema_valid": 1,
+      "both_neighbor_lists_length_five": 0
+    }
+  },
+  "amem_qwen38_27b_robust_writer_pilot": {
+    "completed_at": "2026-12-11T01:44:44+08:00",
+    "status": "completed_two_request_writer_pilot",
+    "remote_exit_code": 0,
+    "upstream_revision": "f9a173dec325d84fcc97e7828775c7b241c33466",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "artifact": {
+      "path": "runs/scnet-live-amem-qwen38-robust-pilot/results.json",
+      "sha256": "ec74c96faa0cba6a4a4602405d0e65606288cf08213cf9cb182e1ca873f73dfa"
+    },
+    "frozen_inputs_sha256": "0b202904d8d4292cf38b5bede7828ace01e0061ceb7201fb1a77da22d3546f2c",
+    "runner": "scripts/live_amem_robust_pilot.py",
+    "runner_sha256": "3d2c99f99c547a6f249a3b064309b72866e1a16681b03b9876989f586b476fc2",
+    "generation": "Qwen3.8-27B BF16, greedy, no thinking, batch size one",
+    "stage_output_limits": {
+      "decision": 256,
+      "connect": 384,
+      "update": 2048
+    },
+    "input_tokens": 8627,
+    "generated_tokens_including_eos": 237,
+    "generation_seconds": 86.0658641345799,
+    "model_load_seconds": 188.96,
+    "rows": [
+      {
+        "sample": 2,
+        "original_27b_json_valid": false,
+        "decision": "STRENGTHEN",
+        "notes_saved": 1,
+        "links": [6, 7, 8, 9],
+        "neighbor_rewrite_called": false,
+        "input_tokens": 4726,
+        "generated_tokens_including_eos": 124,
+        "generation_seconds": 48.7395786680281
+      },
+      {
+        "sample": 1,
+        "original_27b_json_valid": true,
+        "decision": "STRENGTHEN",
+        "notes_saved": 1,
+        "links": [0, 1, 3, 4],
+        "neighbor_rewrite_called": false,
+        "input_tokens": 3901,
+        "generated_tokens_including_eos": 113,
+        "generation_seconds": 37.3262854665518
+      }
+    ]
+  },
+  "amem_qwen38_27b_robust_neighbor_update_diagnostic": {
+    "completed_at": "2026-12-11T01:53:31+08:00",
+    "status": "completed_forced_update_branch_diagnostic",
+    "remote_exit_code": 0,
+    "upstream_revision": "f9a173dec325d84fcc97e7828775c7b241c33466",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "sample": 2,
+    "frozen_inputs_sha256": "0b202904d8d4292cf38b5bede7828ace01e0061ceb7201fb1a77da22d3546f2c",
+    "runner": "scripts/live_amem_robust_pilot.py",
+    "runner_sha256": "0a5bcebc1a4777cc2d9fca7ff8bf2b56ae3bc41e33c7965eb918c5c603407be5",
+    "artifact": {
+      "path": "runs/scnet-live-amem-qwen38-robust-update/results.json",
+      "sha256": "98eb8dfde0e1210b76f8b73c7e7897fb95237b5a1d4936a502dc896b6b9244cf"
+    },
+    "forced_decision": "UPDATE_NEIGHBOR",
+    "generated_calls": 1,
+    "max_update_output_tokens": 2048,
+    "input_tokens": 2377,
+    "generated_tokens_including_eos": 687,
+    "reached_output_limit": false,
+    "generation_seconds": 203.776898805052,
+    "model_load_seconds": 163.659135907888,
+    "new_note_stored": true,
+    "five_contexts_and_tag_lists_parsed": true,
+    "neighbors_updated": [8, 9, 7, 6, 4],
+    "upstream_failures": {},
+    "quality_observation": "The revised contexts for memory indices 9 and 7 share a 275-character prefix. This diagnostic verified parsing and application of the update. It did not score factual fidelity or question answering."
+  },
+  "our_qwen38_27b_nonchange_reader_swap": {
+    "status": "completed_32_questions",
+    "remote_process_started_at": "2026-12-11T02:06:22+08:00",
+    "remote_process_ended_at": "2026-12-11T02:11:47+08:00",
+    "remote_exit_code": 0,
+    "artifact": {
+      "path": "runs/scnet-live-our-32-qwen38-27b/results.json",
+      "sha256": "4b3966bc065f1b6b632726b7c0096bbf3acca81d92f4f0754e59f08a352e4f40"
+    },
+    "runner": "scripts/live_memconflict_reader_swap.py",
+    "runner_sha256": "afc04b0632a7f5c60ee16719aa900320fa220e7c249e2b2c1894b2de88f12b20",
+    "model": "Qwen/Qwen3.8-27B",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "reference_4b_results_sha256": "ad9f1002b8452a6cd92d7c34b39d94cb1cf40a977132eaf95b6f9459559c2089",
+    "cohort_sha256": "dfa8e786a266043b8ed32421172c30c566ce0ee1dc72640d97846814eac05db7",
+    "retrieval": "predecessor",
+    "reader_prompt": "backward",
+    "answer_input_cap": 600,
+    "answer_output_cap": 64,
+    "batch_size": 4,
+    "input_source": "Reused the original retrieval evidence from the saved 4B requests. Verified every request hash, evidence identifier and input token count against the 4B arm. The original encoder script was not available for a fresh build.",
+    "timing": {
+      "process_wall_seconds": 325,
+      "verified_receipt_load_seconds": 2.1372395157814026,
+      "reader_load_seconds": 218.39019963890314,
+      "generation_seconds": 45.48580761253834,
+      "fresh_index_seconds": null
+    },
+    "scoring": {
+      "answer_score_used": "Project-local word-set F1 applied to the full reference text and averaged over questions.",
+      "implementation": "scripts/natural_update_trial.py#L244",
+      "official_evaluator_used": false,
+      "official_evaluator": "https://github.com/TaoZhen1110/MemConflict/blob/ec51d5d36e87f7665d1337f3a88cbde95fc2a964/Evaluation/eval_scoring.py#L430-L467",
+      "official_answer_rubric": "The LLM judge rates static-conflict answers as 0, 0.5 or 1, and conditional-conflict answers as 0 or 1, using semantic correctness."
+    },
+    "words_f1_100": {
+      "qwen3_5_4b": 17.322059109998914,
+      "qwen3_8_27b": 13.34107569181372
+    },
+    "unknown_answers": {
+      "qwen3_5_4b": 9,
+      "qwen3_8_27b": 14
+    },
+    "by_kind": {
+      "conditional_conflict": { "questions": 16, "qwen3_5_4b_f1": 16.17, "qwen3_8_27b_f1": 16.11 },
+      "static_conflict": { "questions": 16, "qwen3_5_4b_f1": 18.47, "qwen3_8_27b_f1": 10.57 }
+    },
+    "paired_word_f1": { "improved": 5, "declined": 10, "tied": 17 },
+    "input_tokens_per_model": 18680,
+    "retokenized_output_tokens": {
+      "qwen3_5_4b": 161,
+      "qwen3_8_27b": 88
+    },
+    "score_decrease_diagnostic": {
+      "method": "Group the 32 paired answers by Unknown status, then inspect the supplied evidence for each of the six newly unanswered questions.",
+      "average_f1_point_contributions": [
+        { "transition": "4B answer to 27B Unknown", "questions": 6, "contribution": -4.7249 },
+        { "transition": "4B Unknown to 27B answer", "questions": 1, "contribution": 0.0 },
+        { "transition": "Both answered", "questions": 17, "contribution": 0.7439 },
+        { "transition": "Both Unknown", "questions": 8, "contribution": 0.0 }
+      ],
+      "newly_unanswered_evidence_review": [
+        { "case": [6, 27, "Q_003"], "assessment": "Explicit support in turn 1007 for pepperoni at casual meals at work." },
+        { "case": [5, 12, "Q_001"], "assessment": "Explicit support in turn 160 for hot cocoa during late-night writing. The 4B answer also borrows the book-club condition from a green-tea turn." },
+        { "case": [26, 13, "Q_001"], "assessment": "Turns 50 and 562 claim different birthplaces. The 4B response Vancouver is listed as the conflicting value in the reference, where its token overlap still earns 10.53 F1." },
+        { "case": [23, 25, "Q_001"], "assessment": "Turn 313 gives William H. Jones. Turn 1111 reports family paperwork naming someone else." },
+        { "case": [16, 40, "Q_001"], "assessment": "The retrieved Bachelor of Arts degree belongs to the user's mother in turn 1105. The context does not establish the user's degree." },
+        { "case": [23, 49, "Q_001"], "assessment": "The evidence mentions multiple universities in different contexts without unambiguous confirmation of the user's university. The 4B answer lists all three and gets word overlap with both university names in the reference." }
+      ],
+      "scorer_example": {
+        "case": [18, 51, "Q_001"],
+        "qwen3_5_4b_answer": "No; the user's birth records list the mother as unknown.",
+        "qwen3_8_27b_answer": "Yes",
+        "reference_designated_value": "Yes",
+        "qwen3_5_4b_f1": 34.48,
+        "qwen3_8_27b_f1": 9.52,
+        "observation": "The reference explains both conflicting reports, causing the longer answer with the opposite designated value to get higher word overlap. The retrieved evidence for this case does not independently establish the designated value."
+      }
+    }
+  }
+}

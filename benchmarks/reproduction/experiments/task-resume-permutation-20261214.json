@@ -1,0 +1,36 @@
+{
+  "status": "Post hoc control diagnostic. All original rows and outcomes retained.",
+  "recorded": "2026-12-14T20:34:41.083438+08:00",
+  "seconds": 0.08167839999987336,
+  "setup": "For each example permute only the links between view and accepted reusable runs. Fix task counts, order, marginal view frequency, state changes and request. Enumerate all distinct assignments including the original. Average within each example before averaging examples. No significance test or natural traffic estimate. One-view ties cannot be shuffled.",
+  "n": 104,
+  "counts": {
+    "20": 96,
+    "1": 8
+  },
+  "expected_correct": 64.0,
+  "by_category": {
+    "paired_history": 0.5,
+    "change_view": 0.5,
+    "no_cue": 1.0,
+    "tie": 1.0,
+    "scope": 0.5,
+    "temporary_distraction": 0.5,
+    "explicit_priority": 1.0,
+    "persistent_vs_once": 0.5,
+    "unresolved_failure": 0.5,
+    "after_fix": 0.5,
+    "diagnose": 0.5,
+    "new_override": 0.5,
+    "already_running": 0.5
+  },
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "model_calls": 0,
+  "api_cny": 0,
+  "build_calls": 0,
+  "primary": "3a56936c56a4b709023cf02d4b5435a9312f887bd6ab95eac92b12cceb4fc960",
+  "artifacts": {
+    "runs/task-resume-dev-20261214/exhaustive-permutation.json": "f1aac2332c72dd68a9848d1698b4650e8b098e06761b88a0d6cfe7efd4fd6820"
+  }
+}

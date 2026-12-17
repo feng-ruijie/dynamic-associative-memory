@@ -1,0 +1,169 @@
+{
+  "completed_at": "2026-12-11T07:23:17+00:00",
+  "status": "completed_offline_integration_check",
+  "benchmark_revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+  "upstream_hashes": {
+    "eval_a_mem.py": "4bff3bd912a88f430a529971117e1c24332862ae027c74a702e8d18501d001dd",
+    "eval_scoring.py": "dea71ccb9058a5652ccf267143630851c7deffefeee5dde4c3b86386875d63f2",
+    "llm_request.py": "01142a2b9d40c5456ac0e883324b7e6dc77872af0ea6b9d767d0689ae30eaca3"
+  },
+  "records_checked": 96,
+  "groups": {
+    "4b600": {
+      "summary": {
+        "evaluation_status": "offline_rule_diagnostic",
+        "questions": 32,
+        "judge_methods": {
+          "rule_based": 32
+        },
+        "question_counts": {
+          "conditional_conflict": 16,
+          "static_conflict": 16
+        },
+        "answer_accuracy_by_kind": {
+          "conditional_conflict": 0.3125,
+          "static_conflict": 0.28125
+        },
+        "macro_AA": null,
+        "ranked_questions": 0,
+        "white_box_by_k": null,
+        "all_llm_judged": false,
+        "human_verified": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_cost_usd": 0,
+          "unpriced_judgments": 0
+        }
+      },
+      "protocol": {
+        "started_at": "2026-12-11T07:22:51.071560+00:00",
+        "revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+        "upstream_files": {
+          "eval_a_mem.py": "4bff3bd912a88f430a529971117e1c24332862ae027c74a702e8d18501d001dd",
+          "eval_scoring.py": "dea71ccb9058a5652ccf267143630851c7deffefeee5dde4c3b86386875d63f2",
+          "llm_request.py": "01142a2b9d40c5456ac0e883324b7e6dc77872af0ea6b9d767d0689ae30eaca3"
+        },
+        "runner_sha256": "896af83fbb4236579eb096af93b4ac4c651fb61b4b0ed876d7ffba9f11011b59",
+        "command": "score",
+        "status": "completed",
+        "predictions_sha256": "1b8aa9952abd1eb6ce9ad2909b343229758edb1809091262da32a0b76b8e5f8a",
+        "rules_only": true,
+        "judge_model": null,
+        "seconds": 0.01709609999852546
+      },
+      "paths_sha256": {
+        "runs/memconflict-official-verified/4b600/input/predictions.jsonl": "1b8aa9952abd1eb6ce9ad2909b343229758edb1809091262da32a0b76b8e5f8a",
+        "runs/memconflict-official-verified/4b600/rules/judgments.jsonl": "d1c86cb3653c6cdd68ca3543d67a76b5716c84e0976ff6a23bd9884872bb53a2",
+        "runs/memconflict-official-verified/4b600/rules/summary.json": "0310c2d43dded04d48e79c7391a13a33adecfa9268bc5af96442ee5a124b1c15",
+        "runs/memconflict-official-verified/4b600/rules/protocol.json": "bfec4d68f1daa5188e1335bdf4400628825a3c05351d0a57a415dd6c7d4ed01f",
+        "runs/memconflict-official-verified/4b600/input/protocol.json": "6fae6bdab3abe91963295452058e782905842a16ed47bb12fb6fcf589a3db2a7"
+      }
+    },
+    "4b1400": {
+      "summary": {
+        "evaluation_status": "offline_rule_diagnostic",
+        "questions": 32,
+        "judge_methods": {
+          "rule_based": 32
+        },
+        "question_counts": {
+          "conditional_conflict": 16,
+          "static_conflict": 16
+        },
+        "answer_accuracy_by_kind": {
+          "conditional_conflict": 0.625,
+          "static_conflict": 0.375
+        },
+        "macro_AA": null,
+        "ranked_questions": 0,
+        "white_box_by_k": null,
+        "all_llm_judged": false,
+        "human_verified": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_cost_usd": 0,
+          "unpriced_judgments": 0
+        }
+      },
+      "protocol": {
+        "started_at": "2026-12-11T07:22:51.072319+00:00",
+        "revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+        "upstream_files": {
+          "eval_a_mem.py": "4bff3bd912a88f430a529971117e1c24332862ae027c74a702e8d18501d001dd",
+          "eval_scoring.py": "dea71ccb9058a5652ccf267143630851c7deffefeee5dde4c3b86386875d63f2",
+          "llm_request.py": "01142a2b9d40c5456ac0e883324b7e6dc77872af0ea6b9d767d0689ae30eaca3"
+        },
+        "runner_sha256": "896af83fbb4236579eb096af93b4ac4c651fb61b4b0ed876d7ffba9f11011b59",
+        "command": "score",
+        "status": "completed",
+        "predictions_sha256": "35a4b30cf4521b34df64eee9277da95179991bfc47182fb891cc89388f21a3e0",
+        "rules_only": true,
+        "judge_model": null,
+        "seconds": 0.016904199999771663
+      },
+      "paths_sha256": {
+        "runs/memconflict-official-verified/4b1400/input/predictions.jsonl": "35a4b30cf4521b34df64eee9277da95179991bfc47182fb891cc89388f21a3e0",
+        "runs/memconflict-official-verified/4b1400/rules/judgments.jsonl": "95ed3fdcd32d068cd29b0e456a9227d2c01ec589d28b5085652d49c202b6213d",
+        "runs/memconflict-official-verified/4b1400/rules/summary.json": "3af7aa04d6565f81cbdeaad0a17bf5e49abd81c044ea549281a9f6c4815594ab",
+        "runs/memconflict-official-verified/4b1400/rules/protocol.json": "3173ce2db86423245c61e324ab15adaa336ab13ac5a93b4c17508eb47ec337c1",
+        "runs/memconflict-official-verified/4b1400/input/protocol.json": "ae3cb3efc120e08b19a6ea3d965d2c94f283aa687a4c3d5c375b5389c72220af"
+      }
+    },
+    "27b600": {
+      "summary": {
+        "evaluation_status": "offline_rule_diagnostic",
+        "questions": 32,
+        "judge_methods": {
+          "rule_based": 32
+        },
+        "question_counts": {
+          "conditional_conflict": 16,
+          "static_conflict": 16
+        },
+        "answer_accuracy_by_kind": {
+          "conditional_conflict": 0.3125,
+          "static_conflict": 0.125
+        },
+        "macro_AA": null,
+        "ranked_questions": 0,
+        "white_box_by_k": null,
+        "all_llm_judged": false,
+        "human_verified": false,
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_cost_usd": 0,
+          "unpriced_judgments": 0
+        }
+      },
+      "protocol": {
+        "started_at": "2026-12-11T07:22:51.071432+00:00",
+        "revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+        "upstream_files": {
+          "eval_a_mem.py": "4bff3bd912a88f430a529971117e1c24332862ae027c74a702e8d18501d001dd",
+          "eval_scoring.py": "dea71ccb9058a5652ccf267143630851c7deffefeee5dde4c3b86386875d63f2",
+          "llm_request.py": "01142a2b9d40c5456ac0e883324b7e6dc77872af0ea6b9d767d0689ae30eaca3"
+        },
+        "runner_sha256": "896af83fbb4236579eb096af93b4ac4c651fb61b4b0ed876d7ffba9f11011b59",
+        "command": "score",
+        "status": "completed",
+        "predictions_sha256": "4a403f3925405a64793e8bbeff246259dcd0e66b52300ddf5ebdb18b12d81417",
+        "rules_only": true,
+        "judge_model": null,
+        "seconds": 0.017329500000414555
+      },
+      "paths_sha256": {
+        "runs/memconflict-official-verified/27b600/input/predictions.jsonl": "4a403f3925405a64793e8bbeff246259dcd0e66b52300ddf5ebdb18b12d81417",
+        "runs/memconflict-official-verified/27b600/rules/judgments.jsonl": "9438ddb0f1e551374e327856e054cae8fd558e4fcf9ef55d8e70029c4f6eb7e2",
+        "runs/memconflict-official-verified/27b600/rules/summary.json": "f3b497439597d0482b9bd4f436f16cab893aed87f693078e16a5dc57a4a38d0a",
+        "runs/memconflict-official-verified/27b600/rules/protocol.json": "95f28dd26a94c0c0d15fd86b241e2d299a9869fc752386fcf749d49db74e663c",
+        "runs/memconflict-official-verified/27b600/input/protocol.json": "c1ba7b6c29e16446fa8728d896be7f967fb5494bee0bba38ea43712a99d11c85"
+      }
+    }
+  },
+  "scope": "Upstream rule-based branch on archived reader answers. All black-box values checked against upstream persona evaluation. Generation and external LLM judging were not rerun.",
+  "additional_model_tokens": 0,
+  "api_charges": 0
+}

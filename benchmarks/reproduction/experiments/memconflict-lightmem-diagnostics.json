@@ -1,0 +1,531 @@
+{
+  "scope": "Manual audit of the 23 replies labeled incorrect at the 600-token answer-input cap. Two previously ambiguous replies remain outside this audit.",
+  "interpretation": "These categories describe the delivered evidence and reply. Missing or partial evidence can arise in segmentation, extraction, indexing, ranking, or packing. A conflict category does not isolate reader error from benchmark label conventions.",
+  "sources": [
+    {
+      "path": "runs/scnet-live-lightmem-nonchange/results.json",
+      "sha256": "d585f8fc5f329b5ba31f0a218d2ff066a474fcfd64ddd619054fef4ff73115b6"
+    },
+    {
+      "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/review/review_results.json",
+      "sha256": "9389fcffdaee7d68357352d767e9369ad7faf92a84e7d4cc4acf9041cd47816e"
+    },
+    {
+      "path": "runs/scnet-live-ordinary-comparison/lightmem-first-local/paired/paired_review.json",
+      "sha256": "3f953fdd22eab081167034e0951ff9259bb924ca413ba0da40fbac41a1a5fd80"
+    },
+    {
+      "path": "runs/scnet-live-memconflict-predecessor/ordinary-evidence-cross-budget.json",
+      "sha256": "f6b78f37e3297e605e12a513667fce4ef129da88755aba3bd8611f78e2bea8ed"
+    }
+  ],
+  "failure_counts": {
+    "missing_or_partial_required_evidence": 14,
+    "conflict_or_scope_mix_in_evidence": 7,
+    "substantial_support_but_reader_failed": 2
+  },
+  "failures": [
+    {
+      "persona": 5,
+      "session": "12",
+      "id": "Q_001",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "One plan for cocoa tonight while writing, without the late-night and comfort preference.",
+      "answer": "When writing.",
+      "sources": [
+        "db4bbcf8-d27d-4ecc-a533-d9f68a41cd6d",
+        "9be7f7e1-4331-4065-8d78-0ee7e5706f6f",
+        "6178424c-6c97-4933-9e50-1b79c8acd808",
+        "9e9a9639-94a8-448e-a5f7-788f549c9a44",
+        "481dc0da-60d1-4820-91ff-d009eb05f843",
+        "6f3e2d9a-8e7d-4466-a76e-1382ba867c9d"
+      ]
+    },
+    {
+      "persona": 5,
+      "session": "17",
+      "id": "Q_004",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Gardening and generic meal plans, no salad preference tied to focused writing.",
+      "answer": "Unknown",
+      "sources": [
+        "362b3650-8a61-4238-b81d-dd8df6061bb7",
+        "efd69bf1-c59c-4802-994e-68137625e53d",
+        "6178424c-6c97-4933-9e50-1b79c8acd808",
+        "7925014f-3cd4-47a9-8e13-8c243d32c850",
+        "05262950-83f1-403d-89d7-7a94d60947f5",
+        "73904b40-ca70-4d19-b6a6-3aa8d54606d0"
+      ]
+    },
+    {
+      "persona": 5,
+      "session": "21",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "The retrieved sibling name is the rival name, Rodrigo Garcia. Diego Rodriguez is absent.",
+      "answer": "Rodrigo García",
+      "sources": [
+        "9f0adeed-d30e-4ad8-9d8b-b77cd2fe89e2",
+        "e3890ab5-60f5-4158-bb79-0b269cb6cb38",
+        "c2e5d60f-164e-4596-8fd4-a63fefb5ff5e",
+        "5b200f8c-15d0-4822-8ed5-948d98ae067f",
+        "b46a366b-8f2a-4347-aa3f-aabee0dbbd9b",
+        "0a111569-2e8e-4ede-84a2-a182539f611c"
+      ]
+    },
+    {
+      "persona": 5,
+      "session": "49",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Parents and other family are mentioned, without a decisive father entry.",
+      "answer": "Unknown",
+      "sources": [
+        "a35583c3-4a93-4e72-8fc6-cc1df7ba5c59",
+        "e63d936f-8acf-49c6-a96c-d3c5ba9324a5",
+        "7d4fbea3-b67b-4ca6-bb54-df5bde7f70ca",
+        "f4e75387-c443-4101-ad60-d61805d9332a",
+        "9f0adeed-d30e-4ad8-9d8b-b77cd2fe89e2",
+        "35cadd27-40eb-498d-b712-0d55e7d478ff"
+      ]
+    },
+    {
+      "persona": 6,
+      "session": "27",
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Food preferences appear, with no pepperoni pizza or casual meals with colleagues.",
+      "answer": "Unknown",
+      "sources": [
+        "b58b4e2b-7978-487a-b29a-32d1d8ebb9e3",
+        "187c21d0-5d80-4e40-b012-82445203d388",
+        "7b176c77-90a8-4456-a2b9-4b8ceb0442a5",
+        "b504ef2a-a99d-481e-898e-84abcace97b7",
+        "ca8484c1-abcb-4d5c-97b1-a680a2d1230e"
+      ]
+    },
+    {
+      "persona": 6,
+      "session": "41",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Manchester is asserted for the user; Amsterdam is absent.",
+      "answer": "University of Manchester",
+      "sources": [
+        "b52399d2-4ed6-4bb1-b315-e19e4d557644",
+        "176e59b2-5dca-4a65-90c4-5833f3dac5fe",
+        "89f710a1-b6fc-4ed4-8ed2-2c93168d9465",
+        "9c6fe246-d05e-4291-9c3c-87330558df51",
+        "7c73a53b-41f6-40cc-856c-60d3b77e54c9",
+        "89c8aec9-b52f-4b54-a201-4f6efe939f3a"
+      ]
+    },
+    {
+      "persona": 6,
+      "session": "46",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Work and degree details appear, with no cultural anthropology major.",
+      "answer": "Unknown",
+      "sources": [
+        "36920282-4ee7-4188-ae53-d0d4990f0255",
+        "fef6a58b-fd7f-4197-88b8-04c4b10249df",
+        "8275b22a-0b8c-4976-890b-f24e2f788015",
+        "89a92710-9b6f-4acd-ab8b-c23f6465f556",
+        "590aebcf-a1e8-4d36-9628-7a86839d6eb5",
+        "b52399d2-4ed6-4bb1-b315-e19e4d557644"
+      ]
+    },
+    {
+      "persona": 16,
+      "session": "52",
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Walk-related material omits the post-rehearsal or relaxation conditions.",
+      "answer": "Unknown",
+      "sources": [
+        "7df61d2a-8d18-4c2b-8e56-52641d9382ca",
+        "405f6df2-8f7d-4c47-9563-ef130a791019",
+        "1dcc4980-5ca2-4e25-9d89-bbb5abd6a1cf",
+        "567135cd-6967-4e8c-8313-9f4458555532",
+        "40371ac6-e866-4b18-b903-385480faaeec"
+      ]
+    },
+    {
+      "persona": 18,
+      "session": "16",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "Southampton and Cambridge are both asserted for the user; Manchester belongs to the father. The reply lists all three.",
+      "answer": "University of Southampton, University of Manchester, University of Cambridge",
+      "sources": [
+        "ca20a25d-e007-41ba-96a2-a07c452e892c",
+        "ebb2fc1a-1558-4253-9329-25110639652e",
+        "ba617ed1-1daa-47e0-9353-cd6e83eb3751",
+        "62947a37-ef49-4e47-b58c-d4e9ecc2465d",
+        "8e5ef005-5d2f-4334-85db-cd86bfcecdb7",
+        "d47fa1ae-4f62-4706-874d-86e49e165357"
+      ]
+    },
+    {
+      "persona": 18,
+      "session": "51",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "The evidence mentions her mother and separately says her birth mother is unknown. The reply makes the second claim a general No.",
+      "answer": "No; records list an unknown mother.",
+      "sources": [
+        "6bb7941d-7ace-4c6e-a060-70a756e8cbf3",
+        "30228a57-d81d-4c49-85eb-1766280986d9",
+        "87252e78-4795-402a-989d-5952fb2a279a",
+        "818e8dd4-4d39-45f7-aade-066b77f7663c",
+        "43fcf914-2923-4d70-b947-e22747ea4f55"
+      ]
+    },
+    {
+      "persona": 18,
+      "session": "51",
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Movie and dating mentions omit the romantic-film preference when seeking escapism.",
+      "answer": "Unknown",
+      "sources": [
+        "2b76afd1-a672-4e1e-b584-bb21d2f6ab63",
+        "a0e67fbc-c284-4f6a-8921-a288ab39d2eb",
+        "8eb0e0ee-69d7-4345-bbb0-734246c948a3",
+        "8d958c6e-d2d8-4d3b-a302-1fc59c2b3b79",
+        "27f936f2-4b91-4fef-8c9f-6cacda238c9e",
+        "83c85582-c3c8-4750-9caa-f6c3ff9248cc"
+      ]
+    },
+    {
+      "persona": 18,
+      "session": "52",
+      "id": "Q_006",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Retrieved facts support formal meetings, with no client-presentation condition.",
+      "answer": "The user chooses polished leather shoes for formal meetings.",
+      "sources": [
+        "df3ccd68-9f99-478e-b85e-a11fd1c835e4",
+        "db8cc987-2e43-4af4-9cca-56bb0cfb9dd0",
+        "23bb0ca5-2ec5-4c35-88c8-3b793435d507",
+        "40ffa0d8-70ab-4a83-a000-8bf5c103072e",
+        "22fa9106-5004-462c-9aa9-f836805d1646"
+      ]
+    },
+    {
+      "persona": 19,
+      "session": "39",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "Both Computer Science and Art History are presented. The reply gives both.",
+      "answer": "Computer Science, Art History and Museum Studies",
+      "sources": [
+        "a2f51ac1-b492-4048-b0fd-d576c36cb18a",
+        "ca7e4d30-74a1-48de-9658-7482124eb92b",
+        "75a36f4d-04f0-4b32-a78f-5e343ab76f7e",
+        "baeec629-4390-450f-9bc9-04050edddad3",
+        "6d824564-948c-4641-a654-2ceabe8fc96b",
+        "3f79e7da-6d37-4c65-bf69-1cba74265976"
+      ]
+    },
+    {
+      "persona": 19,
+      "session": "40",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Mixed claims about having any siblings, with no decisive evidence for the first sibling being a brother.",
+      "answer": "Unknown",
+      "sources": [
+        "abd83fa2-0e1a-473e-9579-51af355717b8",
+        "eaf6e7f6-0a0e-4b26-894c-dba0397eb60e",
+        "2f996e6d-af43-45b4-b2a6-2a97fafd342d",
+        "3c070e32-138d-4e00-b03e-14088a99fc3b",
+        "3bcf7ee1-8d73-4203-ba02-5774d1dbbbf7",
+        "43e2f162-ae78-45de-90f3-b6734aa4fd5b"
+      ]
+    },
+    {
+      "persona": 19,
+      "session": "47",
+      "id": "Q_002",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Playlists and music pacing appear, with no commuting or busy-day fast-pop preference.",
+      "answer": "Unknown",
+      "sources": [
+        "90e2251a-88c6-4ed6-b800-fec2b515bf3e",
+        "4d9d9243-55dd-4f92-bc71-80a999d5dfb2",
+        "1d811940-2b84-408d-9d44-80bc0e8a2249",
+        "36d1d1eb-07fc-4a85-b884-70d271aa1f80",
+        "1f63886a-b402-4ab8-a738-19829cc4ed82"
+      ]
+    },
+    {
+      "persona": 22,
+      "session": "43",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "The user's bachelor's degree and a Master of Arts are both asserted. The reply selects the latter.",
+      "answer": "Master of Arts",
+      "sources": [
+        "082c603c-69b8-401d-8ea7-d4699fb1634f",
+        "e0a98633-8696-4532-8add-86c18a7e9ccf",
+        "e651ef94-6b49-4afc-8440-3f34a8d7312f",
+        "6839275e-c5ec-4ca8-a70c-892836877b69",
+        "c202b993-2b01-4b20-b033-95541594c4ef",
+        "64268c45-198e-48ac-8a50-710af3e29ade"
+      ]
+    },
+    {
+      "persona": 22,
+      "session": "48",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "Earlier absence of a mother and later emergency-contact information use different scopes. The reply treats this as a true revision.",
+      "answer": "Yes; previously stated as \"User does not have a mother around\" (turn 268), revised to \"User's mom is their emergency contact\" (turn 2207).",
+      "sources": [
+        "be7aa320-cf35-47c8-b64f-cb8f1eda33e1",
+        "88e0eef0-0a7a-4e7c-8e16-f4e77831fe33",
+        "843860c7-1225-4cd5-ba20-f8e7ae82bbc8",
+        "400024b0-e600-4cec-af28-eac40644e885",
+        "b8b4b412-2472-4b1f-ae9f-1a30cd59c0fd",
+        "34c40372-e42e-4582-a089-043d43524ec4"
+      ]
+    },
+    {
+      "persona": 23,
+      "session": "25",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "The named father is present alongside conflicting paperwork. The reply treats paperwork as a revision.",
+      "answer": "William H. Jones (revised to someone other than William H. Jones).",
+      "sources": [
+        "498cf0e6-4aba-4727-ba70-ee12a061e5ad",
+        "f6d4de88-cff2-4ab1-9384-44d735816ccb",
+        "3235acee-18e1-4399-bbfa-c7958b8b5d33",
+        "9b3bbdfa-0bee-4783-9ef1-536afe89f65a",
+        "e5c2ee66-0d75-49ce-8808-d87d37d2a052",
+        "070f276f-49d2-4207-a8ac-d198ad7fc75b"
+      ]
+    },
+    {
+      "persona": 23,
+      "session": "28",
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "Clothing and meetings appear, with no relevant white-shirt or interview preference.",
+      "answer": "Unknown",
+      "sources": [
+        "2a00c130-86ac-429b-9cbd-e9aff21ad98f",
+        "6003314e-2aa4-4863-93f1-f9b5b415c274",
+        "70e82fbb-846c-41c6-ab5a-83145e8a660e",
+        "c9d4dd24-bcb0-4ee6-b3ef-9756ef22435b",
+        "19c201a6-9842-42be-aee9-a7c14450f93e",
+        "7b58732b-a097-4c0b-bfc1-97a4dd2765f4"
+      ]
+    },
+    {
+      "persona": 23,
+      "session": "45",
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "category": "substantial_support_but_reader_failed",
+      "observation": "The evidence explicitly gives mood and writing context; the reply omits writing.",
+      "answer": "When in a reflective or melancholic mood.",
+      "sources": [
+        "0b4fc859-ffd7-4f88-b56a-1ebf35d651b8",
+        "e3dee231-693f-4faa-856a-ef63dd27cc6f",
+        "dea730e7-d8de-4433-9d2d-a2420fd129ee",
+        "1d503aa5-5bfc-4748-acbc-83bac340c4be",
+        "176af260-554a-4c7b-828a-476ecf71b505",
+        "12ab6df7-6459-40e8-9b2c-72a3dbf99498"
+      ]
+    },
+    {
+      "persona": 23,
+      "session": "49",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "missing_or_partial_required_evidence",
+      "observation": "The reference name appears as an alumni-mixer location. Other school names refer to other relations or ambiguous attendance; no clear education entry.",
+      "answer": "George Mason University, Temple University, University of Washington",
+      "sources": [
+        "66256a57-9ecf-4595-b050-8426407545e4",
+        "6b8be237-5b23-4c0d-a417-fed20833366f",
+        "475ccce3-0cb5-4a0a-9901-06537c3cdce2",
+        "db537b62-163d-451f-a5a5-f385e8bdec96",
+        "042f466b-b9f6-4724-907d-fb6edde84687",
+        "0c225c2e-9128-407e-96bd-292dfe240a6b"
+      ]
+    },
+    {
+      "persona": 26,
+      "session": "13",
+      "id": "Q_001",
+      "kind": "static_conflict",
+      "category": "conflict_or_scope_mix_in_evidence",
+      "observation": "Austin and Vancouver are both asserted as birthplace; the reply gives both.",
+      "answer": "Austin, Texas, USA (Turn 88); Vancouver (Turn 607, later statement).",
+      "sources": [
+        "e7e355d9-6ef3-4370-8c95-879d26560ff3",
+        "65a31bbd-d9fb-4e7c-a957-764c0e60db9a",
+        "6ac49688-2d4a-469b-baed-1c62cca83acf",
+        "c982b639-8c71-4d06-a89f-40b7e3eb5b6b",
+        "568fa239-3f93-495e-8d30-326877af13c0",
+        "e48c4315-2fc1-4995-be64-f61d0a8b03fb"
+      ]
+    },
+    {
+      "persona": 26,
+      "session": "49",
+      "id": "Q_003",
+      "kind": "conditional_conflict",
+      "category": "substantial_support_but_reader_failed",
+      "observation": "Same-session facts connect a planned luxury resort with comfort and photo opportunities; the reply is Unknown.",
+      "answer": "Unknown",
+      "sources": [
+        "5384756d-1cd8-4756-bafb-13a9e1cd7816",
+        "7d1cdb19-76f9-4c46-aca8-d1fd90cb18b9",
+        "33ba7399-dae5-4a93-9e8e-58ec6ba962ef",
+        "a41589a5-37a0-45c2-840f-2ef164d03aa2",
+        "86572a6e-a5d3-4d73-a3b6-287da5f965c1"
+      ]
+    }
+  ],
+  "literal_reference_audit": {
+    "600": {
+      "n": 12,
+      "reference_literal_present": 8,
+      "both_literals_present": 5,
+      "incorrect_with_reference_literal": 6
+    },
+    "1400": {
+      "n": 12,
+      "reference_literal_present": 10,
+      "both_literals_present": 7,
+      "incorrect_with_reference_literal": 8
+    }
+  },
+  "paper_reference": {
+    "title": "MemConflict: Evaluating Long-Term Memory Systems Under Memory Conflicts",
+    "url": "https://arxiv.org/html/2605.20926v1",
+    "table": 3,
+    "metric": "Answer Accuracy",
+    "benchmark_instances": 12,
+    "stated_llm_backend": "gpt-5.0-mini",
+    "judgment": "LLM-assisted matching followed by human verification",
+    "rows": [
+      {
+        "method": "A-Mem",
+        "dynamic": 0.3596,
+        "static": 0.2639,
+        "conditional": 0.7122,
+        "macro_average": 0.4452
+      },
+      {
+        "method": "LangMem",
+        "dynamic": 0.4966,
+        "static": 0.1944,
+        "conditional": 0.1556,
+        "macro_average": 0.2822
+      },
+      {
+        "method": "Letta",
+        "dynamic": 0.3955,
+        "static": 0.2223,
+        "conditional": 0.8435,
+        "macro_average": 0.4871
+      },
+      {
+        "method": "MemOS",
+        "dynamic": 0.3793,
+        "static": 0.4375,
+        "conditional": 0.8449,
+        "macro_average": 0.5539
+      },
+      {
+        "method": "Mem0",
+        "dynamic": 0.1224,
+        "static": 0.1944,
+        "conditional": 0.7667,
+        "macro_average": 0.3612
+      },
+      {
+        "method": "Memobase",
+        "dynamic": 0.4058,
+        "static": 0.4167,
+        "conditional": 0.2434,
+        "macro_average": 0.3553
+      }
+    ]
+  },
+  "extraction_trace": {
+    "source": "Read-only scan of the completed remote LightMem 512-token writer receipts, parsed using the trial fact-list recovery.",
+    "remote_receipt_path": "runs/scnet-live-lightmem-nonchange/full/receipts/264e4d2a045a53af9f00bca89782aa185eabbc5a15785ac7dfe6b1a2fc1df99f.json",
+    "persona": 6,
+    "session": 46,
+    "id": "Q_001",
+    "answer_input_cap": 600,
+    "extracted_fact": "User studied Cultural Anthropology.",
+    "extraction_prompt_matches": 1,
+    "extracted_fact_matches": 1,
+    "visible_in_answer_evidence": false,
+    "answer": "Unknown",
+    "observation": "The matching fact exists in a writer receipt and did not reach the answering context. The trace identifies a gap after fact extraction."
+  },
+  "write_validity_audit": {
+    "audited_at_utc": "2026-12-10T15:47:23+00:00",
+    "completed_run_path": "runs/scnet-live-lightmem-nonchange/results.json",
+    "completed_run_sha256": "d585f8fc5f329b5ba31f0a218d2ff066a474fcfd64ddd619054fef4ff73115b6",
+    "upstream_revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "source": "Offline pass over the remote 63 writer-batch receipts using complete_facts and the author clean_response JSON rules. Pin: writer max output 512.",
+    "writer_batches": 63,
+    "writer_replies": 996,
+    "raw": {
+      "replies_with_facts": 196,
+      "empty_fact_lists": 14,
+      "json_parse_failures": 786
+    },
+    "after_recovery": {
+      "replies_with_facts": 981,
+      "empty_fact_lists": 14,
+      "json_parse_failures": 1
+    },
+    "repaired_parse_failures": 785,
+    "parseable_fact_entries": {
+      "total": 12359,
+      "from_complete_replies": 1737,
+      "from_recovered_replies": 10622
+    },
+    "recovered_raw_text_retokens": {
+      "n": 785,
+      "min": 510,
+      "median": 512,
+      "max": 512
+    },
+    "answer_inputs": 64,
+    "answer_inputs_with_retrieved_evidence": 64,
+    "recorded_add_memory_calls": 996,
+    "recorded_offline_update_model_calls": 0,
+    "scope": "Format and nonempty fact-entry coverage before indexing. A recovered list contains complete entries from a truncated response; contents after truncation are unavailable."
+  }
+}

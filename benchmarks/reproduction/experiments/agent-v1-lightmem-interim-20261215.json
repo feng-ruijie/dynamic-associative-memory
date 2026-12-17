@@ -1,0 +1,122 @@
+{
+  "status": "interim",
+  "done": "2026-12-15T23:06:50.190980+08:00",
+  "scope": "LightMem original ingestion first group and part of second group, no downstream scores. Qwen3.5-4B BF16.",
+  "completed_histories": 20,
+  "extract": {
+    "api_cny": 0,
+    "calls": 52,
+    "caps": 2,
+    "context": 32768,
+    "done": "2026-12-15T21:55:22.064694+08:00",
+    "generation_seconds": 4287.834962837398,
+    "input_tokens": 119261,
+    "limit": 16000,
+    "max_input": 2701,
+    "max_output": 16000,
+    "output_tokens": 70664,
+    "phase": "extract",
+    "raw": "168f0c21d92fe6d04f2b86822737ecfbd291de3dc6b96de98ad7e6ccca2e4259",
+    "requests": "5d88d308bd64031f3366e802e9193229166d374d3ba630c865deb353107f9c06",
+    "wall_current": 4288.600155126303
+  },
+  "update": {
+    "api_cny": 0,
+    "calls": 197,
+    "caps": 0,
+    "context": 32768,
+    "done": "2026-12-15T22:06:46.031679+08:00",
+    "generation_seconds": 589.6098567284644,
+    "input_tokens": 188951,
+    "limit": 16000,
+    "max_input": 2278,
+    "max_output": 672,
+    "output_tokens": 30322,
+    "phase": "update",
+    "raw": "2b56e8e4d6fd0a041fe584de97d5077e0483d2ef30bd204c75752101228fd6aa",
+    "requests": "30726b58eb8afd5bd0eef486d6f2a0279264735c26758648750d6ece4b2bc7cb",
+    "wall_current": 590.646677646786
+  },
+  "indexed": 415,
+  "queries": 120,
+  "partial": {
+    "batches": 3,
+    "calls": 36,
+    "input_tokens": 80458,
+    "output_tokens": 52530,
+    "caps": 2,
+    "seconds": 3447.9187475927174,
+    "batches_with_cap": 1,
+    "seconds_with_cap": 3255.092949233949,
+    "tails_with_period": 2
+  },
+  "slow": [
+    {
+      "arm": "lightmem",
+      "part": "part-000",
+      "phase": "extract",
+      "done": "2026-12-15T21:44:33.466624+08:00",
+      "seconds": 3275.0739665962756,
+      "calls": 12,
+      "input_tokens": 30494,
+      "output_tokens": 41371,
+      "max_output": 16000,
+      "caps": [
+        {
+          "key": "547709c9922cfc67db84d43f-e-0-0",
+          "input_tokens": 2483,
+          "output_tokens": 16000,
+          "period": 162,
+          "matched_tail": 15130,
+          "unique_last_thousand": 32
+        },
+        {
+          "key": "33c35cd012c215b9b9a429bd-e-0-0",
+          "input_tokens": 2555,
+          "output_tokens": 16000,
+          "period": 166,
+          "matched_tail": 15391,
+          "unique_last_thousand": 50
+        }
+      ]
+    },
+    {
+      "arm": "lightmem",
+      "part": "part-020",
+      "phase": "extract",
+      "done": "2026-12-15T23:04:56.776209+08:00",
+      "seconds": 3255.092949233949,
+      "calls": 12,
+      "input_tokens": 28808,
+      "output_tokens": 40067,
+      "max_output": 16000,
+      "caps": [
+        {
+          "key": "176b3a615c1bc02978631e72-e-0-0",
+          "input_tokens": 2431,
+          "output_tokens": 16000,
+          "period": 112,
+          "matched_tail": 15498,
+          "unique_last_thousand": 52
+        },
+        {
+          "key": "a441b1fdb74e9f142d43f6a0-e-0-0",
+          "input_tokens": 2438,
+          "output_tokens": 16000,
+          "period": 102,
+          "matched_tail": 15294,
+          "unique_last_thousand": 46
+        }
+      ]
+    }
+  ],
+  "api_cny": 0,
+  "artifacts": {
+    "runs/agent-memory-v1-20261215/lightmem/light.lock.json": "53c3a3ef0f931af84d5045cd654561204746402e54e822faf394ed1e9c0b5bbf",
+    "runs/agent-memory-v1-20261215/snapshots/first-group.json": "8cfa011a085c57cb8db549d32ec11d7773155fc57975e928039dcce58925104d",
+    "runs/agent-memory-v1-20261215/snapshots/part-020-progress.jsonl": "34bc680343fae05aab0863e6ff48788e3df419d3fc7110098b67ca69eec22527",
+    "runs/agent-memory-v1-20261215/snapshots/primary-36.json": "c772b6d63d9432344b6bfa52325635504f1ff1162b31db29d22cc023acf3ebd5",
+    "runs/agent-memory-v1-20261215/snapshots/primary-36.jsonl": "3c6f8e467e75d80b9af4161550508177b8ac75899a3da1fa3b17e3679509c160",
+    "runs/agent-memory-v1-20261215/snapshots/primary.log": "cfe6e507c27b5220e132fe1d818aeb6968e0231af1cf173436af75f4e4950a24"
+  }
+}

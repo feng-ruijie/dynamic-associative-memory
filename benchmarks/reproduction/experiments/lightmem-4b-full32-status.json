@@ -1,0 +1,427 @@
+{
+  "status": "running_snapshot",
+  "observed_at": "2026-12-11T17:26:42+08:00",
+  "remote_root": "/root/private_data/dynamic-associative-memory-scnet/runs/scnet-lightmem-4b-full32-16000",
+  "remote_pid": 2548,
+  "successful_start": "2026-12-11T16:32:06+08:00",
+  "first_attempt_start": "2026-12-11T16:27:38+08:00",
+  "first_attempt_end": "2026-12-11T16:31:28+08:00",
+  "first_attempt_error": "Incorrect import path for staged official driver. Exited before any generation and corrected for the active attempt.",
+  "cohort_questions": 32,
+  "histories": 8,
+  "user_messages": 18040,
+  "registered": {
+    "model": "Qwen3.5-4B",
+    "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "weights": [
+      "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    ],
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "data_sha256": "8ef9ec8589eccb86f63ab3a819a9180217405351a8d5846866721ea74babe092",
+    "cohort_sha256": "dfa8e786a266043b8ed32421172c30c566ce0ee1dc72640d97846814eac05db7",
+    "case_keys": [
+      [
+        6,
+        46,
+        "Q_001"
+      ],
+      [
+        6,
+        41,
+        "Q_001"
+      ],
+      [
+        6,
+        27,
+        "Q_003"
+      ],
+      [
+        6,
+        11,
+        "Q_003"
+      ],
+      [
+        26,
+        45,
+        "Q_001"
+      ],
+      [
+        26,
+        13,
+        "Q_001"
+      ],
+      [
+        26,
+        51,
+        "Q_003"
+      ],
+      [
+        26,
+        49,
+        "Q_003"
+      ],
+      [
+        19,
+        40,
+        "Q_001"
+      ],
+      [
+        19,
+        39,
+        "Q_001"
+      ],
+      [
+        19,
+        29,
+        "Q_003"
+      ],
+      [
+        19,
+        47,
+        "Q_002"
+      ],
+      [
+        22,
+        43,
+        "Q_001"
+      ],
+      [
+        22,
+        48,
+        "Q_001"
+      ],
+      [
+        22,
+        21,
+        "Q_002"
+      ],
+      [
+        22,
+        26,
+        "Q_003"
+      ],
+      [
+        18,
+        16,
+        "Q_001"
+      ],
+      [
+        18,
+        51,
+        "Q_001"
+      ],
+      [
+        18,
+        52,
+        "Q_006"
+      ],
+      [
+        18,
+        51,
+        "Q_002"
+      ],
+      [
+        16,
+        40,
+        "Q_001"
+      ],
+      [
+        16,
+        52,
+        "Q_001"
+      ],
+      [
+        16,
+        52,
+        "Q_002"
+      ],
+      [
+        16,
+        50,
+        "Q_002"
+      ],
+      [
+        23,
+        49,
+        "Q_001"
+      ],
+      [
+        23,
+        25,
+        "Q_001"
+      ],
+      [
+        23,
+        28,
+        "Q_003"
+      ],
+      [
+        23,
+        45,
+        "Q_003"
+      ],
+      [
+        5,
+        49,
+        "Q_001"
+      ],
+      [
+        5,
+        21,
+        "Q_001"
+      ],
+      [
+        5,
+        12,
+        "Q_001"
+      ],
+      [
+        5,
+        17,
+        "Q_004"
+      ]
+    ],
+    "lightmem_revision": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+    "memconflict_revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+    "local_config": {
+      "pre_compress": true,
+      "pre_compressor": {
+        "model_name": "llmlingua-2",
+        "configs": {
+          "llmlingua_config": {
+            "model_name": ".local/scnet_models/llmlingua-2-bert-base-multilingual-cased-meetingbank",
+            "device_map": "cuda",
+            "use_llmlingua2": true
+          }
+        }
+      },
+      "topic_segment": true,
+      "precomp_topic_shared": true,
+      "topic_segmenter": {
+        "model_name": "llmlingua-2"
+      },
+      "messages_use": "user_only",
+      "metadata_generate": true,
+      "text_summary": true,
+      "memory_manager": {
+        "model_name": "transformers",
+        "configs": {
+          "model": ".local/scnet_models/Qwen3.5-4B",
+          "max_tokens": 16000,
+          "do_sample": false
+        }
+      },
+      "index_strategy": "embedding",
+      "retrieve_strategy": "embedding",
+      "text_embedder": {
+        "model_name": "huggingface",
+        "configs": {
+          "model": ".local/scnet_models/all-MiniLM-L6-v2",
+          "embedding_dims": 384,
+          "model_kwargs": {
+            "device": "cpu",
+            "local_files_only": true
+          }
+        }
+      },
+      "embedding_retriever": {
+        "model_name": "qdrant",
+        "configs": {
+          "collection_name": "nonchange",
+          "embedding_model_dims": 384,
+          "path": ":memory:"
+        }
+      },
+      "update": "offline",
+      "logging": {
+        "level": "WARNING",
+        "file_enabled": false
+      }
+    },
+    "max_writer_tokens": 16000,
+    "write_batch": 12,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "temperature": 0,
+    "thinking": false,
+    "answer_top_k": 3,
+    "stored_top_k": 5,
+    "precision": "BF16",
+    "attention": "eager",
+    "answer_cap": 4096,
+    "judge_cap": 4096,
+    "external_api_calls": 0,
+    "text_embedder_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "compressor_sha256": "22b9ecde52fec5c97e8c54a293be768727df95a81c6c8dccb03f262a50c58324",
+    "local_files": {
+      "full.py": "fa758c899f068ac795ed97ae6d285a5f184775cf9e262782a2460777c08f4fd5",
+      "trial.py": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218",
+      "cohort32.json": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c"
+    },
+    "writing": "Fresh extraction and index; strict complete facts, same-prompt constrained retry on format/source errors.",
+    "judgment": "Local 4B using upstream MemConflict judge rubric. Counts any upstream fallback separately."
+  },
+  "validated_writer_outputs": 115,
+  "writer_output_text_tokens": 96617,
+  "writer_input_tokens": 189959,
+  "validated_writer_schema_retries": 1,
+  "completed_batch_generation_seconds": 2350.6169999999997,
+  "progress": {
+    "at": "2026-12-11T09:25:59.515614+00:00",
+    "persona": 5,
+    "sessions": 44,
+    "written": 2640,
+    "unique_writer_receipts": 115,
+    "questions": 3
+  },
+  "api_calls": 0,
+  "api_cost_cny": 0,
+  "gpu_observation": {
+    "samples": [
+      {
+        "time": "2026-12-11T16:37:22+08:00",
+        "busy": 0.0,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:24+08:00",
+        "busy": 6.7,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:26+08:00",
+        "busy": 9.2,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:28+08:00",
+        "busy": 74.2,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:30+08:00",
+        "busy": 0.0,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:32+08:00",
+        "busy": 70.0,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:34+08:00",
+        "busy": 98.3,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:36+08:00",
+        "busy": 92.5,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:38+08:00",
+        "busy": 68.3,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:40+08:00",
+        "busy": 92.5,
+        "used": 13123,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:43+08:00",
+        "busy": 45.0,
+        "used": 13387,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:45+08:00",
+        "busy": 76.7,
+        "used": 13387,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:47+08:00",
+        "busy": 50.8,
+        "used": 13387,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:49+08:00",
+        "busy": 0.0,
+        "used": 13387,
+        "total": 65520
+      },
+      {
+        "time": "2026-12-11T16:37:51+08:00",
+        "busy": 100.0,
+        "used": 13387,
+        "total": 65520
+      }
+    ],
+    "mean_core_busy_pct": 52.28,
+    "source_sha256": "21bc61a7ff85736891e133f7cb0732cb310d7556ead248638a790d997cfa8bb8"
+  },
+  "files_sha256": {
+    "protocol.json": "492de3f0551a6871f5704369dcaeba3573587e4db24bb951490162127bb7aac1",
+    "sources/full.py": "fa758c899f068ac795ed97ae6d285a5f184775cf9e262782a2460777c08f4fd5",
+    "bootstrap.py": "f84c82e201c5e937d5ddd8246796f0e75acc57749f79435a56c1c298f6748ccf",
+    "start.sh": "f6e8675400a73d117f1034273b91e62285b6ae5ad55ee74def441a1ebb06d5e8",
+    "sources/trial.py": "d8d04454ff35d4f3380b905d4d1d0b1ea5cfeca9bc2457c97478cb70035da218"
+  },
+  "live_check_history": [
+    {
+      "observed_at": "2026-12-11T20:24:44+08:00",
+      "status": "running",
+      "validated_writer_outputs": 509,
+      "failed_writer_outputs": 0,
+      "prior_run_writer_requests": 996,
+      "estimated_write_percent": 51.1,
+      "completed_personas": 3,
+      "total_personas": 8,
+      "latest_commit": "2026-12-11T20:18:36+08:00",
+      "committed_facts": 11516,
+      "answered_questions_at_checkpoint": 13,
+      "total_questions": 32,
+      "process_elapsed": "03:52:38"
+    }
+  ],
+  "latest_live_check": {
+    "observed_at": "2026-12-11T23:31:01+08:00",
+    "status": "running",
+    "validated_writer_outputs": 896,
+    "failed_writer_outputs": 0,
+    "prior_run_writer_requests": 996,
+    "estimated_write_percent": 90.0,
+    "completed_personas": 7,
+    "total_personas": 8,
+    "latest_commit": "2026-12-11T23:30:10+08:00",
+    "committed_facts": 20628,
+    "answered_questions_at_checkpoint": 28,
+    "total_questions": 32,
+    "process_elapsed": "06:58:57",
+    "final_results_present": false
+  },
+  "superseded_by": {
+    "status": "completed",
+    "answers": 32,
+    "deepseek_judgments": 32,
+    "final_result": "benchmarks/reproduction/experiments/lightmem-4b-full32-deepseek-final.json",
+    "sha256": "8c2c9aa6f63c5b900307a392f8197e1686b4fd866c30419fb6a41dc6e4efe871",
+    "graded_at": "2026-12-12T00:19:43+08:00"
+  }
+}

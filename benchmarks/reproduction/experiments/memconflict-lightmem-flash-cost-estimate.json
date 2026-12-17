@@ -1,0 +1,73 @@
+{
+  "status": "estimate_only",
+  "recorded_at": "2026-12-11T15:56:37.9000326+08:00",
+  "questions": 32,
+  "model": "deepseek-flash",
+  "thinking": false,
+  "currency": "CNY",
+  "sources": [
+    {
+      "path": "runs/scnet-live-lightmem-nonchange/results.json",
+      "sha256": "d585f8fc5f329b5ba31f0a218d2ff066a474fcfd64ddd619054fef4ff73115b6"
+    },
+    {
+      "path": "benchmarks/reproduction/experiments/memconflict-deepseek-v41-flash-32.json",
+      "sha256": "f872097491505cd8def3dd4780caaf70c6233ec504bf6c52cadbc65e8006cdfe"
+    },
+    {
+      "path": "benchmarks/reproduction/experiments/memconflict-qwen-deepseek-regrade.json",
+      "sha256": "fbfc50a67bad1a5f9ada2a28fb907ca27677b92bdd3e0b048ce728ae2a30727c"
+    }
+  ],
+  "pricing": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "rates_per_million": {
+    "off_peak": {
+      "input_hit": 0.02,
+      "input_miss": 1,
+      "output": 4
+    },
+    "peak": {
+      "input_hit": 0.04,
+      "input_miss": 2,
+      "output": 8
+    }
+  },
+  "old_construction": {
+    "requests": 996,
+    "input_tokens": 1698435,
+    "output_tokens": 466712,
+    "recovered_lists": 785
+  },
+  "writer_output_cap": 512,
+  "old_offline_update_model_calls": 0,
+  "assumptions": "Single benchmark arm. No prompt cache discounts. Use recorded Qwen token counts for LightMem writing and the 600-token answer inputs. Estimate Flash answer length and semantic judge consumption from the recent Flash run. Excludes machine charges and additional offline updates or retries.",
+  "lightmem_answer_input_tokens": 18337.0,
+  "flash_answer_output_proxy": 931,
+  "flash_evidence_aware_judge_usage": {
+    "prompt_tokens": 19047,
+    "completion_tokens": 2995,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 19047,
+    "calls": 32,
+    "estimated_cny": 0.062054
+  },
+  "per_32_answer_only_judging_basis": "Scale usage from the 50 paid answer-only regrade requests to 32.",
+  "estimated_yuan": {
+    "fresh_construction_answers_and_judging": {
+      "off_peak": 3.618371,
+      "peak": 7.236742
+    },
+    "construction_only": {
+      "off_peak": 3.565283,
+      "peak": 7.130566
+    },
+    "fresh_answers_and_judging": {
+      "off_peak": 0.053088,
+      "peak": 0.106176
+    },
+    "only_judge_old_answers": {
+      "off_peak": 0.02166848,
+      "peak": 0.04333696
+    }
+  }
+}

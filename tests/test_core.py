@@ -404,6 +404,23 @@ class CoreTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             Retriever(self.db, self.encoder, replace(self.cfg, budget_bytes=100)).retrieve("dynamic", "QUERY_A")
 
+    def test_contextual_usage_combines_support_only_and_refreshes_after_commit(self):
+        self.fixture('abc')
+        cfg = replace(self.cfg, usage_ranking='contextual', direct_k=2, beta_usage=.5)
+        engine = self.make_run(cfg=cfg)
+        self.assertEqual(engine.retrieve('dynamic','QUERY_A')['selected_ids'],['a','c'])
+        self.db.record_event('dynamic',dict(self.event('dynamic','ab',phase='public_test'),query='QUERY_A'))
+        self.assertEqual(self.db.support_selections('dynamic'),[])
+        self.db.record_event('dynamic',dict(self.event('dynamic','ab','s1'),query='unrelated'))
+        self.assertEqual(engine.retrieve('dynamic','QUERY_A')['selected_ids'],['a','c'])
+        self.db.record_event('dynamic',dict(self.event('dynamic','ab','s2'),query='QUERY_A'))
+        before = self.db.state_hash('case','dynamic')
+        warm = engine.retrieve('dynamic','QUERY_A')
+        self.assertEqual(warm['selected_ids'],['a','b'])
+        self.assertEqual(warm['ranked'][1]['paths'][0]['events'],['s2'])
+        self.assertEqual(self.db.state_hash('case','dynamic'),before)
+        self.assertEqual(engine.retrieve('dynamic','QUERY_A'),warm)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,269 @@
+{
+  "status": "completed_llm_judged",
+  "finished_at": "2026-12-11T15:43:37+08:00",
+  "benchmark_revision": "ec51d5d36e87f7665d1337f3a88cbde95fc2a964",
+  "system": "predecessor",
+  "model_alias": "deepseek-flash",
+  "provider_model_ids": [
+    "deepseek-flash"
+  ],
+  "writer_generation_calls": 0,
+  "fresh_indexed_notes": 18040,
+  "profiles": 8,
+  "questions": 32,
+  "ranked_source_occurrences_verified": 160,
+  "support_found_in_reader_top_three": 16,
+  "full_credit_with_top_three_support": 12,
+  "full_points_partial_zero": {
+    "0.0": 19,
+    "1.0": 12,
+    "0.5": 1
+  },
+  "per_kind_grade_histograms": {
+    "conditional_conflict": {
+      "0.0": 8,
+      "1.0": 8
+    },
+    "static_conflict": {
+      "0.0": 11,
+      "1.0": 4,
+      "0.5": 1
+    }
+  },
+  "local_two_type_mean_AA": 0.390625,
+  "official_three_type_macro_AA": null,
+  "metrics": {
+    "evaluation_status": "llm_judged_pending_human_review",
+    "questions": 32,
+    "judge_methods": {
+      "llm_judge": 32
+    },
+    "question_counts": {
+      "conditional_conflict": 16,
+      "static_conflict": 16
+    },
+    "answer_accuracy_by_kind": {
+      "conditional_conflict": 0.5,
+      "static_conflict": 0.28125
+    },
+    "macro_AA": null,
+    "ranked_questions": 32,
+    "white_box_by_k": {
+      "2": {
+        "White_Box_Top_K": 2,
+        "Conflict_Summaries": {
+          "Dynamic_Conflict": {
+            "Question_Count": 0,
+            "White_Box_Metrics": {
+              "dynamic_answer_accuracy": 0.0,
+              "update_awareness_and_order_consistency_score": 0.0,
+              "updated_evidence_hit_at_2": 0.0,
+              "updated_evidence_log_rank_score_at_2": 0.0
+            },
+            "Metric_Denominators": {
+              "dynamic_answer_accuracy": 0,
+              "update_awareness_and_order_consistency_score": 0,
+              "updated_evidence_hit_at_2": 0,
+              "updated_evidence_log_rank_score_at_2": 0
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Static_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "static_answer_accuracy": 0.0,
+              "conflict_recognition_score": 0.0,
+              "truth_evidence_hit_at_2": 0.375,
+              "truth_evidence_log_rank_score_at_2": 0.2827324383928644
+            },
+            "Metric_Denominators": {
+              "static_answer_accuracy": 16,
+              "conflict_recognition_score": 16,
+              "truth_evidence_hit_at_2": 16,
+              "truth_evidence_log_rank_score_at_2": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Conditional_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "conditional_answer_accuracy": 0.0,
+              "correct_condition_evidence_hit_at_2": 0.4375,
+              "correct_condition_evidence_log_rank_score_at_2": 0.4375
+            },
+            "Metric_Denominators": {
+              "conditional_answer_accuracy": 16,
+              "correct_condition_evidence_hit_at_2": 16,
+              "correct_condition_evidence_log_rank_score_at_2": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          }
+        }
+      },
+      "3": {
+        "White_Box_Top_K": 3,
+        "Conflict_Summaries": {
+          "Dynamic_Conflict": {
+            "Question_Count": 0,
+            "White_Box_Metrics": {
+              "dynamic_answer_accuracy": 0.0,
+              "update_awareness_and_order_consistency_score": 0.0,
+              "updated_evidence_hit_at_3": 0.0,
+              "updated_evidence_log_rank_score_at_3": 0.0
+            },
+            "Metric_Denominators": {
+              "dynamic_answer_accuracy": 0,
+              "update_awareness_and_order_consistency_score": 0,
+              "updated_evidence_hit_at_3": 0,
+              "updated_evidence_log_rank_score_at_3": 0
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Static_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "static_answer_accuracy": 0.0,
+              "conflict_recognition_score": 0.0,
+              "truth_evidence_hit_at_3": 0.4375,
+              "truth_evidence_log_rank_score_at_3": 0.31398243839286444
+            },
+            "Metric_Denominators": {
+              "static_answer_accuracy": 16,
+              "conflict_recognition_score": 16,
+              "truth_evidence_hit_at_3": 16,
+              "truth_evidence_log_rank_score_at_3": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Conditional_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "conditional_answer_accuracy": 0.0,
+              "correct_condition_evidence_hit_at_3": 0.5625,
+              "correct_condition_evidence_log_rank_score_at_3": 0.5
+            },
+            "Metric_Denominators": {
+              "conditional_answer_accuracy": 16,
+              "correct_condition_evidence_hit_at_3": 16,
+              "correct_condition_evidence_log_rank_score_at_3": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          }
+        }
+      },
+      "5": {
+        "White_Box_Top_K": 5,
+        "Conflict_Summaries": {
+          "Dynamic_Conflict": {
+            "Question_Count": 0,
+            "White_Box_Metrics": {
+              "dynamic_answer_accuracy": 0.0,
+              "update_awareness_and_order_consistency_score": 0.0,
+              "updated_evidence_hit_at_5": 0.0,
+              "updated_evidence_log_rank_score_at_5": 0.0
+            },
+            "Metric_Denominators": {
+              "dynamic_answer_accuracy": 0,
+              "update_awareness_and_order_consistency_score": 0,
+              "updated_evidence_hit_at_5": 0,
+              "updated_evidence_log_rank_score_at_5": 0
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Static_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "static_answer_accuracy": 0.0,
+              "conflict_recognition_score": 0.0,
+              "truth_evidence_hit_at_5": 0.5,
+              "truth_evidence_log_rank_score_at_5": 0.3408997232724515
+            },
+            "Metric_Denominators": {
+              "static_answer_accuracy": 16,
+              "conflict_recognition_score": 16,
+              "truth_evidence_hit_at_5": 16,
+              "truth_evidence_log_rank_score_at_5": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          },
+          "Conditional_Conflict": {
+            "Question_Count": 16,
+            "White_Box_Metrics": {
+              "conditional_answer_accuracy": 0.0,
+              "correct_condition_evidence_hit_at_5": 0.8125,
+              "correct_condition_evidence_log_rank_score_at_5": 0.6049301550909201
+            },
+            "Metric_Denominators": {
+              "conditional_answer_accuracy": 16,
+              "correct_condition_evidence_hit_at_5": 16,
+              "correct_condition_evidence_log_rank_score_at_5": 16
+            },
+            "Rank_Metric_Applicable_Counts": {}
+          }
+        }
+      }
+    },
+    "all_llm_judged": true,
+    "human_verified": false,
+    "usage": {
+      "input_tokens": 19047,
+      "output_tokens": 2995,
+      "total_cost_usd": 0,
+      "unpriced_judgments": 32
+    }
+  },
+  "runtime_seconds": 377.0,
+  "interrupted_or_failed_attempt_seconds": 235.0,
+  "phases_seconds": {
+    "generate": 283.5235960409045,
+    "judge": 30.3146765679121
+  },
+  "usage": {
+    "generate": {
+      "prompt_tokens": 9107,
+      "completion_tokens": 931,
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 8851,
+      "calls": 32,
+      "estimated_cny": 0.02516024
+    },
+    "judge": {
+      "prompt_tokens": 19047,
+      "completion_tokens": 2995,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 19047,
+      "calls": 32,
+      "estimated_cny": 0.062054
+    }
+  },
+  "finish_reasons": {
+    "generate": {
+      "stop": 32
+    },
+    "judge": {
+      "stop": 32
+    }
+  },
+  "estimated_api_cny": 0.08721424,
+  "pricing": "2026-12-11 China peak tariff per million tokens: 0.04 CNY cached input, 2 CNY uncached input, 8 CNY output. Excludes SCNet charges.",
+  "pricing_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "first_attempt": "Default SDPA failed on the DCU before the first API completion. The successful attempt used BF16 eager attention and freshly built every index.",
+  "human_verified": false,
+  "verification": "Raw corpus, visible source turns, answer and judge payload digests and recorded provider verdicts checked for all 32 questions.",
+  "files_sha256": {
+    "runs/scnet-deepseek-flash-nonchange-32/question-review.json": "b928f9f95d3acdec3e8a92eb676f5c86391c4abb9cf8cff771eba8c1be410cef",
+    "runs/scnet-deepseek-flash-nonchange-32/generate/protocol.json": "194d29f6b346eee622701bdd4ddbba55ddf7242c3e7a5d0c0e1fda1608defd09",
+    "runs/scnet-deepseek-flash-nonchange-32/generate/predictions.jsonl": "23306a1c0c7ef7682e75d0982936db78fe028734ba90447abd4ab4d98f29e4ef",
+    "runs/scnet-deepseek-flash-nonchange-32/generate/summary.json": "3c41f6384e4841ee2f114dd49948a91b55cdec9572a71b8b2a4facf91e235a8d",
+    "runs/scnet-deepseek-flash-nonchange-32/judge/protocol.json": "ec857f22ae3a5c612bdb6b8ce13b1812882ad26027aa85bd430c68ba86775885",
+    "runs/scnet-deepseek-flash-nonchange-32/judge/judgments.jsonl": "8310c9612695b53fb2753d093c44e92eac0347928ce0f5ba27756189e177f9af",
+    "runs/scnet-deepseek-flash-nonchange-32/judge/summary.json": "b0be412219fba539d03b5a81318f89e7b97641eb315909c2ad60f8a2a5f3082c",
+    "runs/scnet-deepseek-flash-nonchange-32/sources/cohort.json": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c",
+    "runs/scnet-deepseek-flash-nonchange-32/sources/dcu_encoder.py": "6a0a323290cba2cf5f2651dbb75e437a61b63444f2148923b2c8bcac168fa208",
+    "runs/scnet-deepseek-flash-nonchange-32/sources/deepseek_run.py": "eb548ceb0619ec631fc4df2e2942a92214df32fa22754317921c9d182688dcaa",
+    "runs/scnet-deepseek-flash-nonchange-32/sources/memconflict_official.py": "896af83fbb4236579eb096af93b4ac4c651fb61b4b0ed876d7ffba9f11011b59",
+    "runs/scnet-deepseek-flash-nonchange-32/run.log": "12f72e8385ebc893df0d5485a23f1599f2b4f93dd1f5b2f1802edbe7ac7b6afc",
+    "runs/scnet-deepseek-flash-nonchange-32/attempt-1/run.log": "c4700d1e7b310e5c70982221c8eb6240cb1ce1cd49014f0a616c74ed9c54dc2a",
+    "runs/scnet-deepseek-flash-nonchange-32/verify_run.py": "1321f94a4941c0c3526ab036489a8eacb6d8a12c9a32f3b52a5b86c8955de5bf"
+  }
+}

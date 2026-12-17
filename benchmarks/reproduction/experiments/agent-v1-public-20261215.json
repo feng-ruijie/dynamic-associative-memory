@@ -1,0 +1,3612 @@
+{
+  "name": "V1 / 公开仓库独立验证",
+  "status": "complete",
+  "done": "2026-12-15T21:18:45.102498+08:00",
+  "raw": "runs/agent-memory-v1-20261215",
+  "scope": "独立 24 个仓库、33,178 次一父链提交。已见文件加入共改次数后，项目平均 Hit@3 从 63.09% 到 66.69%。新文件加入相似文件的共改历史后从 46.17% 到 55.08%。只衡量文件联想。",
+  "registered": "2026-12-15T19:51:23.078608+08:00",
+  "primary": [
+    "Known anchor: compare binary prior-pair presence to that same model with one count feature.",
+    "New anchor: contrast transfer vs static on identical expanded candidates."
+  ],
+  "metric": "Per-project mean Hit@3 among previously visible partners. Show all nonempty eligible projects, paired 10000-draw project bootstrap seed 20261215. Both primary hypotheses fixed before access. Show unadjusted 95% and Bonferroni 97.5% intervals.",
+  "history": {
+    "groups": {
+      "train": [
+        "pallets/flask",
+        "pallets/click",
+        "psf/requests",
+        "encode/httpx",
+        "python-pillow/Pillow",
+        "astral-sh/ruff",
+        "vitejs/vite",
+        "gin-gonic/gin",
+        "prettier/prettier",
+        "tiangolo/typer"
+      ],
+      "validate": [
+        "pallets/jinja",
+        "python/mypy",
+        "pydantic/pydantic",
+        "fastify/fastify",
+        "BurntSushi/ripgrep",
+        "go-chi/chi"
+      ],
+      "test": [
+        "pytest-dev/pytest",
+        "django/django",
+        "numpy/numpy",
+        "matplotlib/matplotlib",
+        "scikit-learn/scikit-learn",
+        "sphinx-doc/sphinx",
+        "python-poetry/poetry",
+        "encode/starlette",
+        "Textualize/rich",
+        "fastapi/fastapi",
+        "tokio-rs/tokio",
+        "serde-rs/serde",
+        "sharkdp/bat",
+        "cli/cli",
+        "spf13/cobra",
+        "gohugoio/hugo",
+        "eslint/eslint",
+        "vuejs/core",
+        "expressjs/express",
+        "rollup/rollup",
+        "axios/axios",
+        "vitest-dev/vitest",
+        "golang/tools",
+        "babel/babel"
+      ]
+    },
+    "depth": 1600,
+    "commit_limit": 1400,
+    "chronology": "First parent of default branch, reverse to chronological ancestry. Merge changes vs first parent. Use the oldest retained row as boundary only. No messages, authors, patch data, branch names or network data enter prediction.",
+    "access": "Public GitHub repositories, partial bare clone with blob:none. File names and change status only in exported rows. No workspace source uploaded. Never execute repository code.",
+    "missing": "Log retrieval failures. Retry the same project only; no score-based substitution."
+  },
+  "sources": [
+    {
+      "repo": "python/cpython",
+      "url": "https://github.com/python/cpython.git",
+      "done": "2026-12-15T19:51:27.912753+08:00",
+      "seconds": 4.83258289999867,
+      "head": "efba4d9ccd691511357cbc31d9ef95e15db541bd",
+      "boundary": "4e9ea689fec273b9f848a648a62eba74a0216dfe",
+      "n": 1400,
+      "data": "d16b8b6c8b6a30ce621fe3aa38cfff3737d615894e479ccac485656f7c9d9813"
+    },
+    {
+      "repo": "pypa/pip",
+      "url": "https://github.com/pypa/pip.git",
+      "done": "2026-12-15T19:51:29.072097+08:00",
+      "seconds": 5.991455100000167,
+      "head": "4a58567566995695d5b3ca5c7699316cc92a30c0",
+      "boundary": "a5b3e1b0d58733f6c7d2855e8a0007717d0d9c7f",
+      "n": 1400,
+      "data": "8dcbce6f344afa897702d11fb12c9e79e81134296ecda535985d0bcb3336d3f3"
+    },
+    {
+      "repo": "jupyterlab/jupyterlab",
+      "url": "https://github.com/jupyterlab/jupyterlab.git",
+      "done": "2026-12-15T19:51:31.799793+08:00",
+      "seconds": 3.8859694999991916,
+      "head": "04f4cc187d09039e2c48da761fed991d672e71b1",
+      "boundary": "450e8fcf8a8b2c6882887d132a4a122b8c709d37",
+      "n": 1400,
+      "data": "6cd3ee404884488898fbee82efa514acee2686878468326098bed344c503a425"
+    },
+    {
+      "repo": "bokeh/bokeh",
+      "url": "https://github.com/bokeh/bokeh.git",
+      "done": "2026-12-15T19:51:32.617135+08:00",
+      "seconds": 3.544008799999574,
+      "head": "7e8d4dc058912e925b3e90c48a0bbe9bcbe254df",
+      "boundary": "cb4ec729ef90d7cf91cba0c190b69c70d3208d21",
+      "n": 1400,
+      "data": "04e370f13afd7f3412d4fd475de79cd6d177b6b059b360c59ded803654ea8863"
+    },
+    {
+      "repo": "tox-dev/tox",
+      "url": "https://github.com/tox-dev/tox.git",
+      "done": "2026-12-15T19:51:34.790801+08:00",
+      "seconds": 2.989322400000674,
+      "head": "dd22830b872ef74836917e8f42960d2978444f85",
+      "boundary": "bfba43c4a8a3349f82651bfcfae64c40ae07a540",
+      "n": 1400,
+      "data": "18177527dc1aeb082b7dc185d92408bada38dc59e57cb093eae0c84b1bf578f8"
+    },
+    {
+      "repo": "celery/celery",
+      "url": "https://github.com/celery/celery.git",
+      "done": "2026-12-15T19:51:35.608128+08:00",
+      "seconds": 2.987394799998583,
+      "head": "0e500e09c40ad4fde502b5f3c9c45914fcee4e5c",
+      "boundary": "a1aecb7a78c034ecd4c56f245c533a6220c3366d",
+      "n": 1400,
+      "data": "2bce6567b7bbdb75ac2e39b9270f511d1ccb9688cfe25887211f78a61d37cbad"
+    },
+    {
+      "repo": "encode/django-rest-framework",
+      "url": "https://github.com/encode/django-rest-framework.git",
+      "done": "2026-12-15T19:51:37.766864+08:00",
+      "seconds": 2.97246709999672,
+      "head": "4edaac7e2ea55bc57578a2753fc3bd401eea2777",
+      "boundary": "da535d31dd93dbb1d650e2e92bd0910ca8eb4ea4",
+      "n": 1400,
+      "data": "f78f866f2e4b3bf7ab317d7811907eafea90145de9c704b75e18f0238764dcb1"
+    },
+    {
+      "repo": "jupyter/nbconvert",
+      "url": "https://github.com/jupyter/nbconvert.git",
+      "done": "2026-12-15T19:51:38.287051+08:00",
+      "seconds": 2.678052100000059,
+      "head": "d4e5a3909e981ab480d2cae88b91707fad20cc14",
+      "boundary": "a9c67de358e5b97dce892f96477ec7e74f278517",
+      "n": 1400,
+      "data": "3dff3bcd96f6c8c2fba745b1a4b0a248217615b00660545cb2198afbd360e14f"
+    },
+    {
+      "repo": "python-poetry/poetry-core",
+      "url": "https://github.com/python-poetry/poetry-core.git",
+      "done": "2026-12-15T19:51:40.289377+08:00",
+      "seconds": 2.5216804999981832,
+      "head": "598fd1619193cd8bb43aaaceb596a8e20b0c2b42",
+      "boundary": "d095e4a4af8f190d55199dd6ee60f4437143800e",
+      "n": 978,
+      "data": "b69f19606aad9115b5c4e5765271f07a3282de2e5f159b6e01af19a153129f11"
+    },
+    {
+      "repo": "microsoft/TypeScript",
+      "url": "https://github.com/microsoft/TypeScript.git",
+      "done": "2026-12-15T19:52:04.476652+08:00",
+      "seconds": 26.188611300000048,
+      "head": "5b5c3cf247c8da59b67ab5c97e5265fa2990fe45",
+      "boundary": "5a4134470128a062a8297f404dfb3321f8f55798",
+      "n": 1400,
+      "data": "c3de5852ef303388a1e684937956fbe912719928d4c2a7a0485d29e7fc7f5b60"
+    },
+    {
+      "repo": "nestjs/nest",
+      "url": "https://github.com/nestjs/nest.git",
+      "done": "2026-12-15T19:51:44.334029+08:00",
+      "seconds": 4.043692999999621,
+      "head": "ade4fe1fcc0595f306badde829cfff3a104971ab",
+      "boundary": "39fbddae51281ca56bf2fed9123d98e61509066c",
+      "n": 1400,
+      "data": "b3d6be94cd6d49bfaf52b192e98be64e86b821f7f781dae55386936d55826a34"
+    },
+    {
+      "repo": "yarnpkg/berry",
+      "url": "https://github.com/yarnpkg/berry.git",
+      "done": "2026-12-15T19:51:48.297311+08:00",
+      "seconds": 3.962156200002937,
+      "head": "fef92b195a858acbec577579e03cd90425df8769",
+      "boundary": "7af609e3b7fb0019398e035128a6700beed19613",
+      "n": 1400,
+      "data": "c3d20dd6d169235d56c2e8d2915a7d464bee6d14539024c3c52c83959cb992e2"
+    },
+    {
+      "repo": "nuxt/nuxt",
+      "url": "https://github.com/nuxt/nuxt.git",
+      "done": "2026-12-15T19:51:52.101756+08:00",
+      "seconds": 3.8006629000010435,
+      "head": "5ef56044b2df50b6dc64898c6a972c688f9751f6",
+      "boundary": "8eb1f6ffb49dea72f5d797756341f1d314304e20",
+      "n": 1400,
+      "data": "40748af557d06909e22e04be6cdaf7d7cee0ffd6083e7a9893f35e387e5bcf53"
+    },
+    {
+      "repo": "angular/angular",
+      "url": "https://github.com/angular/angular.git",
+      "done": "2026-12-15T19:51:55.576761+08:00",
+      "seconds": 3.473596000003454,
+      "head": "f3dde8798978a34da9be845953b8ccac88d9842b",
+      "boundary": "1371c946aa9ac5e857059cfb6394d5c2a0d83e1a",
+      "n": 1400,
+      "data": "f44fec6058d755efaa22fb1a5d0728e7eee9814c9c57e45453044ccd8b2ccb9e"
+    },
+    {
+      "repo": "astropy/astropy",
+      "url": "https://github.com/astropy/astropy.git",
+      "done": "2026-12-15T19:52:05.630981+08:00",
+      "seconds": 10.052300499999546,
+      "head": "4570def0d4e09c4e4c54a45de0bc7377e883f17a",
+      "boundary": "e6ae2bc38df8434427c088111367542cf037d876",
+      "n": 1400,
+      "data": "931338788caabc8f3b56c1d79e7d6e71cbeda64dc85c6599c797a1d3b32c932f"
+    },
+    {
+      "repo": "docker/compose",
+      "url": "https://github.com/docker/compose.git",
+      "done": "2026-12-15T19:52:08.051634+08:00",
+      "seconds": 3.5471514999990177,
+      "head": "7ef8e3073616b3d6bed62b787db0879eec2eb139",
+      "boundary": "944e5e67a1dc555c2738f1bd277ab136b25bcc4b",
+      "n": 1400,
+      "data": "325b162f25ade86a38a6a511bade059ffa8535b928653b6ea5ebe1316b8bd29e"
+    },
+    {
+      "repo": "hashicorp/terraform",
+      "url": "https://github.com/hashicorp/terraform.git",
+      "done": "2026-12-15T19:52:24.603505+08:00",
+      "seconds": 18.97139519999837,
+      "head": "ff79b3b490ca06ec4acc0003212f46a0e89c9008",
+      "boundary": "5437cd7c8a5947b5132997d8cf6cd2d7a0756818",
+      "n": 1400,
+      "data": "7767718141879209f8f6add8cf0a0b8139435c6abc97c4bd039a81e23b34005a"
+    },
+    {
+      "repo": "Homebrew/brew",
+      "url": "https://github.com/Homebrew/brew.git",
+      "done": "2026-12-15T19:52:25.406411+08:00",
+      "seconds": 17.352324000003136,
+      "head": "8f167ec0ba031bff6c488166b7a10a3fe117c4f2",
+      "boundary": "ce86a2ddf4c4f0828db950df0e013973da6d572d",
+      "n": 1400,
+      "data": "9efd620076a2069567a9ab805d4ec0219043911d01f2e93c54a6a21b42e533f2"
+    },
+    {
+      "repo": "rails/rails",
+      "url": "https://github.com/rails/rails.git",
+      "done": "2026-12-15T19:54:07.659793+08:00",
+      "seconds": 27.36546300000191,
+      "head": "a3781b6721e5994fb1cb74ddfc94a137a07688c0",
+      "boundary": "0c940bdce0a7de71b9bdae05b3fc583a9e8ab853",
+      "n": 1400,
+      "data": "1435bf0f2b91676d8da4904654249595e7df73d5bbff253b339ac65ac732b9c9"
+    },
+    {
+      "repo": "laravel/framework",
+      "url": "https://github.com/laravel/framework.git",
+      "done": "2026-12-15T19:52:31.932901+08:00",
+      "seconds": 6.524493299999449,
+      "head": "a785ea035e5b798af03a311907929e3820a14022",
+      "boundary": "7b2b2fe508d4a8013c5262d8d7dbb443d1dabd5e",
+      "n": 1400,
+      "data": "63e9328f96229cb4540d64d0e6961664da298cdb8d85e6f4876f419ef64ca1ad"
+    },
+    {
+      "repo": "symfony/symfony",
+      "url": "https://github.com/symfony/symfony.git",
+      "done": "2026-12-15T19:53:19.373199+08:00",
+      "seconds": 47.43916159999935,
+      "head": "a870b8e2f97ad0dfc05f09c75d7bd143b728cddf",
+      "boundary": "58ac0ffa5fda5b24bbe9679d9ecfca456e6ac645",
+      "n": 1400,
+      "data": "4f85f59728895da24ecb7d2f7cd050734e754b66c801688aa7e1d66591d1476b"
+    },
+    {
+      "repo": "rust-lang/rust-clippy",
+      "url": "https://github.com/rust-lang/rust-clippy.git",
+      "done": "2026-12-15T19:52:56.681476+08:00",
+      "seconds": 10.852159099998971,
+      "head": "3908db84fa183f43713298ae61603ddaca755559",
+      "boundary": "7f6d507bba4ed88e996b84b642e661a9672440a4",
+      "n": 1400,
+      "data": "7507146e5c26ec5f00f3f0769fd6c1f570eed23f0a41d2976bc85d40e85f5e68"
+    },
+    {
+      "repo": "denoland/deno",
+      "url": "https://github.com/denoland/deno.git",
+      "done": "2026-12-15T19:53:01.792202+08:00",
+      "seconds": 5.109455899997556,
+      "head": "e619bfc68843e4f0b4333622a979e2e9d47ae4b8",
+      "boundary": "f07cabefb58bc20d2dd81f7b8d33c0b80fa02ade",
+      "n": 1400,
+      "data": "8aaa4d4efbf12f8f670696deb25a5567863f298254e4b590f7ca6fa4e24a36f0"
+    },
+    {
+      "repo": "rust-lang/mdBook",
+      "url": "https://github.com/rust-lang/mdBook.git",
+      "done": "2026-12-15T19:53:07.326621+08:00",
+      "seconds": 5.533055600000807,
+      "head": "f245d9341df5c57715fa3da4d6f82c966c8b59d9",
+      "boundary": "8a4d744dc1f507f1d08650a05365d58158b8bc95",
+      "n": 1400,
+      "data": "4ee0c950f5a6fc2a1294dbc070ffe5e3f3fef453c8a8cf5866f02be27d2f9ad1"
+    }
+  ],
+  "projects": 24,
+  "previous": 92,
+  "commits": 33178,
+  "ranking": {
+    "seen": {
+      "n": 24398,
+      "eligible": 15231,
+      "only_unseen": 2875,
+      "singletons": 6292,
+      "reachable": 13854,
+      "selective": {
+        "sibling": {
+          "n": 24398,
+          "shown": 5226,
+          "correct": 3737,
+          "no_companion_but_shown": 732
+        },
+        "complete": {
+          "n": 24398,
+          "shown": 4835,
+          "correct": 3486,
+          "no_companion_but_shown": 684
+        },
+        "binary": {
+          "n": 24398,
+          "shown": 2124,
+          "correct": 1391,
+          "no_companion_but_shown": 385
+        }
+      },
+      "projects": {
+        "python/cpython": {
+          "n": 465,
+          "hits": {
+            "direct": 178,
+            "binary": 259,
+            "occurrences": 284,
+            "days": 285,
+            "decay": 285,
+            "decay_days": 287,
+            "cohort": 286,
+            "complete": 285,
+            "sibling": 291,
+            "raw_counts": 265,
+            "raw_decay": 262,
+            "lexical": 179
+          }
+        },
+        "pypa/pip": {
+          "n": 632,
+          "hits": {
+            "direct": 243,
+            "binary": 300,
+            "occurrences": 322,
+            "days": 327,
+            "decay": 314,
+            "decay_days": 310,
+            "cohort": 319,
+            "complete": 326,
+            "sibling": 326,
+            "raw_counts": 301,
+            "raw_decay": 295,
+            "lexical": 210
+          }
+        },
+        "jupyterlab/jupyterlab": {
+          "n": 613,
+          "hits": {
+            "direct": 313,
+            "binary": 340,
+            "occurrences": 367,
+            "days": 361,
+            "decay": 356,
+            "decay_days": 354,
+            "cohort": 370,
+            "complete": 367,
+            "sibling": 373,
+            "raw_counts": 321,
+            "raw_decay": 315,
+            "lexical": 229
+          }
+        },
+        "bokeh/bokeh": {
+          "n": 695,
+          "hits": {
+            "direct": 336,
+            "binary": 380,
+            "occurrences": 394,
+            "days": 393,
+            "decay": 400,
+            "decay_days": 395,
+            "cohort": 393,
+            "complete": 403,
+            "sibling": 410,
+            "raw_counts": 342,
+            "raw_decay": 330,
+            "lexical": 350
+          }
+        },
+        "tox-dev/tox": {
+          "n": 740,
+          "hits": {
+            "direct": 430,
+            "binary": 444,
+            "occurrences": 487,
+            "days": 473,
+            "decay": 493,
+            "decay_days": 486,
+            "cohort": 486,
+            "complete": 500,
+            "sibling": 505,
+            "raw_counts": 460,
+            "raw_decay": 463,
+            "lexical": 323
+          }
+        },
+        "celery/celery": {
+          "n": 552,
+          "hits": {
+            "direct": 317,
+            "binary": 364,
+            "occurrences": 405,
+            "days": 410,
+            "decay": 394,
+            "decay_days": 402,
+            "cohort": 408,
+            "complete": 408,
+            "sibling": 413,
+            "raw_counts": 384,
+            "raw_decay": 385,
+            "lexical": 292
+          }
+        },
+        "encode/django-rest-framework": {
+          "n": 502,
+          "hits": {
+            "direct": 268,
+            "binary": 298,
+            "occurrences": 333,
+            "days": 337,
+            "decay": 330,
+            "decay_days": 330,
+            "cohort": 339,
+            "complete": 341,
+            "sibling": 342,
+            "raw_counts": 316,
+            "raw_decay": 302,
+            "lexical": 238
+          }
+        },
+        "jupyter/nbconvert": {
+          "n": 531,
+          "hits": {
+            "direct": 272,
+            "binary": 291,
+            "occurrences": 285,
+            "days": 299,
+            "decay": 292,
+            "decay_days": 294,
+            "cohort": 302,
+            "complete": 298,
+            "sibling": 305,
+            "raw_counts": 280,
+            "raw_decay": 274,
+            "lexical": 208
+          }
+        },
+        "python-poetry/poetry-core": {
+          "n": 478,
+          "hits": {
+            "direct": 318,
+            "binary": 338,
+            "occurrences": 353,
+            "days": 352,
+            "decay": 353,
+            "decay_days": 352,
+            "cohort": 354,
+            "complete": 354,
+            "sibling": 360,
+            "raw_counts": 335,
+            "raw_decay": 330,
+            "lexical": 280
+          }
+        },
+        "microsoft/TypeScript": {
+          "n": 500,
+          "hits": {
+            "direct": 333,
+            "binary": 342,
+            "occurrences": 351,
+            "days": 354,
+            "decay": 349,
+            "decay_days": 350,
+            "cohort": 355,
+            "complete": 354,
+            "sibling": 350,
+            "raw_counts": 329,
+            "raw_decay": 328,
+            "lexical": 300
+          }
+        },
+        "nestjs/nest": {
+          "n": 891,
+          "hits": {
+            "direct": 777,
+            "binary": 835,
+            "occurrences": 836,
+            "days": 835,
+            "decay": 837,
+            "decay_days": 840,
+            "cohort": 843,
+            "complete": 842,
+            "sibling": 839,
+            "raw_counts": 799,
+            "raw_decay": 796,
+            "lexical": 698
+          }
+        },
+        "yarnpkg/berry": {
+          "n": 621,
+          "hits": {
+            "direct": 363,
+            "binary": 413,
+            "occurrences": 448,
+            "days": 436,
+            "decay": 442,
+            "decay_days": 437,
+            "cohort": 446,
+            "complete": 437,
+            "sibling": 436,
+            "raw_counts": 422,
+            "raw_decay": 415,
+            "lexical": 265
+          }
+        },
+        "nuxt/nuxt": {
+          "n": 821,
+          "hits": {
+            "direct": 410,
+            "binary": 465,
+            "occurrences": 506,
+            "days": 505,
+            "decay": 509,
+            "decay_days": 509,
+            "cohort": 512,
+            "complete": 515,
+            "sibling": 534,
+            "raw_counts": 471,
+            "raw_decay": 475,
+            "lexical": 339
+          }
+        },
+        "angular/angular": {
+          "n": 582,
+          "hits": {
+            "direct": 327,
+            "binary": 370,
+            "occurrences": 365,
+            "days": 368,
+            "decay": 360,
+            "decay_days": 363,
+            "cohort": 365,
+            "complete": 364,
+            "sibling": 376,
+            "raw_counts": 347,
+            "raw_decay": 336,
+            "lexical": 244
+          }
+        },
+        "astropy/astropy": {
+          "n": 580,
+          "hits": {
+            "direct": 281,
+            "binary": 308,
+            "occurrences": 339,
+            "days": 340,
+            "decay": 327,
+            "decay_days": 333,
+            "cohort": 336,
+            "complete": 336,
+            "sibling": 334,
+            "raw_counts": 293,
+            "raw_decay": 275,
+            "lexical": 238
+          }
+        },
+        "docker/compose": {
+          "n": 757,
+          "hits": {
+            "direct": 524,
+            "binary": 553,
+            "occurrences": 546,
+            "days": 543,
+            "decay": 549,
+            "decay_days": 550,
+            "cohort": 555,
+            "complete": 550,
+            "sibling": 559,
+            "raw_counts": 506,
+            "raw_decay": 511,
+            "lexical": 505
+          }
+        },
+        "hashicorp/terraform": {
+          "n": 691,
+          "hits": {
+            "direct": 380,
+            "binary": 452,
+            "occurrences": 461,
+            "days": 461,
+            "decay": 458,
+            "decay_days": 457,
+            "cohort": 468,
+            "complete": 465,
+            "sibling": 473,
+            "raw_counts": 417,
+            "raw_decay": 428,
+            "lexical": 355
+          }
+        },
+        "Homebrew/brew": {
+          "n": 843,
+          "hits": {
+            "direct": 579,
+            "binary": 632,
+            "occurrences": 661,
+            "days": 646,
+            "decay": 649,
+            "decay_days": 650,
+            "cohort": 649,
+            "complete": 657,
+            "sibling": 664,
+            "raw_counts": 593,
+            "raw_decay": 591,
+            "lexical": 584
+          }
+        },
+        "rails/rails": {
+          "n": 602,
+          "hits": {
+            "direct": 241,
+            "binary": 324,
+            "occurrences": 342,
+            "days": 330,
+            "decay": 342,
+            "decay_days": 336,
+            "cohort": 337,
+            "complete": 351,
+            "sibling": 357,
+            "raw_counts": 306,
+            "raw_decay": 311,
+            "lexical": 216
+          }
+        },
+        "laravel/framework": {
+          "n": 578,
+          "hits": {
+            "direct": 208,
+            "binary": 381,
+            "occurrences": 400,
+            "days": 399,
+            "decay": 397,
+            "decay_days": 391,
+            "cohort": 404,
+            "complete": 405,
+            "sibling": 416,
+            "raw_counts": 360,
+            "raw_decay": 361,
+            "lexical": 197
+          }
+        },
+        "symfony/symfony": {
+          "n": 710,
+          "hits": {
+            "direct": 457,
+            "binary": 498,
+            "occurrences": 514,
+            "days": 517,
+            "decay": 512,
+            "decay_days": 517,
+            "cohort": 514,
+            "complete": 505,
+            "sibling": 527,
+            "raw_counts": 414,
+            "raw_decay": 409,
+            "lexical": 430
+          }
+        },
+        "rust-lang/rust-clippy": {
+          "n": 567,
+          "hits": {
+            "direct": 337,
+            "binary": 400,
+            "occurrences": 425,
+            "days": 423,
+            "decay": 422,
+            "decay_days": 419,
+            "cohort": 427,
+            "complete": 423,
+            "sibling": 430,
+            "raw_counts": 364,
+            "raw_decay": 362,
+            "lexical": 311
+          }
+        },
+        "denoland/deno": {
+          "n": 650,
+          "hits": {
+            "direct": 266,
+            "binary": 331,
+            "occurrences": 374,
+            "days": 374,
+            "decay": 361,
+            "decay_days": 358,
+            "cohort": 378,
+            "complete": 375,
+            "sibling": 381,
+            "raw_counts": 342,
+            "raw_decay": 329,
+            "lexical": 227
+          }
+        },
+        "rust-lang/mdBook": {
+          "n": 630,
+          "hits": {
+            "direct": 376,
+            "binary": 399,
+            "occurrences": 452,
+            "days": 446,
+            "decay": 441,
+            "decay_days": 442,
+            "cohort": 447,
+            "complete": 451,
+            "sibling": 445,
+            "raw_counts": 429,
+            "raw_decay": 435,
+            "lexical": 319
+          }
+        }
+      },
+      "hit3": {
+        "eligible": {
+          "scores": {
+            "direct": {
+              "macro": 55.12349677972384,
+              "pooled": 56.030464184886085,
+              "sum": 8534.0
+            },
+            "binary": {
+              "macro": 63.09077481442923,
+              "pooled": 63.79751821942092,
+              "sum": 9717.0
+            },
+            "occurrences": {
+              "macro": 66.68697050507811,
+              "pooled": 67.29696014706848,
+              "sum": 10250.0
+            },
+            "days": {
+              "macro": 66.52107182148836,
+              "pooled": 67.0606000919178,
+              "sum": 10214.0
+            },
+            "decay": {
+              "macro": 66.1537619391847,
+              "pooled": 66.784846694242,
+              "sum": 10172.0
+            },
+            "decay_days": {
+              "macro": 66.09740180239915,
+              "pooled": 66.71919112336681,
+              "sum": 10162.0
+            },
+            "cohort": {
+              "macro": 67.00391808255972,
+              "pooled": 67.57927910183179,
+              "sum": 10293.0
+            },
+            "complete": {
+              "macro": 67.10243106020543,
+              "pooled": 67.70402468649465,
+              "sum": 10312.0
+            },
+            "sibling": {
+              "macro": 67.9667932383075,
+              "pooled": 68.58380933622217,
+              "sum": 10446.0
+            },
+            "raw_counts": {
+              "macro": 61.18683427276322,
+              "pooled": 61.689974394327365,
+              "sum": 9396.0
+            },
+            "raw_decay": {
+              "macro": 60.60624144781356,
+              "pooled": 61.17786094150088,
+              "sum": 9318.0
+            },
+            "lexical": {
+              "macro": 48.52936030652946,
+              "pooled": 49.48460376862977,
+              "sum": 7537.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 3.5961956906488894,
+              "interval95": [
+                2.5354207975614464,
+                4.630125381771735
+              ],
+              "interval975": [
+                2.3800154376838023,
+                4.764094257194301
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 1024,
+              "fewer": 491
+            },
+            "days-binary": {
+              "gain": 3.4302970070591456,
+              "interval95": [
+                2.4273284776599002,
+                4.454319183440152
+              ],
+              "interval975": [
+                2.2826513168665805,
+                4.612996379655405
+              ],
+              "positive": 21,
+              "negative": 2,
+              "ties": 1,
+              "more": 1013,
+              "fewer": 516
+            },
+            "decay-occurrences": {
+              "gain": -0.5332085658934022,
+              "interval95": [
+                -0.9175423281724139,
+                -0.15250274284242274
+              ],
+              "interval975": [
+                -0.9745888099777732,
+                -0.09370726580098993
+              ],
+              "positive": 7,
+              "negative": 15,
+              "ties": 2,
+              "more": 421,
+              "fewer": 499
+            },
+            "complete-cohort": {
+              "gain": 0.09851297764570892,
+              "interval95": [
+                -0.2534452160990254,
+                0.47389836667795404
+              ],
+              "interval975": [
+                -0.29568754471808334,
+                0.5338643043124743
+              ],
+              "positive": 9,
+              "negative": 12,
+              "ties": 3,
+              "more": 370,
+              "fewer": 351
+            },
+            "sibling-complete": {
+              "gain": 0.8643621781020548,
+              "interval95": [
+                0.48096963633970785,
+                1.248456693089764
+              ],
+              "interval975": [
+                0.4264495991287551,
+                1.2981830629249673
+              ],
+              "positive": 18,
+              "negative": 5,
+              "ties": 1,
+              "more": 423,
+              "fewer": 289
+            },
+            "sibling-direct": {
+              "gain": 12.843296458583659,
+              "interval95": [
+                10.34625550164866,
+                15.803135663520568
+              ],
+              "interval975": [
+                10.054990705543197,
+                16.230934663268723
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2621,
+              "fewer": 709
+            },
+            "complete-direct": {
+              "gain": 11.978934280481605,
+              "interval95": [
+                9.563344551040682,
+                14.792401428390026
+              ],
+              "interval975": [
+                9.290062955820476,
+                15.240211952557624
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2536,
+              "fewer": 758
+            }
+          }
+        },
+        "one": {
+          "scores": {
+            "direct": {
+              "macro": 49.28618062121421,
+              "pooled": 51.55666251556662,
+              "sum": 3312.0
+            },
+            "binary": {
+              "macro": 57.99449339883906,
+              "pooled": 60.818804483188046,
+              "sum": 3907.0
+            },
+            "occurrences": {
+              "macro": 61.84003937551588,
+              "pooled": 64.38356164383562,
+              "sum": 4136.0
+            },
+            "days": {
+              "macro": 61.76991859387717,
+              "pooled": 64.24346201743461,
+              "sum": 4127.0
+            },
+            "decay": {
+              "macro": 61.26881603934863,
+              "pooled": 63.838729763387306,
+              "sum": 4101.0
+            },
+            "decay_days": {
+              "macro": 61.19913128479588,
+              "pooled": 63.74533001245331,
+              "sum": 4095.0
+            },
+            "cohort": {
+              "macro": 62.412148733078034,
+              "pooled": 64.95952677459526,
+              "sum": 4173.0
+            },
+            "complete": {
+              "macro": 62.73298475641782,
+              "pooled": 65.23972602739725,
+              "sum": 4191.0
+            },
+            "sibling": {
+              "macro": 63.974486856611755,
+              "pooled": 66.40722291407222,
+              "sum": 4266.0
+            },
+            "raw_counts": {
+              "macro": 55.48162014368357,
+              "pooled": 58.20361145703612,
+              "sum": 3739.0
+            },
+            "raw_decay": {
+              "macro": 55.18543195003511,
+              "pooled": 58.01681195516812,
+              "sum": 3727.0
+            },
+            "lexical": {
+              "macro": 44.889455384659456,
+              "pooled": 47.47820672478207,
+              "sum": 3050.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 3.8455459766768088,
+              "interval95": [
+                2.6314271365513933,
+                5.038540351727559
+              ],
+              "interval975": [
+                2.4622378566978695,
+                5.21102423187906
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 392,
+              "fewer": 163
+            },
+            "days-binary": {
+              "gain": 3.7754251950380997,
+              "interval95": [
+                2.490939390426287,
+                5.147199526166419
+              ],
+              "interval975": [
+                2.3189643271932354,
+                5.348588167925669
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 384,
+              "fewer": 164
+            },
+            "decay-occurrences": {
+              "gain": -0.5712233361672409,
+              "interval95": [
+                -1.1636143944589152,
+                -0.018088141501924865
+              ],
+              "interval975": [
+                -1.2635514514747581,
+                0.05664698169959363
+              ],
+              "positive": 7,
+              "negative": 12,
+              "ties": 5,
+              "more": 144,
+              "fewer": 179
+            },
+            "complete-cohort": {
+              "gain": 0.3208360233397884,
+              "interval95": [
+                -0.15832712473403673,
+                0.8301014755584922
+              ],
+              "interval975": [
+                -0.22057714426990813,
+                0.910553909850074
+              ],
+              "positive": 13,
+              "negative": 10,
+              "ties": 1,
+              "more": 129,
+              "fewer": 111
+            },
+            "sibling-complete": {
+              "gain": 1.2415021001939381,
+              "interval95": [
+                0.7628918498828645,
+                1.738102892014259
+              ],
+              "interval975": [
+                0.7010602596530419,
+                1.8020312015542517
+              ],
+              "positive": 18,
+              "negative": 3,
+              "ties": 3,
+              "more": 149,
+              "fewer": 74
+            },
+            "sibling-direct": {
+              "gain": 14.688306235397556,
+              "interval95": [
+                11.577243213053295,
+                18.413360145577986
+              ],
+              "interval975": [
+                11.153466721270794,
+                18.989091050399377
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1158,
+              "fewer": 204
+            },
+            "complete-direct": {
+              "gain": 13.446804135203616,
+              "interval95": [
+                10.372613229811671,
+                17.087513972194117
+              ],
+              "interval975": [
+                9.967981576265085,
+                17.626081771792357
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1115,
+              "fewer": 236
+            }
+          }
+        },
+        "multiple": {
+          "scores": {
+            "direct": {
+              "macro": 58.59617508402124,
+              "pooled": 59.29374361303509,
+              "sum": 5222.0
+            },
+            "binary": {
+              "macro": 65.54147468096812,
+              "pooled": 65.97025093675487,
+              "sum": 5810.0
+            },
+            "occurrences": {
+              "macro": 68.9041872939491,
+              "pooled": 69.42205064153514,
+              "sum": 6114.0
+            },
+            "days": {
+              "macro": 68.64471787723092,
+              "pooled": 69.11547632565005,
+              "sum": 6087.0
+            },
+            "decay": {
+              "macro": 68.37613062278379,
+              "pooled": 68.9338026569774,
+              "sum": 6071.0
+            },
+            "decay_days": {
+              "macro": 68.34904378740949,
+              "pooled": 68.88838423980924,
+              "sum": 6067.0
+            },
+            "cohort": {
+              "macro": 68.96664168409815,
+              "pooled": 69.49017826728738,
+              "sum": 6120.0
+            },
+            "complete": {
+              "macro": 68.98352482701343,
+              "pooled": 69.50153287157943,
+              "sum": 6121.0
+            },
+            "sibling": {
+              "macro": 69.63415196640793,
+              "pooled": 70.1714545248098,
+              "sum": 6180.0
+            },
+            "raw_counts": {
+              "macro": 63.723963703698516,
+              "pooled": 64.23299648007267,
+              "sum": 5657.0
+            },
+            "raw_decay": {
+              "macro": 62.96549679652331,
+              "pooled": 63.483592596798,
+              "sum": 5591.0
+            },
+            "lexical": {
+              "macro": 50.44975543219093,
+              "pooled": 50.948109458385375,
+              "sum": 4487.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 3.362712612980964,
+              "interval95": [
+                2.230871556205769,
+                4.503761870049515
+              ],
+              "interval975": [
+                2.0647123130550256,
+                4.673059102647171
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 632,
+              "fewer": 328
+            },
+            "days-binary": {
+              "gain": 3.103243196262793,
+              "interval95": [
+                2.1437406377114328,
+                4.082482535384186
+              ],
+              "interval975": [
+                2.010493508272736,
+                4.257162298121674
+              ],
+              "positive": 20,
+              "negative": 2,
+              "ties": 2,
+              "more": 629,
+              "fewer": 352
+            },
+            "decay-occurrences": {
+              "gain": -0.5280566711652971,
+              "interval95": [
+                -1.0408804327265657,
+                0.008085895507457915
+              ],
+              "interval975": [
+                -1.1126331865432848,
+                0.08559267616735161
+              ],
+              "positive": 8,
+              "negative": 16,
+              "ties": 0,
+              "more": 277,
+              "fewer": 320
+            },
+            "complete-cohort": {
+              "gain": 0.016883142915288436,
+              "interval95": [
+                -0.5589548780789606,
+                0.607841260122054
+              ],
+              "interval975": [
+                -0.6460006191675083,
+                0.7016449071860148
+              ],
+              "positive": 12,
+              "negative": 11,
+              "ties": 1,
+              "more": 241,
+              "fewer": 240
+            },
+            "sibling-complete": {
+              "gain": 0.6506271393945019,
+              "interval95": [
+                0.07647121271252666,
+                1.2243821346766512
+              ],
+              "interval975": [
+                -0.009063144412237491,
+                1.291696812670453
+              ],
+              "positive": 15,
+              "negative": 7,
+              "ties": 2,
+              "more": 274,
+              "fewer": 215
+            },
+            "sibling-direct": {
+              "gain": 11.037976882386687,
+              "interval95": [
+                9.278948131538504,
+                12.830230814107681
+              ],
+              "interval975": [
+                9.031617603656796,
+                13.10771777079907
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1463,
+              "fewer": 505
+            },
+            "complete-direct": {
+              "gain": 10.387349742992185,
+              "interval95": [
+                8.689364510859477,
+                12.08086247750076
+              ],
+              "interval975": [
+                8.436276387791493,
+                12.312027901479116
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1421,
+              "fewer": 522
+            }
+          }
+        },
+        "small": {
+          "scores": {
+            "direct": {
+              "macro": 52.67990494058849,
+              "pooled": 54.22173998816334,
+              "sum": 5497.0
+            },
+            "binary": {
+              "macro": 61.86695678615115,
+              "pooled": 63.3359637009272,
+              "sum": 6421.0
+            },
+            "occurrences": {
+              "macro": 65.76058238122565,
+              "pooled": 67.14342079305582,
+              "sum": 6807.0
+            },
+            "days": {
+              "macro": 65.6176302179842,
+              "pooled": 66.97573485894654,
+              "sum": 6790.0
+            },
+            "decay": {
+              "macro": 65.3977844887633,
+              "pooled": 66.81791280331426,
+              "sum": 6774.0
+            },
+            "decay_days": {
+              "macro": 65.13877917319058,
+              "pooled": 66.5515880844348,
+              "sum": 6747.0
+            },
+            "cohort": {
+              "macro": 66.26461639475725,
+              "pooled": 67.65634247386072,
+              "sum": 6859.0
+            },
+            "complete": {
+              "macro": 66.5163451402555,
+              "pooled": 67.95225882817124,
+              "sum": 6889.0
+            },
+            "sibling": {
+              "macro": 67.49570904529757,
+              "pooled": 68.87946340501085,
+              "sum": 6983.0
+            },
+            "raw_counts": {
+              "macro": 59.62651760263048,
+              "pooled": 61.31386861313869,
+              "sum": 6216.0
+            },
+            "raw_decay": {
+              "macro": 59.426043669917284,
+              "pooled": 61.156046557506414,
+              "sum": 6200.0
+            },
+            "lexical": {
+              "macro": 47.291188690955174,
+              "pooled": 48.64864864864865,
+              "sum": 4932.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 3.893625595074514,
+              "interval95": [
+                2.7470398794306417,
+                5.010733667323036
+              ],
+              "interval975": [
+                2.5802110862823,
+                5.156192552653324
+              ],
+              "positive": 20,
+              "negative": 2,
+              "ties": 2,
+              "more": 679,
+              "fewer": 293
+            },
+            "days-binary": {
+              "gain": 3.7506734318330586,
+              "interval95": [
+                2.616764830199977,
+                4.9347737522839665
+              ],
+              "interval975": [
+                2.4377637180491716,
+                5.112334454536087
+              ],
+              "positive": 22,
+              "negative": 2,
+              "ties": 0,
+              "more": 667,
+              "fewer": 298
+            },
+            "decay-occurrences": {
+              "gain": -0.36279789246233857,
+              "interval95": [
+                -0.834182139526126,
+                0.11463214472567484
+              ],
+              "interval975": [
+                -0.8979477091726913,
+                0.18313805666964766
+              ],
+              "positive": 10,
+              "negative": 13,
+              "ties": 1,
+              "more": 265,
+              "fewer": 298
+            },
+            "complete-cohort": {
+              "gain": 0.25172874549823293,
+              "interval95": [
+                -0.17370607866070062,
+                0.6835254695992562
+              ],
+              "interval975": [
+                -0.23210000938993938,
+                0.7395661328715282
+              ],
+              "positive": 12,
+              "negative": 11,
+              "ties": 1,
+              "more": 230,
+              "fewer": 200
+            },
+            "sibling-complete": {
+              "gain": 0.9793639050420796,
+              "interval95": [
+                0.5072034857718081,
+                1.4800786769547314
+              ],
+              "interval975": [
+                0.4347174895444768,
+                1.5660953955377896
+              ],
+              "positive": 16,
+              "negative": 7,
+              "ties": 1,
+              "more": 263,
+              "fewer": 169
+            },
+            "sibling-direct": {
+              "gain": 14.815804104709073,
+              "interval95": [
+                11.835946919493155,
+                18.3449899212499
+              ],
+              "interval975": [
+                11.425346974703155,
+                18.866228657160722
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1858,
+              "fewer": 372
+            },
+            "complete-direct": {
+              "gain": 13.83644019966699,
+              "interval95": [
+                10.856611201132978,
+                17.232469939029336
+              ],
+              "interval975": [
+                10.517458182750307,
+                17.812898479505826
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1798,
+              "fewer": 406
+            }
+          }
+        },
+        "including_new": {
+          "scores": {
+            "direct": {
+              "macro": 47.026300145179036,
+              "pooled": 47.13354689053352,
+              "sum": 8534.0
+            },
+            "binary": {
+              "macro": 53.53653548219266,
+              "pooled": 53.66729261018447,
+              "sum": 9717.0
+            },
+            "occurrences": {
+              "macro": 56.55610680009525,
+              "pooled": 56.611068154203025,
+              "sum": 10250.0
+            },
+            "days": {
+              "macro": 56.41255457768577,
+              "pooled": 56.41223903678338,
+              "sum": 10214.0
+            },
+            "decay": {
+              "macro": 56.12006306673707,
+              "pooled": 56.18027173312714,
+              "sum": 10172.0
+            },
+            "decay_days": {
+              "macro": 56.08323429703711,
+              "pooled": 56.12504142273279,
+              "sum": 10162.0
+            },
+            "cohort": {
+              "macro": 56.832093264361596,
+              "pooled": 56.8485584888987,
+              "sum": 10293.0
+            },
+            "complete": {
+              "macro": 56.925668985485345,
+              "pooled": 56.95349607864796,
+              "sum": 10312.0
+            },
+            "sibling": {
+              "macro": 57.66427605290792,
+              "pooled": 57.693582237932176,
+              "sum": 10446.0
+            },
+            "raw_counts": {
+              "macro": 51.933685847266155,
+              "pooled": 51.89439964652601,
+              "sum": 9396.0
+            },
+            "raw_decay": {
+              "macro": 51.45690513601863,
+              "pooled": 51.46360322545013,
+              "sum": 9318.0
+            },
+            "lexical": {
+              "macro": 41.39486407423009,
+              "pooled": 41.62708494421739,
+              "sum": 7537.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 3.019571317902599,
+              "interval95": [
+                2.0965573476496497,
+                3.933731249314361
+              ],
+              "interval975": [
+                1.9588849231258396,
+                4.063158134210146
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 1024,
+              "fewer": 491
+            },
+            "days-binary": {
+              "gain": 2.876019095493115,
+              "interval95": [
+                2.0045274346044564,
+                3.790759945852203
+              ],
+              "interval975": [
+                1.8921827716191932,
+                3.9083574190170136
+              ],
+              "positive": 21,
+              "negative": 2,
+              "ties": 1,
+              "more": 1013,
+              "fewer": 516
+            },
+            "decay-occurrences": {
+              "gain": -0.4360437333581897,
+              "interval95": [
+                -0.7689055689101866,
+                -0.10709512242133144
+              ],
+              "interval975": [
+                -0.8160457513583448,
+                -0.060070231805726716
+              ],
+              "positive": 7,
+              "negative": 15,
+              "ties": 2,
+              "more": 421,
+              "fewer": 499
+            },
+            "complete-cohort": {
+              "gain": 0.09357572112375329,
+              "interval95": [
+                -0.20294624817706347,
+                0.4085884687774461
+              ],
+              "interval975": [
+                -0.23777840769963998,
+                0.4661249793566635
+              ],
+              "positive": 9,
+              "negative": 12,
+              "ties": 3,
+              "more": 370,
+              "fewer": 351
+            },
+            "sibling-complete": {
+              "gain": 0.7386070674225843,
+              "interval95": [
+                0.41164652284722003,
+                1.0658324791659364
+              ],
+              "interval975": [
+                0.36495111067327995,
+                1.1085143032330735
+              ],
+              "positive": 18,
+              "negative": 5,
+              "ties": 1,
+              "more": 423,
+              "fewer": 289
+            },
+            "sibling-direct": {
+              "gain": 10.637975907728888,
+              "interval95": [
+                8.802972081818933,
+                12.79026268458055
+              ],
+              "interval975": [
+                8.552281340840953,
+                13.126702708424219
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2621,
+              "fewer": 709
+            },
+            "complete-direct": {
+              "gain": 9.899368840306304,
+              "interval95": [
+                8.088796398359074,
+                11.988744867551267
+              ],
+              "interval975": [
+                7.875002283137202,
+                12.308421963390263
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2536,
+              "fewer": 758
+            }
+          }
+        },
+        "code_cue": {
+          "scores": {
+            "direct": {
+              "macro": 52.95392575152352,
+              "pooled": 54.09327370630647,
+              "sum": 5927.0
+            },
+            "binary": {
+              "macro": 61.22316850009458,
+              "pooled": 62.57187186273615,
+              "sum": 6856.0
+            },
+            "occurrences": {
+              "macro": 65.33467349516381,
+              "pooled": 66.42329104681939,
+              "sum": 7278.0
+            },
+            "days": {
+              "macro": 65.19576585248282,
+              "pooled": 66.20425298895684,
+              "sum": 7254.0
+            },
+            "decay": {
+              "macro": 64.67754400502034,
+              "pooled": 65.81180980195309,
+              "sum": 7211.0
+            },
+            "decay_days": {
+              "macro": 64.54587514110592,
+              "pooled": 65.62015150132335,
+              "sum": 7190.0
+            },
+            "cohort": {
+              "macro": 65.66611343617215,
+              "pooled": 66.67883544765904,
+              "sum": 7306.0
+            },
+            "complete": {
+              "macro": 65.84155135904878,
+              "pooled": 66.92525326275441,
+              "sum": 7333.0
+            },
+            "sibling": {
+              "macro": 66.80896515222985,
+              "pooled": 67.96568403760153,
+              "sum": 7447.0
+            },
+            "raw_counts": {
+              "macro": 58.92081549740487,
+              "pooled": 59.71525052477868,
+              "sum": 6543.0
+            },
+            "raw_decay": {
+              "macro": 58.26033264603675,
+              "pooled": 59.222414894587935,
+              "sum": 6489.0
+            },
+            "lexical": {
+              "macro": 47.68702320840186,
+              "pooled": 49.36570229077302,
+              "sum": 5409.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 4.11150499506923,
+              "interval95": [
+                2.7557560894554243,
+                5.4854560075738465
+              ],
+              "interval975": [
+                2.5591774417536812,
+                5.688319293214023
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 788,
+              "fewer": 366
+            },
+            "days-binary": {
+              "gain": 3.97259735238825,
+              "interval95": [
+                2.7193940082265677,
+                5.279992677118645
+              ],
+              "interval975": [
+                2.5347746748272413,
+                5.458436712185077
+              ],
+              "positive": 22,
+              "negative": 2,
+              "ties": 0,
+              "more": 778,
+              "fewer": 380
+            },
+            "decay-occurrences": {
+              "gain": -0.6571294901434722,
+              "interval95": [
+                -1.0897545591589148,
+                -0.23867471551147373
+              ],
+              "interval975": [
+                -1.1547757949959967,
+                -0.17859892522879278
+              ],
+              "positive": 5,
+              "negative": 18,
+              "ties": 1,
+              "more": 299,
+              "fewer": 366
+            },
+            "complete-cohort": {
+              "gain": 0.17543792287661134,
+              "interval95": [
+                -0.16403125619523296,
+                0.5501213235124796
+              ],
+              "interval975": [
+                -0.20920169379007725,
+                0.6105511819197837
+              ],
+              "positive": 11,
+              "negative": 13,
+              "ties": 0,
+              "more": 273,
+              "fewer": 246
+            },
+            "sibling-complete": {
+              "gain": 0.9674137931810755,
+              "interval95": [
+                0.4684171300659145,
+                1.4557428672516124
+              ],
+              "interval975": [
+                0.4024790578769844,
+                1.537465498799007
+              ],
+              "positive": 18,
+              "negative": 6,
+              "ties": 0,
+              "more": 333,
+              "fewer": 219
+            },
+            "sibling-direct": {
+              "gain": 13.855039400706325,
+              "interval95": [
+                10.941949946523685,
+                17.1663351017976
+              ],
+              "interval975": [
+                10.573719745583245,
+                17.72430741310492
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2052,
+              "fewer": 532
+            },
+            "complete-direct": {
+              "gain": 12.887625607525246,
+              "interval95": [
+                9.961091829736402,
+                16.1450604372292
+              ],
+              "interval975": [
+                9.612196277963731,
+                16.694218678973602
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 1986,
+              "fewer": 580
+            }
+          }
+        },
+        "code_only": {
+          "scores": {
+            "direct": {
+              "macro": 50.60996233375741,
+              "pooled": 52.08653846153845,
+              "sum": 5417.0
+            },
+            "binary": {
+              "macro": 58.88038319169414,
+              "pooled": 60.62499999999999,
+              "sum": 6305.0
+            },
+            "occurrences": {
+              "macro": 63.2176926272089,
+              "pooled": 64.71153846153847,
+              "sum": 6730.0
+            },
+            "days": {
+              "macro": 62.890783619851064,
+              "pooled": 64.3076923076923,
+              "sum": 6688.0
+            },
+            "decay": {
+              "macro": 62.709894506360406,
+              "pooled": 64.23076923076924,
+              "sum": 6680.0
+            },
+            "decay_days": {
+              "macro": 62.70573702173614,
+              "pooled": 64.16346153846155,
+              "sum": 6673.0
+            },
+            "cohort": {
+              "macro": 63.28781156625494,
+              "pooled": 64.75,
+              "sum": 6734.0
+            },
+            "complete": {
+              "macro": 63.6749359820191,
+              "pooled": 65.16346153846155,
+              "sum": 6777.0
+            },
+            "sibling": {
+              "macro": 64.91534892777754,
+              "pooled": 66.46153846153847,
+              "sum": 6912.0
+            },
+            "raw_counts": {
+              "macro": 56.196878279155946,
+              "pooled": 57.24038461538462,
+              "sum": 5953.0
+            },
+            "raw_decay": {
+              "macro": 55.86507611973214,
+              "pooled": 57.08653846153846,
+              "sum": 5937.0
+            },
+            "lexical": {
+              "macro": 48.324539747955946,
+              "pooled": 50.21153846153846,
+              "sum": 5222.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 4.337309435514754,
+              "interval95": [
+                2.6684705669213082,
+                6.154384947615936
+              ],
+              "interval975": [
+                2.445614819491961,
+                6.47100767803686
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 774,
+              "fewer": 349
+            },
+            "days-binary": {
+              "gain": 4.010400428156933,
+              "interval95": [
+                2.441755587428934,
+                5.73503647184084
+              ],
+              "interval975": [
+                2.243746414065494,
+                6.001604622183397
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 752,
+              "fewer": 369
+            },
+            "decay-occurrences": {
+              "gain": -0.5077981208484755,
+              "interval95": [
+                -1.0406016041911719,
+                0.00823497443667543
+              ],
+              "interval975": [
+                -1.114555741224841,
+                0.07883449454934104
+              ],
+              "positive": 8,
+              "negative": 16,
+              "ties": 0,
+              "more": 289,
+              "fewer": 339
+            },
+            "complete-cohort": {
+              "gain": 0.3871244157641716,
+              "interval95": [
+                0.011842122841183064,
+                0.7782365773857576
+              ],
+              "interval975": [
+                -0.04396452644469839,
+                0.8383398061763065
+              ],
+              "positive": 14,
+              "negative": 9,
+              "ties": 1,
+              "more": 280,
+              "fewer": 237
+            },
+            "sibling-complete": {
+              "gain": 1.240412945758439,
+              "interval95": [
+                0.7339992624650845,
+                1.7540100771946683
+              ],
+              "interval975": [
+                0.6680634806144817,
+                1.8299044560068713
+              ],
+              "positive": 18,
+              "negative": 3,
+              "ties": 3,
+              "more": 333,
+              "fewer": 198
+            },
+            "sibling-direct": {
+              "gain": 14.30538659402013,
+              "interval95": [
+                11.01549357322824,
+                17.920907108242652
+              ],
+              "interval975": [
+                10.532526077281936,
+                18.47105375712255
+              ],
+              "positive": 23,
+              "negative": 1,
+              "ties": 0,
+              "more": 1979,
+              "fewer": 484
+            },
+            "complete-direct": {
+              "gain": 13.064973648261693,
+              "interval95": [
+                9.686712171546988,
+                16.751021277605705
+              ],
+              "interval975": [
+                9.172886217818915,
+                17.290474028786434
+              ],
+              "positive": 23,
+              "negative": 1,
+              "ties": 0,
+              "more": 1901,
+              "fewer": 541
+            }
+          }
+        },
+        "unlinked": {
+          "scores": {
+            "direct": {
+              "macro": 18.083211742230052,
+              "pooled": 17.888888888888886,
+              "sum": 483.0
+            },
+            "binary": {
+              "macro": 5.084368240790849,
+              "pooled": 5.037037037037037,
+              "sum": 136.0
+            },
+            "occurrences": {
+              "macro": 5.074696001859193,
+              "pooled": 4.962962962962963,
+              "sum": 134.0
+            },
+            "days": {
+              "macro": 5.2013369991786815,
+              "pooled": 5.111111111111112,
+              "sum": 138.0
+            },
+            "decay": {
+              "macro": 5.614365739822913,
+              "pooled": 5.592592592592593,
+              "sum": 151.0
+            },
+            "decay_days": {
+              "macro": 5.268619932401284,
+              "pooled": 5.0740740740740735,
+              "sum": 137.0
+            },
+            "cohort": {
+              "macro": 5.922063566621935,
+              "pooled": 5.777777777777778,
+              "sum": 156.0
+            },
+            "complete": {
+              "macro": 5.112483089253931,
+              "pooled": 5.0,
+              "sum": 135.0
+            },
+            "sibling": {
+              "macro": 7.499803619353004,
+              "pooled": 7.444444444444444,
+              "sum": 201.0
+            },
+            "raw_counts": {
+              "macro": 1.5118869533752237,
+              "pooled": 1.5185185185185186,
+              "sum": 41.0
+            },
+            "raw_decay": {
+              "macro": 1.5118869533752237,
+              "pooled": 1.5185185185185186,
+              "sum": 41.0
+            },
+            "lexical": {
+              "macro": 16.64760182605632,
+              "pooled": 16.48148148148148,
+              "sum": 445.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": -0.009672238931655364,
+              "interval95": [
+                -0.6796089626406765,
+                0.6161186536948255
+              ],
+              "interval975": [
+                -0.7720968702201965,
+                0.7002713705608032
+              ],
+              "positive": 8,
+              "negative": 7,
+              "ties": 9,
+              "more": 31,
+              "fewer": 33
+            },
+            "days-binary": {
+              "gain": 0.11696875838783231,
+              "interval95": [
+                -0.538980749697163,
+                0.6884436618840776
+              ],
+              "interval975": [
+                -0.6425101378426232,
+                0.7590832996573391
+              ],
+              "positive": 12,
+              "negative": 7,
+              "ties": 5,
+              "more": 33,
+              "fewer": 31
+            },
+            "decay-occurrences": {
+              "gain": 0.5396697379637195,
+              "interval95": [
+                -0.03603995544572965,
+                1.1168957697054431
+              ],
+              "interval975": [
+                -0.1025202184936818,
+                1.2037050789230783
+              ],
+              "positive": 13,
+              "negative": 5,
+              "ties": 6,
+              "more": 42,
+              "fewer": 25
+            },
+            "complete-cohort": {
+              "gain": -0.809580477368003,
+              "interval95": [
+                -1.810456041851038,
+                0.1584893351856963
+              ],
+              "interval975": [
+                -1.950539417841756,
+                0.29634837440749284
+              ],
+              "positive": 8,
+              "negative": 11,
+              "ties": 5,
+              "more": 35,
+              "fewer": 56
+            },
+            "sibling-complete": {
+              "gain": 2.3873205300990734,
+              "interval95": [
+                1.5451556349392324,
+                3.1554616700261713
+              ],
+              "interval975": [
+                1.407572217429556,
+                3.264244188966293
+              ],
+              "positive": 19,
+              "negative": 2,
+              "ties": 3,
+              "more": 96,
+              "fewer": 30
+            },
+            "sibling-direct": {
+              "gain": -10.583408122877048,
+              "interval95": [
+                -12.416201237164934,
+                -8.781024198950833
+              ],
+              "interval975": [
+                -12.658223454488096,
+                -8.52461013887814
+              ],
+              "positive": 0,
+              "negative": 23,
+              "ties": 1,
+              "more": 46,
+              "fewer": 328
+            },
+            "complete-direct": {
+              "gain": -12.97072865297612,
+              "interval95": [
+                -14.79865387242093,
+                -11.107742363115367
+              ],
+              "interval975": [
+                -15.037758114981374,
+                -10.796254806137327
+              ],
+              "positive": 0,
+              "negative": 23,
+              "ties": 1,
+              "more": 23,
+              "fewer": 371
+            }
+          }
+        },
+        "linked": {
+          "scores": {
+            "direct": {
+              "macro": 62.644437397610886,
+              "pooled": 64.24866331497884,
+              "sum": 8051.0
+            },
+            "binary": {
+              "macro": 75.65062463995736,
+              "pooled": 76.45838320964009,
+              "sum": 9581.0
+            },
+            "occurrences": {
+              "macro": 80.1362829851635,
+              "pooled": 80.72779506823079,
+              "sum": 10116.0
+            },
+            "days": {
+              "macro": 79.91508056235453,
+              "pooled": 80.40858670497167,
+              "sum": 10076.0
+            },
+            "decay": {
+              "macro": 79.30370376231961,
+              "pooled": 79.96967520549039,
+              "sum": 10021.0
+            },
+            "decay_days": {
+              "macro": 79.3651596256042,
+              "pooled": 80.0015960418163,
+              "sum": 10025.0
+            },
+            "cohort": {
+              "macro": 80.33506656305761,
+              "pooled": 80.89537945894183,
+              "sum": 10137.0
+            },
+            "complete": {
+              "macro": 80.68954679950507,
+              "pooled": 81.21458782220094,
+              "sum": 10177.0
+            },
+            "sibling": {
+              "macro": 81.21106965261835,
+              "pooled": 81.75724203974144,
+              "sum": 10245.0
+            },
+            "raw_counts": {
+              "macro": 74.21158205968938,
+              "pooled": 74.65485595722608,
+              "sum": 9355.0
+            },
+            "raw_decay": {
+              "macro": 73.44121055011703,
+              "pooled": 74.03239964887081,
+              "sum": 9277.0
+            },
+            "lexical": {
+              "macro": 55.01056488167727,
+              "pooled": 56.595642805841514,
+              "sum": 7092.0
+            }
+          },
+          "differences": {
+            "occurrences-binary": {
+              "gain": 4.485658345206132,
+              "interval95": [
+                3.197330671808348,
+                5.752115524407271
+              ],
+              "interval975": [
+                3.0167500867143207,
+                5.909954607190231
+              ],
+              "positive": 21,
+              "negative": 3,
+              "ties": 0,
+              "more": 993,
+              "fewer": 458
+            },
+            "days-binary": {
+              "gain": 4.264455922397169,
+              "interval95": [
+                3.016468719186284,
+                5.5552014187653365
+              ],
+              "interval975": [
+                2.8318624792160922,
+                5.747422456238876
+              ],
+              "positive": 21,
+              "negative": 2,
+              "ties": 1,
+              "more": 980,
+              "fewer": 485
+            },
+            "decay-occurrences": {
+              "gain": -0.8325792228438922,
+              "interval95": [
+                -1.3008311622262851,
+                -0.38350779929936146
+              ],
+              "interval975": [
+                -1.3659793787836905,
+                -0.31650856940084166
+              ],
+              "positive": 6,
+              "negative": 17,
+              "ties": 1,
+              "more": 379,
+              "fewer": 474
+            },
+            "complete-cohort": {
+              "gain": 0.35448023644745286,
+              "interval95": [
+                -0.08166490859381877,
+                0.8085654628736327
+              ],
+              "interval975": [
+                -0.1389025741153504,
+                0.8775918869627697
+              ],
+              "positive": 14,
+              "negative": 9,
+              "ties": 1,
+              "more": 335,
+              "fewer": 295
+            },
+            "sibling-complete": {
+              "gain": 0.521522853113276,
+              "interval95": [
+                0.0932569504543105,
+                0.9510432160300445
+              ],
+              "interval975": [
+                0.03110287601603227,
+                1.0138261693052426
+              ],
+              "positive": 16,
+              "negative": 7,
+              "ties": 1,
+              "more": 327,
+              "fewer": 259
+            },
+            "sibling-direct": {
+              "gain": 18.566632255007463,
+              "interval95": [
+                15.034731722243988,
+                22.640928390953658
+              ],
+              "interval975": [
+                14.551062683445592,
+                23.334800170033912
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2575,
+              "fewer": 381
+            },
+            "complete-direct": {
+              "gain": 18.045109401894184,
+              "interval95": [
+                14.570937135388375,
+                21.988854519465697
+              ],
+              "interval975": [
+                14.114043105099563,
+                22.63936859219421
+              ],
+              "positive": 24,
+              "negative": 0,
+              "ties": 0,
+              "more": 2513,
+              "fewer": 387
+            }
+          }
+        }
+      },
+      "timing": {
+        "design": 73.31212959999903,
+        "inference": 147.74737549573183
+      }
+    },
+    "new": {
+      "n": 6938,
+      "eligible": 6182,
+      "only_unseen": 605,
+      "singletons": 151,
+      "reachable": 4750,
+      "selective": {
+        "static": {
+          "n": 6938,
+          "shown": 396,
+          "correct": 222,
+          "no_companion_but_shown": 43
+        },
+        "transfer": {
+          "n": 6938,
+          "shown": 1617,
+          "correct": 918,
+          "no_companion_but_shown": 98
+        }
+      },
+      "projects": {
+        "python/cpython": {
+          "n": 503,
+          "hits": {
+            "static": 64,
+            "siblings": 111,
+            "transfer": 110,
+            "raw_paths": 88,
+            "lexical": 7
+          }
+        },
+        "pypa/pip": {
+          "n": 670,
+          "hits": {
+            "static": 141,
+            "siblings": 157,
+            "transfer": 157,
+            "raw_paths": 126,
+            "lexical": 43
+          }
+        },
+        "jupyterlab/jupyterlab": {
+          "n": 136,
+          "hits": {
+            "static": 68,
+            "siblings": 73,
+            "transfer": 80,
+            "raw_paths": 60,
+            "lexical": 41
+          }
+        },
+        "bokeh/bokeh": {
+          "n": 277,
+          "hits": {
+            "static": 138,
+            "siblings": 174,
+            "transfer": 178,
+            "raw_paths": 159,
+            "lexical": 50
+          }
+        },
+        "tox-dev/tox": {
+          "n": 694,
+          "hits": {
+            "static": 277,
+            "siblings": 309,
+            "transfer": 305,
+            "raw_paths": 280,
+            "lexical": 48
+          }
+        },
+        "celery/celery": {
+          "n": 88,
+          "hits": {
+            "static": 39,
+            "siblings": 49,
+            "transfer": 45,
+            "raw_paths": 34,
+            "lexical": 15
+          }
+        },
+        "encode/django-rest-framework": {
+          "n": 45,
+          "hits": {
+            "static": 15,
+            "siblings": 27,
+            "transfer": 26,
+            "raw_paths": 15,
+            "lexical": 7
+          }
+        },
+        "jupyter/nbconvert": {
+          "n": 105,
+          "hits": {
+            "static": 54,
+            "siblings": 65,
+            "transfer": 63,
+            "raw_paths": 51,
+            "lexical": 37
+          }
+        },
+        "python-poetry/poetry-core": {
+          "n": 58,
+          "hits": {
+            "static": 29,
+            "siblings": 30,
+            "transfer": 39,
+            "raw_paths": 34,
+            "lexical": 13
+          }
+        },
+        "microsoft/TypeScript": {
+          "n": 407,
+          "hits": {
+            "static": 209,
+            "siblings": 249,
+            "transfer": 270,
+            "raw_paths": 244,
+            "lexical": 46
+          }
+        },
+        "nestjs/nest": {
+          "n": 132,
+          "hits": {
+            "static": 56,
+            "siblings": 75,
+            "transfer": 87,
+            "raw_paths": 73,
+            "lexical": 25
+          }
+        },
+        "yarnpkg/berry": {
+          "n": 598,
+          "hits": {
+            "static": 210,
+            "siblings": 226,
+            "transfer": 215,
+            "raw_paths": 190,
+            "lexical": 27
+          }
+        },
+        "nuxt/nuxt": {
+          "n": 319,
+          "hits": {
+            "static": 206,
+            "siblings": 209,
+            "transfer": 209,
+            "raw_paths": 171,
+            "lexical": 66
+          }
+        },
+        "angular/angular": {
+          "n": 99,
+          "hits": {
+            "static": 58,
+            "siblings": 58,
+            "transfer": 54,
+            "raw_paths": 47,
+            "lexical": 34
+          }
+        },
+        "astropy/astropy": {
+          "n": 399,
+          "hits": {
+            "static": 130,
+            "siblings": 170,
+            "transfer": 162,
+            "raw_paths": 133,
+            "lexical": 34
+          }
+        },
+        "docker/compose": {
+          "n": 212,
+          "hits": {
+            "static": 112,
+            "siblings": 116,
+            "transfer": 120,
+            "raw_paths": 55,
+            "lexical": 78
+          }
+        },
+        "hashicorp/terraform": {
+          "n": 283,
+          "hits": {
+            "static": 95,
+            "siblings": 109,
+            "transfer": 123,
+            "raw_paths": 88,
+            "lexical": 73
+          }
+        },
+        "Homebrew/brew": {
+          "n": 127,
+          "hits": {
+            "static": 63,
+            "siblings": 75,
+            "transfer": 79,
+            "raw_paths": 60,
+            "lexical": 42
+          }
+        },
+        "rails/rails": {
+          "n": 41,
+          "hits": {
+            "static": 26,
+            "siblings": 31,
+            "transfer": 30,
+            "raw_paths": 22,
+            "lexical": 13
+          }
+        },
+        "laravel/framework": {
+          "n": 95,
+          "hits": {
+            "static": 52,
+            "siblings": 54,
+            "transfer": 56,
+            "raw_paths": 34,
+            "lexical": 38
+          }
+        },
+        "symfony/symfony": {
+          "n": 269,
+          "hits": {
+            "static": 172,
+            "siblings": 180,
+            "transfer": 188,
+            "raw_paths": 161,
+            "lexical": 61
+          }
+        },
+        "rust-lang/rust-clippy": {
+          "n": 176,
+          "hits": {
+            "static": 117,
+            "siblings": 123,
+            "transfer": 121,
+            "raw_paths": 87,
+            "lexical": 35
+          }
+        },
+        "denoland/deno": {
+          "n": 335,
+          "hits": {
+            "static": 136,
+            "siblings": 147,
+            "transfer": 162,
+            "raw_paths": 140,
+            "lexical": 40
+          }
+        },
+        "rust-lang/mdBook": {
+          "n": 114,
+          "hits": {
+            "static": 52,
+            "siblings": 67,
+            "transfer": 72,
+            "raw_paths": 62,
+            "lexical": 44
+          }
+        }
+      },
+      "hit3": {
+        "eligible": {
+          "scores": {
+            "static": {
+              "macro": 46.166834886988184,
+              "pooled": 40.74733096085409,
+              "sum": 2519.0
+            },
+            "siblings": {
+              "macro": 53.43837711200147,
+              "pooled": 46.651569071497896,
+              "sum": 2884.0
+            },
+            "transfer": {
+              "macro": 55.079097383335174,
+              "pooled": 47.73536072468457,
+              "sum": 2951.0
+            },
+            "raw_paths": {
+              "macro": 43.24823349540045,
+              "pooled": 39.04885150436752,
+              "sum": 2414.0
+            },
+            "lexical": {
+              "macro": 21.33137318214403,
+              "pooled": 14.83338725331608,
+              "sum": 917.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 8.912262496346981,
+              "interval95": [
+                6.225499209916945,
+                11.745910199573784
+              ],
+              "interval975": [
+                5.869316384200936,
+                12.193955720164658
+              ],
+              "positive": 23,
+              "negative": 1,
+              "ties": 0,
+              "more": 730,
+              "fewer": 298
+            },
+            "transfer-siblings": {
+              "gain": 1.640720271333696,
+              "interval95": [
+                -0.02789505393704113,
+                3.5116151923203502
+              ],
+              "interval975": [
+                -0.24105484145285958,
+                3.835266250167814
+              ],
+              "positive": 12,
+              "negative": 10,
+              "ties": 2,
+              "more": 366,
+              "fewer": 299
+            },
+            "siblings-static": {
+              "gain": 7.271542225013285,
+              "interval95": [
+                5.0132249279952985,
+                9.81767689165686
+              ],
+              "interval975": [
+                4.7204628453342465,
+                10.17639152930482
+              ],
+              "positive": 23,
+              "negative": 0,
+              "ties": 1,
+              "more": 574,
+              "fewer": 209
+            }
+          }
+        },
+        "one": {
+          "scores": {
+            "static": {
+              "macro": 31.7261918996986,
+              "pooled": 23.50722815839095,
+              "sum": 374.0
+            },
+            "siblings": {
+              "macro": 38.67290835742558,
+              "pooled": 28.786926461345065,
+              "sum": 458.0
+            },
+            "transfer": {
+              "macro": 38.02555210445364,
+              "pooled": 31.04965430546826,
+              "sum": 494.0
+            },
+            "raw_paths": {
+              "macro": 24.216183186095567,
+              "pooled": 22.75298554368322,
+              "sum": 362.0
+            },
+            "lexical": {
+              "macro": 16.849324262630365,
+              "pooled": 8.673790069138906,
+              "sum": 138.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 6.299360204755042,
+              "interval95": [
+                3.3545404434621027,
+                9.297058188709704
+              ],
+              "interval975": [
+                2.8914057352398492,
+                9.71388201470516
+              ],
+              "positive": 17,
+              "negative": 2,
+              "ties": 5,
+              "more": 164,
+              "fewer": 44
+            },
+            "transfer-siblings": {
+              "gain": -0.6473562529719351,
+              "interval95": [
+                -4.121447211794897,
+                2.286493612506737
+              ],
+              "interval975": [
+                -4.646095194080722,
+                2.6292224994495736
+              ],
+              "positive": 11,
+              "negative": 8,
+              "ties": 5,
+              "more": 82,
+              "fewer": 46
+            },
+            "siblings-static": {
+              "gain": 6.9467164577269775,
+              "interval95": [
+                4.563670756422609,
+                9.547643752258395
+              ],
+              "interval975": [
+                4.2647033257584255,
+                9.957570102540322
+              ],
+              "positive": 20,
+              "negative": 0,
+              "ties": 4,
+              "more": 116,
+              "fewer": 32
+            }
+          }
+        },
+        "multiple": {
+          "scores": {
+            "static": {
+              "macro": 51.20529371703749,
+              "pooled": 46.721847092136784,
+              "sum": 2145.0
+            },
+            "siblings": {
+              "macro": 58.60494705774196,
+              "pooled": 52.84251796994119,
+              "sum": 2426.0
+            },
+            "transfer": {
+              "macro": 60.39770366191287,
+              "pooled": 53.51775212372032,
+              "sum": 2457.0
+            },
+            "raw_paths": {
+              "macro": 48.79634749141237,
+              "pooled": 44.69614463079939,
+              "sum": 2052.0
+            },
+            "lexical": {
+              "macro": 23.215233208704646,
+              "pooled": 16.967980832062732,
+              "sum": 779.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 9.192409944875372,
+              "interval95": [
+                5.924053979860564,
+                12.654157171687638
+              ],
+              "interval975": [
+                5.484279262885965,
+                13.196204542535165
+              ],
+              "positive": 22,
+              "negative": 2,
+              "ties": 0,
+              "more": 566,
+              "fewer": 254
+            },
+            "transfer-siblings": {
+              "gain": 1.7927566041709015,
+              "interval95": [
+                -0.008965329463029994,
+                3.8013876863928235
+              ],
+              "interval975": [
+                -0.22079392221260946,
+                4.118677551071889
+              ],
+              "positive": 14,
+              "negative": 8,
+              "ties": 2,
+              "more": 284,
+              "fewer": 253
+            },
+            "siblings-static": {
+              "gain": 7.399653340704471,
+              "interval95": [
+                4.792589195977231,
+                10.5296997910722
+              ],
+              "interval975": [
+                4.490696967128721,
+                10.950518363167534
+              ],
+              "positive": 22,
+              "negative": 1,
+              "ties": 1,
+              "more": 458,
+              "fewer": 177
+            }
+          }
+        },
+        "small": {
+          "scores": {
+            "static": {
+              "macro": 40.40246408334547,
+              "pooled": 29.005360333531865,
+              "sum": 974.0
+            },
+            "siblings": {
+              "macro": 48.52320230914201,
+              "pooled": 35.3186420488386,
+              "sum": 1186.0
+            },
+            "transfer": {
+              "macro": 49.38496020135823,
+              "pooled": 35.854675402025016,
+              "sum": 1204.0
+            },
+            "raw_paths": {
+              "macro": 35.71920258599776,
+              "pooled": 27.605717689100658,
+              "sum": 927.0
+            },
+            "lexical": {
+              "macro": 18.95466202741186,
+              "pooled": 9.946396664681357,
+              "sum": 334.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 8.982496118012765,
+              "interval95": [
+                5.888573105512068,
+                12.278537579899401
+              ],
+              "interval975": [
+                5.476431123643213,
+                12.774620281446655
+              ],
+              "positive": 22,
+              "negative": 2,
+              "ties": 0,
+              "more": 370,
+              "fewer": 140
+            },
+            "transfer-siblings": {
+              "gain": 0.8617578922162296,
+              "interval95": [
+                -1.3640110395533014,
+                3.158308702778369
+              ],
+              "interval975": [
+                -1.7484980695253325,
+                3.5484697896124344
+              ],
+              "positive": 11,
+              "negative": 8,
+              "ties": 5,
+              "more": 166,
+              "fewer": 148
+            },
+            "siblings-static": {
+              "gain": 8.120738225796536,
+              "interval95": [
+                5.109389161984176,
+                11.425153751424643
+              ],
+              "interval975": [
+                4.765401840160953,
+                11.88912724998809
+              ],
+              "positive": 20,
+              "negative": 1,
+              "ties": 3,
+              "more": 305,
+              "fewer": 93
+            }
+          }
+        },
+        "including_new": {
+          "scores": {
+            "static": {
+              "macro": 41.86723686708684,
+              "pooled": 37.11507293354943,
+              "sum": 2519.0
+            },
+            "siblings": {
+              "macro": 48.58042592800607,
+              "pooled": 42.49300132606454,
+              "sum": 2884.0
+            },
+            "transfer": {
+              "macro": 50.1144179292654,
+              "pooled": 43.48018270222484,
+              "sum": 2951.0
+            },
+            "raw_paths": {
+              "macro": 39.378550842000024,
+              "pooled": 35.56799764255194,
+              "sum": 2414.0
+            },
+            "lexical": {
+              "macro": 19.27471910623155,
+              "pooled": 13.511124208044793,
+              "sum": 917.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 8.247181062178564,
+              "interval95": [
+                5.762383403678697,
+                10.884439673016399
+              ],
+              "interval975": [
+                5.452014402722367,
+                11.318731269861912
+              ],
+              "positive": 23,
+              "negative": 1,
+              "ties": 0,
+              "more": 730,
+              "fewer": 298
+            },
+            "transfer-siblings": {
+              "gain": 1.5339920012593318,
+              "interval95": [
+                -0.0032224927843859433,
+                3.2817409985772112
+              ],
+              "interval975": [
+                -0.19115172645665135,
+                3.581776764301736
+              ],
+              "positive": 12,
+              "negative": 10,
+              "ties": 2,
+              "more": 366,
+              "fewer": 299
+            },
+            "siblings-static": {
+              "gain": 6.713189060919233,
+              "interval95": [
+                4.570685583050355,
+                9.149513484370942
+              ],
+              "interval975": [
+                4.323687813575007,
+                9.503783031301797
+              ],
+              "positive": 23,
+              "negative": 0,
+              "ties": 1,
+              "more": 574,
+              "fewer": 209
+            }
+          }
+        },
+        "code_cue": {
+          "scores": {
+            "static": {
+              "macro": 55.50420791919767,
+              "pooled": 56.489607390300236,
+              "sum": 1223.0
+            },
+            "siblings": {
+              "macro": 61.97368835757441,
+              "pooled": 61.662817551963045,
+              "sum": 1335.0
+            },
+            "transfer": {
+              "macro": 62.519371050126985,
+              "pooled": 63.55658198614319,
+              "sum": 1376.0
+            },
+            "raw_paths": {
+              "macro": 48.40209036786264,
+              "pooled": 49.330254041570434,
+              "sum": 1068.0
+            },
+            "lexical": {
+              "macro": 36.08003780463511,
+              "pooled": 30.808314087759815,
+              "sum": 667.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 7.015163130929302,
+              "interval95": [
+                3.9736678638989,
+                10.51477017139859
+              ],
+              "interval975": [
+                3.564234003333948,
+                11.038715670076828
+              ],
+              "positive": 17,
+              "negative": 1,
+              "ties": 6,
+              "more": 288,
+              "fewer": 135
+            },
+            "transfer-siblings": {
+              "gain": 0.5456826925525751,
+              "interval95": [
+                -1.3863881123087687,
+                2.467860990995697
+              ],
+              "interval975": [
+                -1.6384976255186676,
+                2.7302135374976833
+              ],
+              "positive": 9,
+              "negative": 9,
+              "ties": 6,
+              "more": 153,
+              "fewer": 112
+            },
+            "siblings-static": {
+              "gain": 6.469480438376727,
+              "interval95": [
+                3.1578025248683197,
+                10.459615984897153
+              ],
+              "interval975": [
+                2.7741035748460225,
+                11.233616956467447
+              ],
+              "positive": 20,
+              "negative": 2,
+              "ties": 2,
+              "more": 223,
+              "fewer": 111
+            }
+          }
+        },
+        "code_only": {
+          "scores": {
+            "static": {
+              "macro": 51.22694795216848,
+              "pooled": 50.86788813886211,
+              "sum": 1055.0
+            },
+            "siblings": {
+              "macro": 54.76911321206801,
+              "pooled": 54.91803278688525,
+              "sum": 1139.0
+            },
+            "transfer": {
+              "macro": 56.56897425681985,
+              "pooled": 57.81099324975892,
+              "sum": 1199.0
+            },
+            "raw_paths": {
+              "macro": 40.74622342000249,
+              "pooled": 43.635486981677914,
+              "sum": 905.0
+            },
+            "lexical": {
+              "macro": 36.85208833147285,
+              "pooled": 30.713596914175508,
+              "sum": 637.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 5.342026304651363,
+              "interval95": [
+                2.4421383518055975,
+                8.332383906830406
+              ],
+              "interval975": [
+                2.013336012461466,
+                8.732420132472427
+              ],
+              "positive": 16,
+              "negative": 4,
+              "ties": 4,
+              "more": 281,
+              "fewer": 137
+            },
+            "transfer-siblings": {
+              "gain": 1.7998610447518317,
+              "interval95": [
+                -0.6733402451020805,
+                4.211798509390189
+              ],
+              "interval975": [
+                -1.0121630016127319,
+                4.55705177057856
+              ],
+              "positive": 12,
+              "negative": 7,
+              "ties": 5,
+              "more": 166,
+              "fewer": 106
+            },
+            "siblings-static": {
+              "gain": 3.542165259899532,
+              "interval95": [
+                0.3706160208201792,
+                6.645151214006179
+              ],
+              "interval975": [
+                -0.022050084634094455,
+                7.053704639571857
+              ],
+              "positive": 14,
+              "negative": 5,
+              "ties": 5,
+              "more": 203,
+              "fewer": 119
+            }
+          }
+        },
+        "new_folder": {
+          "scores": {
+            "static": {
+              "macro": 43.82929475442223,
+              "pooled": 40.12112036336109,
+              "sum": 530.0
+            },
+            "siblings": {
+              "macro": 45.84669487862467,
+              "pooled": 41.48372445117335,
+              "sum": 548.0
+            },
+            "transfer": {
+              "macro": 48.007935530042786,
+              "pooled": 45.11733535200605,
+              "sum": 596.0
+            },
+            "raw_paths": {
+              "macro": 34.604450515144755,
+              "pooled": 35.57910673732021,
+              "sum": 470.0
+            },
+            "lexical": {
+              "macro": 16.649300943257078,
+              "pooled": 13.171839515518545,
+              "sum": 174.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 4.178640775620564,
+              "interval95": [
+                0.12516643293223603,
+                7.48414481796483
+              ],
+              "interval975": [
+                -0.5439455858059977,
+                7.927173041016507
+              ],
+              "positive": 18,
+              "negative": 1,
+              "ties": 5,
+              "more": 143,
+              "fewer": 77
+            },
+            "transfer-siblings": {
+              "gain": 2.1612406514181193,
+              "interval95": [
+                -1.6553306630216833,
+                5.89101744881052
+              ],
+              "interval975": [
+                -2.22767861144621,
+                6.464516138092995
+              ],
+              "positive": 15,
+              "negative": 6,
+              "ties": 3,
+              "more": 122,
+              "fewer": 74
+            },
+            "siblings-static": {
+              "gain": 2.0174001242024437,
+              "interval95": [
+                -0.4183107955921165,
+                4.540785911536628
+              ],
+              "interval975": [
+                -0.803559554938559,
+                4.862598791741413
+              ],
+              "positive": 12,
+              "negative": 6,
+              "ties": 6,
+              "more": 65,
+              "fewer": 47
+            }
+          }
+        },
+        "old_folder": {
+          "scores": {
+            "static": {
+              "macro": 49.40082923229429,
+              "pooled": 40.9175066858671,
+              "sum": 1989.0
+            },
+            "siblings": {
+              "macro": 58.70629807495915,
+              "pooled": 48.05595556469862,
+              "sum": 2336.0
+            },
+            "transfer": {
+              "macro": 59.251395923404715,
+              "pooled": 48.44682164163752,
+              "sum": 2355.0
+            },
+            "raw_paths": {
+              "macro": 46.631385609321654,
+              "pooled": 39.9917712404855,
+              "sum": 1944.0
+            },
+            "lexical": {
+              "macro": 26.980541428165424,
+              "pooled": 15.284920798189672,
+              "sum": 743.0
+            }
+          },
+          "differences": {
+            "transfer-static": {
+              "gain": 9.850566691110428,
+              "interval95": [
+                6.686086044010845,
+                13.119579539129367
+              ],
+              "interval975": [
+                6.302843284470812,
+                13.656137534021616
+              ],
+              "positive": 22,
+              "negative": 1,
+              "ties": 1,
+              "more": 587,
+              "fewer": 221
+            },
+            "transfer-siblings": {
+              "gain": 0.5450978484455651,
+              "interval95": [
+                -0.5630933730027592,
+                1.713961117906939
+              ],
+              "interval975": [
+                -0.7225715240343794,
+                1.8821254017889317
+              ],
+              "positive": 11,
+              "negative": 8,
+              "ties": 5,
+              "more": 244,
+              "fewer": 225
+            },
+            "siblings-static": {
+              "gain": 9.305468842664864,
+              "interval95": [
+                6.43375208428873,
+                12.407212210353634
+              ],
+              "interval975": [
+                6.066533133131176,
+                12.828665373223586
+              ],
+              "positive": 22,
+              "negative": 1,
+              "ties": 1,
+              "more": 509,
+              "fewer": 162
+            }
+          }
+        }
+      },
+      "timing": {
+        "design": 50.92426799999885,
+        "inference": 17.913051404058933
+      }
+    }
+  },
+  "verification": {
+    "done": "2026-12-15T20:48:37.713373+08:00",
+    "seconds": 207.9290539000067,
+    "script": "cb1b6e3a7e2585088c966577166a05a97896588132d463ac50681455d7d13565",
+    "timings": {
+      "write": {
+        "p50_p95_ms": [
+          0.03569999535102397,
+          0.14569999621016905
+        ],
+        "seconds": 2.843071999064705
+      },
+      "seen": {
+        "p50_p95_ms": [
+          5.298350002703955,
+          7.279714999822313
+        ],
+        "seconds": 133.0339284997317
+      },
+      "new": {
+        "p50_p95_ms": [
+          8.89620000089053,
+          16.847029999189544
+        ],
+        "seconds": 69.82773749990156
+      }
+    },
+    "projects": {
+      "python/cpython": {
+        "n": 1400,
+        "seen": 879,
+        "new": 660
+      },
+      "pypa/pip": {
+        "n": 1400,
+        "seen": 1120,
+        "new": 697
+      },
+      "jupyterlab/jupyterlab": {
+        "n": 1400,
+        "seen": 1019,
+        "new": 150
+      },
+      "bokeh/bokeh": {
+        "n": 1400,
+        "seen": 959,
+        "new": 294
+      },
+      "tox-dev/tox": {
+        "n": 1400,
+        "seen": 1165,
+        "new": 703
+      },
+      "celery/celery": {
+        "n": 1400,
+        "seen": 1126,
+        "new": 101
+      },
+      "encode/django-rest-framework": {
+        "n": 1400,
+        "seen": 1130,
+        "new": 57
+      },
+      "jupyter/nbconvert": {
+        "n": 1400,
+        "seen": 1117,
+        "new": 122
+      },
+      "python-poetry/poetry-core": {
+        "n": 978,
+        "seen": 740,
+        "new": 63
+      },
+      "microsoft/TypeScript": {
+        "n": 1400,
+        "seen": 924,
+        "new": 483
+      },
+      "nestjs/nest": {
+        "n": 1400,
+        "seen": 1057,
+        "new": 145
+      },
+      "yarnpkg/berry": {
+        "n": 1400,
+        "seen": 1009,
+        "new": 627
+      },
+      "nuxt/nuxt": {
+        "n": 1400,
+        "seen": 1068,
+        "new": 347
+      },
+      "angular/angular": {
+        "n": 1400,
+        "seen": 867,
+        "new": 140
+      },
+      "astropy/astropy": {
+        "n": 1400,
+        "seen": 1050,
+        "new": 440
+      },
+      "docker/compose": {
+        "n": 1400,
+        "seen": 1134,
+        "new": 239
+      },
+      "hashicorp/terraform": {
+        "n": 1400,
+        "seen": 1025,
+        "new": 363
+      },
+      "Homebrew/brew": {
+        "n": 1400,
+        "seen": 1040,
+        "new": 134
+      },
+      "rails/rails": {
+        "n": 1400,
+        "seen": 966,
+        "new": 46
+      },
+      "laravel/framework": {
+        "n": 1400,
+        "seen": 979,
+        "new": 120
+      },
+      "symfony/symfony": {
+        "n": 1400,
+        "seen": 908,
+        "new": 294
+      },
+      "rust-lang/rust-clippy": {
+        "n": 1400,
+        "seen": 941,
+        "new": 215
+      },
+      "denoland/deno": {
+        "n": 1400,
+        "seen": 1022,
+        "new": 375
+      },
+      "rust-lang/mdBook": {
+        "n": 1400,
+        "seen": 1153,
+        "new": 123
+      }
+    },
+    "verified": {
+      "seen": 24398,
+      "new": 6938
+    },
+    "exact_choices": true,
+    "absolute_tolerance": 1e-06,
+    "direct": 64963,
+    "nearby": 72276,
+    "model": "75ec6c2fb026db2109aa07467968297a99783322506a8c0ad144a7089addc5a0",
+    "api_cny": 0,
+    "model_tokens": 0
+  },
+  "data_seconds": 143.69133319999673,
+  "failed_first": [
+    "rails/rails"
+  ],
+  "anomaly": "Reused completed repository histories. Recovered rails/rails transport on a subsequent fetch.",
+  "hardware": "Remote and local numerical inference, prior frozen weights, no language model.",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "api_cny": 0,
+  "caveat": "Both cohorts can draw from the same commits. Never pool anchors as independent outcomes. Code subset and project breakdowns are auxiliary. All rankings use observed prefixes only.",
+  "artifacts": {
+    "associative_memory/companion.py": "bf782480dfff98ec9395fe52b023134ff45358c678a989c63e53bf2a44a25ab5",
+    "associative_memory/companion_memory.py": "f307bd3409d925bcabf9adbd73831ea10320f04d29373148563296572315edec",
+    "associative_memory/companion_transfer.py": "8ac5e790618d73cc872f0c4cd89e6ec3a8eb9c187d17141f83fb49c7b184106b",
+    "associative_memory/peer_recall.py": "1b52012d5b53f86c0e276a89ca60ae0da2dd6f6f557228af82799f14941062ba",
+    "associative_memory/return_policy.py": "4353c339644bfab7f6d1e59bd35a1da3877b2b0322ffbd06f1fee48786a01c2d",
+    "configs/companion-memory.json": "75ec6c2fb026db2109aa07467968297a99783322506a8c0ad144a7089addc5a0",
+    "output/v1/figures/public.png": "a72c99038ff48d6b9e4fce4764ba11a78cd14e6c929894119738bd73bbd11ee2",
+    "runs/agent-memory-v1-20261215/public/attempt-0.json": "0afeecdbe965ba0816905dec1d2788de622bebaf3a32a8445a794a9fe65d7b93",
+    "runs/agent-memory-v1-20261215/public/attempt-1.json": "1599cf52b3f29790099813198baa9160bd7108501f65ef49711cecc024a1d5f2",
+    "runs/agent-memory-v1-20261215/public/deployed.json": "032c3b6a01bfbaa7440348998f0dadc556872e7eb062340b6ab53b1c33532aed",
+    "runs/agent-memory-v1-20261215/public/infer.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/agent-memory-v1-20261215/public/infer.log": "afffd628865a63a53ff2d23a28379033c82691c5525c33f49757a309ef0d8841",
+    "runs/agent-memory-v1-20261215/public/inference.json": "51a30a05b12ec5e486de7bdad2230caba5e2f16ad37adf899d65d065e7dda4e5",
+    "runs/agent-memory-v1-20261215/public/models.json": "9decb30861178823d7b6c4b5dea355a89328fd725db65986faf4fe1145c8ff9f",
+    "runs/agent-memory-v1-20261215/public/new.cases.gz": "e90cef7c95cc461359aa5962db290cc3a7faea6865969382d928c3cfdd551473",
+    "runs/agent-memory-v1-20261215/public/new.design.json": "c750a3ed57950f618fb222571b95563f605d31bc6cf9a0a781561ce3ac1f0f05",
+    "runs/agent-memory-v1-20261215/public/new.done.json": "e3114304f0989764bb1b3bd6f89a3256b17bde0f3b992cfca7fc024cc9bda5ad",
+    "runs/agent-memory-v1-20261215/public/new.local.json": "9fe0645b9ef05f76ee747cce044a694444bb7c43e214ef5d3e81cdcd9b69c544",
+    "runs/agent-memory-v1-20261215/public/new.local.npz": "66fdc01c8902544a8185cfb8b17953de2028c4b635b66202089d6c43193fba54",
+    "runs/agent-memory-v1-20261215/public/new.npz": "7820ca78b4407297e650aaf47cb1dc611a74e271f1a403f7b4cf8aef9f1a7cd6",
+    "runs/agent-memory-v1-20261215/public/new.out.npz": "be81991d9ce75f344ea22b2f1d97fa91e15cda3e454bd75435d0adfefe5bb209",
+    "runs/agent-memory-v1-20261215/public/registered.json": "81722227dc047e2f83711e60602d4f7fe452cb7914abbc9a79dea599490ee4ae",
+    "runs/agent-memory-v1-20261215/public/results.json": "673f8e8716554a2c4e8e6fc01a70fe4cf5e262fc4b0c73cff9f988a449b652e4",
+    "runs/agent-memory-v1-20261215/public/seen.cases.gz": "22742ab0a865c9254d328342901eaed9e064b4bdcf05f0533c7bdac0ad695ee8",
+    "runs/agent-memory-v1-20261215/public/seen.design.json": "4b443444a319f58d5c45536621a914ec400e45cd0293dcbe6ddfa6b07cbdf2b6",
+    "runs/agent-memory-v1-20261215/public/seen.done.json": "9508c625618c9eedb344113681ee90b1d05eafb3a2a09b3029f6b7c77c6f5157",
+    "runs/agent-memory-v1-20261215/public/seen.local.json": "6fe91ed2245d235ecf5035287b4492a793abf9a3235f686a9d5f27c38ac8f8f9",
+    "runs/agent-memory-v1-20261215/public/seen.local.npz": "1912dc1bdda798c19a350c17cb1bb08a5f937a8a802f435b690dd2280a99f808",
+    "runs/agent-memory-v1-20261215/public/seen.npz": "c78fa42044a298d8006e3d38efa19d2b6a4dfa6b794a744da9927bedfe593d7e",
+    "runs/agent-memory-v1-20261215/public/seen.out.npz": "631c5bff03b5174c07977dc0d62e779bfad125516cb980e674549391e81c7167",
+    "runs/agent-memory-v1-20261215/public/source/angular--angular.json": "c62e40e9ad87604103a4ae5d4ef65808fac90e4f6ee2f4e8cbaca580de29a562",
+    "runs/agent-memory-v1-20261215/public/source/angular--angular.jsonl": "f44fec6058d755efaa22fb1a5d0728e7eee9814c9c57e45453044ccd8b2ccb9e",
+    "runs/agent-memory-v1-20261215/public/source/astropy--astropy.json": "017dfee52fb0da3a660547614a0ba47e2d77b3a9b5327ec0d4e9916214d33d81",
+    "runs/agent-memory-v1-20261215/public/source/astropy--astropy.jsonl": "931338788caabc8f3b56c1d79e7d6e71cbeda64dc85c6599c797a1d3b32c932f",
+    "runs/agent-memory-v1-20261215/public/source/bokeh--bokeh.json": "b22e6ba00d027adc2423af7001ce8d4c1f4a421cfe6b0516515dec6c899e4a22",
+    "runs/agent-memory-v1-20261215/public/source/bokeh--bokeh.jsonl": "04e370f13afd7f3412d4fd475de79cd6d177b6b059b360c59ded803654ea8863",
+    "runs/agent-memory-v1-20261215/public/source/celery--celery.json": "7850380d5250b7148a735b07b9433afa90d3c936a8a6c22f1cc10cc888ae0e8d",
+    "runs/agent-memory-v1-20261215/public/source/celery--celery.jsonl": "2bce6567b7bbdb75ac2e39b9270f511d1ccb9688cfe25887211f78a61d37cbad",
+    "runs/agent-memory-v1-20261215/public/source/denoland--deno.json": "a090d7bfac271eda3205c24258209b53cd70d8f4a500d5b06d97f071d66f6c86",
+    "runs/agent-memory-v1-20261215/public/source/denoland--deno.jsonl": "8aaa4d4efbf12f8f670696deb25a5567863f298254e4b590f7ca6fa4e24a36f0",
+    "runs/agent-memory-v1-20261215/public/source/docker--compose.json": "8e15a669211a601078d83cfbd40223823fd2ed9c1cb1cae73347470a71ee12a2",
+    "runs/agent-memory-v1-20261215/public/source/docker--compose.jsonl": "325b162f25ade86a38a6a511bade059ffa8535b928653b6ea5ebe1316b8bd29e",
+    "runs/agent-memory-v1-20261215/public/source/encode--django-rest-framework.json": "af6a34673a7cc5803903138ee880830f6098ac799a46463d28eb0e14d7ac5468",
+    "runs/agent-memory-v1-20261215/public/source/encode--django-rest-framework.jsonl": "f78f866f2e4b3bf7ab317d7811907eafea90145de9c704b75e18f0238764dcb1",
+    "runs/agent-memory-v1-20261215/public/source/hashicorp--terraform.json": "3b89e744b172fed3536197f0d918c10ad91e8382ff78d5fa537022a4ebe49739",
+    "runs/agent-memory-v1-20261215/public/source/hashicorp--terraform.jsonl": "7767718141879209f8f6add8cf0a0b8139435c6abc97c4bd039a81e23b34005a",
+    "runs/agent-memory-v1-20261215/public/source/Homebrew--brew.json": "1189d1a1e3e46df64fb0afaa2dde5138e6800dd34e2dfc545b0fec5384d45767",
+    "runs/agent-memory-v1-20261215/public/source/Homebrew--brew.jsonl": "9efd620076a2069567a9ab805d4ec0219043911d01f2e93c54a6a21b42e533f2",
+    "runs/agent-memory-v1-20261215/public/source/jupyter--nbconvert.json": "3427d8999fa3517b4685e19c4a896a6b804f6601f1d4b83dbf1c20374e678b39",
+    "runs/agent-memory-v1-20261215/public/source/jupyter--nbconvert.jsonl": "3dff3bcd96f6c8c2fba745b1a4b0a248217615b00660545cb2198afbd360e14f",
+    "runs/agent-memory-v1-20261215/public/source/jupyterlab--jupyterlab.json": "bea3856c7b85082c39d8051f10e8d4803145d22ba3c790b514aff640f0cc71f0",
+    "runs/agent-memory-v1-20261215/public/source/jupyterlab--jupyterlab.jsonl": "6cd3ee404884488898fbee82efa514acee2686878468326098bed344c503a425",
+    "runs/agent-memory-v1-20261215/public/source/laravel--framework.json": "7825577af6c46312dc848f971cbb8528cc37edf1ed04083fc22aa1c63e938545",
+    "runs/agent-memory-v1-20261215/public/source/laravel--framework.jsonl": "63e9328f96229cb4540d64d0e6961664da298cdb8d85e6f4876f419ef64ca1ad",
+    "runs/agent-memory-v1-20261215/public/source/microsoft--TypeScript.json": "dd4deac52afcdac25920efbed33e8e87554cfac7e37695a809c6f221d58dce39",
+    "runs/agent-memory-v1-20261215/public/source/microsoft--TypeScript.jsonl": "c3de5852ef303388a1e684937956fbe912719928d4c2a7a0485d29e7fc7f5b60",
+    "runs/agent-memory-v1-20261215/public/source/nestjs--nest.json": "8035415d6b0cf54d334d5070cbc6c2f8a662fe124da028ded445c191cd2657b9",
+    "runs/agent-memory-v1-20261215/public/source/nestjs--nest.jsonl": "b3d6be94cd6d49bfaf52b192e98be64e86b821f7f781dae55386936d55826a34",
+    "runs/agent-memory-v1-20261215/public/source/nuxt--nuxt.json": "73d8f7945329a69841559e7deab0910537218fc9505a76fd368f166f9cc5bb12",
+    "runs/agent-memory-v1-20261215/public/source/nuxt--nuxt.jsonl": "40748af557d06909e22e04be6cdaf7d7cee0ffd6083e7a9893f35e387e5bcf53",
+    "runs/agent-memory-v1-20261215/public/source/pypa--pip.json": "91ae478d15977054c2c027978c33096995d4520e97db178c2e1f560538b55f22",
+    "runs/agent-memory-v1-20261215/public/source/pypa--pip.jsonl": "8dcbce6f344afa897702d11fb12c9e79e81134296ecda535985d0bcb3336d3f3",
+    "runs/agent-memory-v1-20261215/public/source/python--cpython.json": "14c27f04e532030be4f9723e0a45963f5b3b64092a53c0a416a9715c885fd49d",
+    "runs/agent-memory-v1-20261215/public/source/python--cpython.jsonl": "d16b8b6c8b6a30ce621fe3aa38cfff3737d615894e479ccac485656f7c9d9813",
+    "runs/agent-memory-v1-20261215/public/source/python-poetry--poetry-core.json": "970f161fa3a1e3f33f967a019cd7b46040037e1e83ce5fb7dd4a4b17d9624574",
+    "runs/agent-memory-v1-20261215/public/source/python-poetry--poetry-core.jsonl": "b69f19606aad9115b5c4e5765271f07a3282de2e5f159b6e01af19a153129f11",
+    "runs/agent-memory-v1-20261215/public/source/rails--rails.json": "02f090e621225f3f9f1777c2056712834532192d811e66cc10acb6a1dc51ddce",
+    "runs/agent-memory-v1-20261215/public/source/rails--rails.jsonl": "1435bf0f2b91676d8da4904654249595e7df73d5bbff253b339ac65ac732b9c9",
+    "runs/agent-memory-v1-20261215/public/source/rust-lang--mdBook.json": "e00551daaaf3d98c97e867cf52e3523ed3aaa39c4bc8219486ad18a09f588fe4",
+    "runs/agent-memory-v1-20261215/public/source/rust-lang--mdBook.jsonl": "4ee0c950f5a6fc2a1294dbc070ffe5e3f3fef453c8a8cf5866f02be27d2f9ad1",
+    "runs/agent-memory-v1-20261215/public/source/rust-lang--rust-clippy.json": "c66f87b46360ef91ac9108e439cefd83981271227e574871ec4ef04464a0d9be",
+    "runs/agent-memory-v1-20261215/public/source/rust-lang--rust-clippy.jsonl": "7507146e5c26ec5f00f3f0769fd6c1f570eed23f0a41d2976bc85d40e85f5e68",
+    "runs/agent-memory-v1-20261215/public/source/symfony--symfony.json": "0825fc88866833d5d016e6031f093e2dbfbfb04ed7502b7a672bd0214e19c14e",
+    "runs/agent-memory-v1-20261215/public/source/symfony--symfony.jsonl": "4f85f59728895da24ecb7d2f7cd050734e754b66c801688aa7e1d66591d1476b",
+    "runs/agent-memory-v1-20261215/public/source/tox-dev--tox.json": "36b3c1406e34c5f9cf984b8add062433df71d3ea33fedc01a9ee7469ba6030e8",
+    "runs/agent-memory-v1-20261215/public/source/tox-dev--tox.jsonl": "18177527dc1aeb082b7dc185d92408bada38dc59e57cb093eae0c84b1bf578f8",
+    "runs/agent-memory-v1-20261215/public/source/yarnpkg--berry.json": "4edfad1bbc31d3aafbaa66e8588498834af317426c3ba085f1144427a8c0e44f",
+    "runs/agent-memory-v1-20261215/public/source/yarnpkg--berry.jsonl": "c3d20dd6d169235d56c2e8d2915a7d464bee6d14539024c3c52c83959cb992e2",
+    "runs/companion-discovery-20261215/heads.json": "6e216d51c1822ab73c39f60915eca43a98959fb48a142624535845dc2afc745f",
+    "runs/companion-history-20261215/binary.trees.json": "2cd1c38f9d72f8bf072074cd3248f0f8c77955bde973ddb0541b1617bd58b73d",
+    "runs/companion-history-20261215/cohort.trees.json": "78d387f61a21040cb2979b531bd56a7a03c9280b5e4d40645310bc5767b2fa8c",
+    "runs/companion-history-20261215/complete.trees.json": "d98bbbbcaf064fa2f10864131230f66fb8b62a94682725503ff234880bc4034d",
+    "runs/companion-history-20261215/direct.trees.json": "50527bf977286d0d326870a319c4fcdae78ab284c01876ab48e9f13376b6099a",
+    "runs/companion-novelty-20261215/sibling.trees.json": "99154cb82203d5e19778f3c2db1d0e09103a80331bdc405f3219ac36e56cf273",
+    "runs/companion-strength-20261215/days.trees.json": "3247cdf4b8eeeb3c8c6570e59ac74e5e9eb62eba89f9a5e56cf4263a5b6f25a8",
+    "runs/companion-strength-20261215/decay.trees.json": "7f950aa09fd3ef93eb87500efb37deb6723abb913e8c545785af69aaac193787",
+    "runs/companion-strength-20261215/decay_days.trees.json": "58d230d84f2baafe9cf7afd64eb330d09167892d8d51d3f3fe31b8683474e50c",
+    "runs/companion-strength-20261215/occurrences.trees.json": "929abc3e596bbbff7e4b719a0f8e6095103c9f05933ca17bb5774842b55bbe5e",
+    "scripts/companion_study/cold.py": "d58c8883fe839d2da66c471875ec8533cfaad9fc5e65dce0f8f2974844f0ab3c",
+    "scripts/companion_study/collect.py": "ef706bd8d6ae0e7b6084cb941b3dd55ffb05a56d124d47f09bdfc2a490896c83",
+    "scripts/companion_study/predict.py": "ab1e9a2d9be4fa5647bc1e75f0d6b6f25ab85d2c9b1a32a4d06005737e6a870f",
+    "scripts/companion_study/prepare.py": "7c4761cad46eecd11729e2a9d505eb9d26549eee65a5a87da560640b642c0154",
+    "scripts/companion_study/strength_run.py": "f91c6ce3c87e54df5fe2d7f435c55be604ea8652079373d33f723ac4855934f7",
+    "scripts/v1_study/public_build.py": "48d46b18ab362d5454cb2b9aee8ec7e3ac22bf7a01ec772dbc1c7a68d4e4fae9",
+    "scripts/v1_study/public_data.py": "59c16f54bc46e5b3d1bbc3b103d021ed18b7531302f4143be690e0cce0b655b1",
+    "scripts/v1_study/public_parity.py": "cb1b6e3a7e2585088c966577166a05a97896588132d463ac50681455d7d13565",
+    "scripts/v1_study/public_run.py": "6756c62629bd646ea8df064b71dd82d925e6880ad64c466fe9d5f03afc08086a",
+    "scripts/v1_study/public_score.py": "d76cf84bc0719b8495675323cbecd3041e931f3a9506c316cb4d5aa127721b46",
+    "scripts/v1_study/public_seal.py": "7d62a62eb64658c43a859f76b2d51336182e7de6c78b91453cfa8c1c8657cb19"
+  }
+}

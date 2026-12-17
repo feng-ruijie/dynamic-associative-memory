@@ -1,0 +1,30 @@
+[
+  {
+    "project":"记忆实验", "views":["周报草稿","实验台账"],
+    "tasks":[
+      ["e12","检验动态关联对召回的影响","run_eval",{"model":"4B","split":"dev-a","reader":"short","batch":8},{"model":"9B"},{"batch":2},"显存不足",{"model":"27B"}],
+      ["e34","检查静态索引的检索延迟","run_eval",{"model":"4B","split":"latency-b","reader":"off","batch":16},{"split":"latency-c"},{"batch":4},"请求超时",{"model":"9B"}]
+    ]
+  },
+  {
+    "project":"账单清洗", "views":["核对草表","月末报告"],
+    "tasks":[
+      ["b17","重跑供应商账单清洗","prepare_table",{"source":"invoices-v2","mode":"normalize","locale":"zh","chunk":500},{"source":"invoices-v3"},{"chunk":100},"分块过大",{"locale":"en"}],
+      ["b03","复查退款对账","prepare_table",{"source":"refund-v1","mode":"reconcile","locale":"zh","chunk":100},{"source":"refund-v2"},{"chunk":40},"读入超时",{"locale":"ja"}]
+    ]
+  },
+  {
+    "project":"移动端发布", "views":["评审卡片","里程碑看板"],
+    "tasks":[
+      ["r23","在安卓模拟器上跑登录回归","test_app",{"os":"android","suite":"login","workers":4,"image":"stable"},{"image":"rc2"},{"workers":1},"模拟器资源不足",{"image":"nightly"}],
+      ["r09","在预览环境验证离线搜索","test_app",{"os":"ios","suite":"offline","workers":2,"image":"old"},{"image":"beta"},{"workers":1},"设备连接失败",{"image":"beta-hotfix"}]
+    ]
+  },
+  {
+    "project":"知识检索", "views":["客户样例","版本小结"],
+    "tasks":[
+      ["z09","重放多语言召回测试","replay",{"index":"wiki-a","cohort":"multilingual","k":10,"workers":8},{"index":"wiki-b"},{"workers":2},"连接池耗尽",{"k":3}],
+      ["z11","重放商品搜索排序评测","replay",{"index":"shop-a","cohort":"typos","k":20,"workers":4},{"index":"shop-b"},{"workers":1},"并发过高",{"k":50}]
+    ]
+  }
+]

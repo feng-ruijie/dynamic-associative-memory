@@ -1,0 +1,38 @@
+{
+  "status": "partial_waiting_for_remaining_answers",
+  "graded": 28,
+  "expected": 32,
+  "observed_at": "2026-12-11T15:36:14+00:00",
+  "model": "deepseek-flash",
+  "answer_model": "Qwen3.5-4B",
+  "counts": {
+    "static_conflict": 14,
+    "conditional_conflict": 14
+  },
+  "scores": {
+    "static_conflict": 0.21428571428571427,
+    "conditional_conflict": 0.7142857142857143
+  },
+  "methods": {
+    "llm_judge": 28
+  },
+  "human_verified": false,
+  "usage": {
+    "prompt_tokens": 14984,
+    "completion_tokens": 2444,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 14984
+  },
+  "remote_output": "/root/private_data/dynamic-associative-memory-scnet/runs/scnet-lightmem-4b-full32-deepseek-judge",
+  "partial_judgments_sha256": "39d008d68a6363308bd609d99bf5bde5af68edcff31065583bb4924fe6ca0799",
+  "partial_predictions_sha256": "30b47c12de2a28f31f72d01e98857f4043eb9d58cffc1fb1e7f585d38b786112",
+  "source_protocol_sha256": "492de3f0551a6871f5704369dcaeba3573587e4db24bb951490162127bb7aac1",
+  "superseded_by": {
+    "status": "completed",
+    "answers": 32,
+    "deepseek_judgments": 32,
+    "final_result": "benchmarks/reproduction/experiments/lightmem-4b-full32-deepseek-final.json",
+    "sha256": "8c2c9aa6f63c5b900307a392f8197e1686b4fd866c30419fb6a41dc6e4efe871",
+    "graded_at": "2026-12-12T00:19:43+08:00"
+  }
+}

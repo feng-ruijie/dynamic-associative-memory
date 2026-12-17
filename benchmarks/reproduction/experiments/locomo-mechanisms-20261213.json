@@ -1,0 +1,1264 @@
+{
+  "status": "complete retrospective frozen-output audit",
+  "recorded_at": "2026-12-13T01:12:22.125249+08:00",
+  "original_run": "runs/locomo-deepseek-96-20261212",
+  "model": "deepseek-flash",
+  "config": {
+    "direct_k": 48,
+    "seed_k": 10,
+    "semantic_degree_cap": 5,
+    "usage_degree_cap": 5,
+    "max_selected_nodes": 40,
+    "semantic_threshold": 0.6,
+    "beta_semantic": 0.12,
+    "beta_usage": 0.25,
+    "budget_bytes": 16000,
+    "retention": 0.98,
+    "learning_rate": 0.1,
+    "max_weight": 1.0,
+    "budget_tokens": 2000,
+    "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "encoder_id": "qwen3-embedding:0.6b",
+    "embedding_digest": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+    "evidence_layout": "compact"
+  },
+  "question_count": 96,
+  "valid_sources": 91,
+  "original_results": {
+    "project": {
+      "overall": {
+        "n": 96,
+        "correct": 60,
+        "invalid": 0,
+        "semantic_pct": 62.5,
+        "upper_pct": 62.5,
+        "locomo_f1": 45.73381432025369,
+        "amem_token_f1": 42.26983059886458,
+        "mean_qa_tokens": 2216.53125,
+        "median_qa_tokens": 2213.5
+      },
+      "category": {
+        "多跳": {
+          "n": 24,
+          "correct": 9,
+          "invalid": 0,
+          "semantic_pct": 37.5,
+          "upper_pct": 37.5,
+          "locomo_f1": 27.46657870952226,
+          "amem_token_f1": 26.855012838468724,
+          "mean_qa_tokens": 2216.0833333333335,
+          "median_qa_tokens": 2214.0
+        },
+        "时间": {
+          "n": 24,
+          "correct": 20,
+          "invalid": 0,
+          "semantic_pct": 83.33333333333333,
+          "upper_pct": 83.33333333333333,
+          "locomo_f1": 59.79129666629667,
+          "amem_token_f1": 59.39530377030378,
+          "mean_qa_tokens": 2215.7916666666665,
+          "median_qa_tokens": 2215.5
+        },
+        "开放域": {
+          "n": 24,
+          "correct": 10,
+          "invalid": 0,
+          "semantic_pct": 41.666666666666664,
+          "upper_pct": 41.666666666666664,
+          "locomo_f1": 15.433462812592547,
+          "amem_token_f1": 8.057180389860433,
+          "mean_qa_tokens": 2218.375,
+          "median_qa_tokens": 2213.5
+        },
+        "单跳": {
+          "n": 24,
+          "correct": 21,
+          "invalid": 0,
+          "semantic_pct": 87.5,
+          "upper_pct": 87.5,
+          "locomo_f1": 80.2439190926033,
+          "amem_token_f1": 74.77182539682539,
+          "mean_qa_tokens": 2215.875,
+          "median_qa_tokens": 2214.0
+        }
+      },
+      "conversation": {
+        "conv-26": {
+          "n": 32,
+          "correct": 18,
+          "invalid": 0,
+          "semantic_pct": 56.25,
+          "upper_pct": 56.25,
+          "locomo_f1": 43.87419597945914,
+          "amem_token_f1": 39.91987179487179,
+          "mean_qa_tokens": 2210.96875,
+          "median_qa_tokens": 2211.0
+        },
+        "conv-42": {
+          "n": 32,
+          "correct": 19,
+          "invalid": 0,
+          "semantic_pct": 59.375,
+          "upper_pct": 59.375,
+          "locomo_f1": 44.228562236374735,
+          "amem_token_f1": 40.90496207224149,
+          "mean_qa_tokens": 2212.125,
+          "median_qa_tokens": 2213.0
+        },
+        "conv-49": {
+          "n": 32,
+          "correct": 23,
+          "invalid": 0,
+          "semantic_pct": 71.875,
+          "upper_pct": 71.875,
+          "locomo_f1": 49.098684744927205,
+          "amem_token_f1": 45.98465792948046,
+          "mean_qa_tokens": 2226.5,
+          "median_qa_tokens": 2219.0
+        }
+      }
+    },
+    "lightmem": {
+      "overall": {
+        "n": 96,
+        "correct": 60,
+        "invalid": 0,
+        "semantic_pct": 62.5,
+        "upper_pct": 62.5,
+        "locomo_f1": 43.12177818589456,
+        "amem_token_f1": 39.696027995848354,
+        "mean_qa_tokens": 2617.1979166666665,
+        "median_qa_tokens": 2604.5
+      },
+      "category": {
+        "多跳": {
+          "n": 24,
+          "correct": 12,
+          "invalid": 0,
+          "semantic_pct": 50.0,
+          "upper_pct": 50.0,
+          "locomo_f1": 37.52149470899471,
+          "amem_token_f1": 39.96169679993209,
+          "mean_qa_tokens": 2635.4166666666665,
+          "median_qa_tokens": 2610.5
+        },
+        "时间": {
+          "n": 24,
+          "correct": 18,
+          "invalid": 0,
+          "semantic_pct": 75.0,
+          "upper_pct": 75.0,
+          "locomo_f1": 47.24565712065712,
+          "amem_token_f1": 45.1823391939671,
+          "mean_qa_tokens": 2653.5416666666665,
+          "median_qa_tokens": 2636.5
+        },
+        "开放域": {
+          "n": 24,
+          "correct": 13,
+          "invalid": 0,
+          "semantic_pct": 54.166666666666664,
+          "upper_pct": 54.166666666666664,
+          "locomo_f1": 30.170357739323254,
+          "amem_token_f1": 20.59383839881929,
+          "mean_qa_tokens": 2563.125,
+          "median_qa_tokens": 2573.5
+        },
+        "单跳": {
+          "n": 24,
+          "correct": 17,
+          "invalid": 0,
+          "semantic_pct": 70.83333333333333,
+          "upper_pct": 70.83333333333333,
+          "locomo_f1": 57.54960317460317,
+          "amem_token_f1": 53.04623759067493,
+          "mean_qa_tokens": 2616.7083333333335,
+          "median_qa_tokens": 2652.5
+        }
+      },
+      "conversation": {
+        "conv-26": {
+          "n": 32,
+          "correct": 20,
+          "invalid": 0,
+          "semantic_pct": 62.5,
+          "upper_pct": 62.5,
+          "locomo_f1": 44.56528540903541,
+          "amem_token_f1": 37.73160879034317,
+          "mean_qa_tokens": 2663,
+          "median_qa_tokens": 2613.5
+        },
+        "conv-42": {
+          "n": 32,
+          "correct": 19,
+          "invalid": 0,
+          "semantic_pct": 59.375,
+          "upper_pct": 59.375,
+          "locomo_f1": 40.767113095238095,
+          "amem_token_f1": 38.609060022103506,
+          "mean_qa_tokens": 2649.71875,
+          "median_qa_tokens": 2656.5
+        },
+        "conv-49": {
+          "n": 32,
+          "correct": 21,
+          "invalid": 0,
+          "semantic_pct": 65.625,
+          "upper_pct": 65.625,
+          "locomo_f1": 44.0329360534102,
+          "amem_token_f1": 42.74741517509839,
+          "mean_qa_tokens": 2538.875,
+          "median_qa_tokens": 2509.0
+        }
+      }
+    },
+    "amem": {
+      "overall": {
+        "n": 96,
+        "correct": 46,
+        "invalid": 0,
+        "semantic_pct": 47.916666666666664,
+        "upper_pct": 47.916666666666664,
+        "locomo_f1": 32.89240321225833,
+        "amem_token_f1": 29.239290049001305,
+        "mean_qa_tokens": 20058.21875,
+        "median_qa_tokens": 19204.0
+      },
+      "category": {
+        "多跳": {
+          "n": 24,
+          "correct": 11,
+          "invalid": 0,
+          "semantic_pct": 45.833333333333336,
+          "upper_pct": 45.833333333333336,
+          "locomo_f1": 29.615793324546836,
+          "amem_token_f1": 27.907413220880713,
+          "mean_qa_tokens": 20520.416666666668,
+          "median_qa_tokens": 20625.5
+        },
+        "时间": {
+          "n": 24,
+          "correct": 9,
+          "invalid": 0,
+          "semantic_pct": 37.5,
+          "upper_pct": 37.5,
+          "locomo_f1": 37.79609279609279,
+          "amem_token_f1": 29.98827561327561,
+          "mean_qa_tokens": 20839.958333333332,
+          "median_qa_tokens": 18932.0
+        },
+        "开放域": {
+          "n": 24,
+          "correct": 11,
+          "invalid": 0,
+          "semantic_pct": 45.833333333333336,
+          "upper_pct": 45.833333333333336,
+          "locomo_f1": 11.996733968716727,
+          "amem_token_f1": 8.480410122892913,
+          "mean_qa_tokens": 19776.583333333332,
+          "median_qa_tokens": 20419.0
+        },
+        "单跳": {
+          "n": 24,
+          "correct": 15,
+          "invalid": 0,
+          "semantic_pct": 62.5,
+          "upper_pct": 62.5,
+          "locomo_f1": 52.16099275967697,
+          "amem_token_f1": 50.58106123895597,
+          "mean_qa_tokens": 19095.916666666668,
+          "median_qa_tokens": 18687.5
+        }
+      },
+      "conversation": {
+        "conv-26": {
+          "n": 32,
+          "correct": 19,
+          "invalid": 0,
+          "semantic_pct": 59.375,
+          "upper_pct": 59.375,
+          "locomo_f1": 39.028836597461826,
+          "amem_token_f1": 28.255662936027683,
+          "mean_qa_tokens": 22642.09375,
+          "median_qa_tokens": 22386.0
+        },
+        "conv-42": {
+          "n": 32,
+          "correct": 10,
+          "invalid": 0,
+          "semantic_pct": 31.25,
+          "upper_pct": 31.25,
+          "locomo_f1": 26.91576045482296,
+          "amem_token_f1": 26.888400342347712,
+          "mean_qa_tokens": 16686.4375,
+          "median_qa_tokens": 17613.0
+        },
+        "conv-49": {
+          "n": 32,
+          "correct": 17,
+          "invalid": 0,
+          "semantic_pct": 53.125,
+          "upper_pct": 53.125,
+          "locomo_f1": 32.73261258449022,
+          "amem_token_f1": 32.573806868628516,
+          "mean_qa_tokens": 20846.125,
+          "median_qa_tokens": 20315.0
+        }
+      }
+    }
+  },
+  "paired_wins": {
+    "project_over_lightmem": {
+      "n": 14,
+      "category": {
+        "2": 3,
+        "1": 3,
+        "4": 5,
+        "3": 3
+      },
+      "coverage": {
+        "raw_hybrid": {
+          "n": 13,
+          "recall": 76.34032634032634,
+          "complete": 9,
+          "mean_records": 33.642857142857146,
+          "mean_unique_sources": 33.642857142857146
+        },
+        "metadata_hybrid": {
+          "n": 13,
+          "recall": 82.75058275058275,
+          "complete": 10,
+          "mean_records": 33.42857142857143,
+          "mean_unique_sources": 33.42857142857143
+        },
+        "project": {
+          "n": 13,
+          "recall": 82.05128205128204,
+          "complete": 10,
+          "mean_records": 33.285714285714285,
+          "mean_unique_sources": 33.285714285714285
+        },
+        "no_adjacent": {
+          "n": 13,
+          "recall": 74.35897435897436,
+          "complete": 9,
+          "mean_records": 33.285714285714285,
+          "mean_unique_sources": 33.285714285714285
+        },
+        "no_bm25": {
+          "n": 13,
+          "recall": 71.21212121212122,
+          "complete": 8,
+          "mean_records": 33.57142857142857,
+          "mean_unique_sources": 33.57142857142857
+        },
+        "lightmem": {
+          "n": 13,
+          "recall": 55.82750582750583,
+          "complete": 6,
+          "mean_records": 60,
+          "mean_unique_sources": 55.285714285714285
+        },
+        "amem": {
+          "n": 13,
+          "recall": 41.72494172494172,
+          "complete": 5,
+          "mean_records": 45.857142857142854,
+          "mean_unique_sources": 28.714285714285715
+        }
+      },
+      "by_id": [
+        [
+          "conv-26",
+          28
+        ],
+        [
+          "conv-26",
+          38
+        ],
+        [
+          "conv-26",
+          58
+        ],
+        [
+          "conv-26",
+          85
+        ],
+        [
+          "conv-26",
+          118
+        ],
+        [
+          "conv-26",
+          146
+        ],
+        [
+          "conv-42",
+          67
+        ],
+        [
+          "conv-42",
+          84
+        ],
+        [
+          "conv-42",
+          116
+        ],
+        [
+          "conv-42",
+          184
+        ],
+        [
+          "conv-49",
+          19
+        ],
+        [
+          "conv-49",
+          29
+        ],
+        [
+          "conv-49",
+          31
+        ],
+        [
+          "conv-49",
+          60
+        ]
+      ],
+      "both_have_all_sources": 6
+    },
+    "lightmem_over_project": {
+      "n": 14,
+      "category": {
+        "1": 6,
+        "2": 1,
+        "3": 6,
+        "4": 1
+      },
+      "coverage": {
+        "raw_hybrid": {
+          "n": 13,
+          "recall": 42.30769230769231,
+          "complete": 5,
+          "mean_records": 34.357142857142854,
+          "mean_unique_sources": 34.357142857142854
+        },
+        "metadata_hybrid": {
+          "n": 13,
+          "recall": 53.84615384615385,
+          "complete": 6,
+          "mean_records": 34.214285714285715,
+          "mean_unique_sources": 34.214285714285715
+        },
+        "project": {
+          "n": 13,
+          "recall": 53.84615384615385,
+          "complete": 6,
+          "mean_records": 34.07142857142857,
+          "mean_unique_sources": 34.07142857142857
+        },
+        "no_adjacent": {
+          "n": 13,
+          "recall": 53.84615384615385,
+          "complete": 6,
+          "mean_records": 35.07142857142857,
+          "mean_unique_sources": 35.07142857142857
+        },
+        "no_bm25": {
+          "n": 13,
+          "recall": 53.84615384615385,
+          "complete": 6,
+          "mean_records": 34.357142857142854,
+          "mean_unique_sources": 34.357142857142854
+        },
+        "lightmem": {
+          "n": 13,
+          "recall": 88.46153846153845,
+          "complete": 11,
+          "mean_records": 60,
+          "mean_unique_sources": 55.142857142857146
+        },
+        "amem": {
+          "n": 13,
+          "recall": 30.76923076923077,
+          "complete": 3,
+          "mean_records": 43.5,
+          "mean_unique_sources": 28.785714285714285
+        }
+      },
+      "by_id": [
+        [
+          "conv-26",
+          3
+        ],
+        [
+          "conv-26",
+          26
+        ],
+        [
+          "conv-26",
+          30
+        ],
+        [
+          "conv-26",
+          50
+        ],
+        [
+          "conv-26",
+          55
+        ],
+        [
+          "conv-26",
+          60
+        ],
+        [
+          "conv-26",
+          75
+        ],
+        [
+          "conv-26",
+          149
+        ],
+        [
+          "conv-42",
+          49
+        ],
+        [
+          "conv-42",
+          60
+        ],
+        [
+          "conv-42",
+          73
+        ],
+        [
+          "conv-42",
+          87
+        ],
+        [
+          "conv-49",
+          57
+        ],
+        [
+          "conv-49",
+          72
+        ]
+      ],
+      "both_have_all_sources": 6
+    },
+    "project_over_amem": {
+      "n": 22,
+      "category": {
+        "2": 12,
+        "4": 6,
+        "1": 2,
+        "3": 2
+      },
+      "coverage": {
+        "raw_hybrid": {
+          "n": 22,
+          "recall": 84.20110192837465,
+          "complete": 17,
+          "mean_records": 31.954545454545453,
+          "mean_unique_sources": 31.954545454545453
+        },
+        "metadata_hybrid": {
+          "n": 22,
+          "recall": 91.92837465564739,
+          "complete": 19,
+          "mean_records": 31.818181818181817,
+          "mean_unique_sources": 31.818181818181817
+        },
+        "project": {
+          "n": 22,
+          "recall": 91.51515151515152,
+          "complete": 19,
+          "mean_records": 31.818181818181817,
+          "mean_unique_sources": 31.818181818181817
+        },
+        "no_adjacent": {
+          "n": 22,
+          "recall": 86.96969696969697,
+          "complete": 18,
+          "mean_records": 31.863636363636363,
+          "mean_unique_sources": 31.863636363636363
+        },
+        "no_bm25": {
+          "n": 22,
+          "recall": 85.11019283746558,
+          "complete": 17,
+          "mean_records": 32.27272727272727,
+          "mean_unique_sources": 32.27272727272727
+        },
+        "lightmem": {
+          "n": 22,
+          "recall": 79.80716253443526,
+          "complete": 16,
+          "mean_records": 60,
+          "mean_unique_sources": 54.45454545454545
+        },
+        "amem": {
+          "n": 22,
+          "recall": 61.32231404958678,
+          "complete": 13,
+          "mean_records": 45.09090909090909,
+          "mean_unique_sources": 31.227272727272727
+        }
+      },
+      "by_id": [
+        [
+          "conv-26",
+          1
+        ],
+        [
+          "conv-26",
+          58
+        ],
+        [
+          "conv-26",
+          63
+        ],
+        [
+          "conv-26",
+          67
+        ],
+        [
+          "conv-26",
+          80
+        ],
+        [
+          "conv-26",
+          85
+        ],
+        [
+          "conv-26",
+          118
+        ],
+        [
+          "conv-42",
+          18
+        ],
+        [
+          "conv-42",
+          31
+        ],
+        [
+          "conv-42",
+          36
+        ],
+        [
+          "conv-42",
+          45
+        ],
+        [
+          "conv-42",
+          67
+        ],
+        [
+          "conv-42",
+          79
+        ],
+        [
+          "conv-42",
+          84
+        ],
+        [
+          "conv-42",
+          165
+        ],
+        [
+          "conv-42",
+          184
+        ],
+        [
+          "conv-49",
+          9
+        ],
+        [
+          "conv-49",
+          19
+        ],
+        [
+          "conv-49",
+          35
+        ],
+        [
+          "conv-49",
+          75
+        ],
+        [
+          "conv-49",
+          100
+        ],
+        [
+          "conv-49",
+          138
+        ]
+      ],
+      "both_have_all_sources": 13
+    },
+    "amem_over_project": {
+      "n": 8,
+      "category": {
+        "3": 3,
+        "1": 4,
+        "2": 1
+      },
+      "coverage": {
+        "raw_hybrid": {
+          "n": 7,
+          "recall": 21.428571428571427,
+          "complete": 1,
+          "mean_records": 34,
+          "mean_unique_sources": 34
+        },
+        "metadata_hybrid": {
+          "n": 7,
+          "recall": 21.428571428571427,
+          "complete": 1,
+          "mean_records": 34,
+          "mean_unique_sources": 34
+        },
+        "project": {
+          "n": 7,
+          "recall": 21.428571428571427,
+          "complete": 1,
+          "mean_records": 33.875,
+          "mean_unique_sources": 33.875
+        },
+        "no_adjacent": {
+          "n": 7,
+          "recall": 21.428571428571427,
+          "complete": 1,
+          "mean_records": 35.5,
+          "mean_unique_sources": 35.5
+        },
+        "no_bm25": {
+          "n": 7,
+          "recall": 21.428571428571427,
+          "complete": 1,
+          "mean_records": 34.5,
+          "mean_unique_sources": 34.5
+        },
+        "lightmem": {
+          "n": 7,
+          "recall": 78.57142857142857,
+          "complete": 5,
+          "mean_records": 60,
+          "mean_unique_sources": 53.125
+        },
+        "amem": {
+          "n": 7,
+          "recall": 64.28571428571429,
+          "complete": 4,
+          "mean_records": 46.5,
+          "mean_unique_sources": 30.75
+        }
+      },
+      "by_id": [
+        [
+          "conv-26",
+          2
+        ],
+        [
+          "conv-26",
+          3
+        ],
+        [
+          "conv-26",
+          26
+        ],
+        [
+          "conv-26",
+          30
+        ],
+        [
+          "conv-26",
+          50
+        ],
+        [
+          "conv-26",
+          55
+        ],
+        [
+          "conv-26",
+          61
+        ],
+        [
+          "conv-26",
+          75
+        ]
+      ],
+      "both_have_all_sources": 1
+    }
+  },
+  "source_metrics": {
+    "raw_hybrid": {
+      "n": 91,
+      "recall": 63.04338518624233,
+      "complete": 49,
+      "mean_records": 32.895833333333336,
+      "mean_unique_sources": 32.895833333333336
+    },
+    "metadata_hybrid": {
+      "n": 91,
+      "recall": 75.02402359545218,
+      "complete": 59,
+      "mean_records": 32.802083333333336,
+      "mean_unique_sources": 32.802083333333336
+    },
+    "project": {
+      "n": 91,
+      "recall": 75.29042386185243,
+      "complete": 60,
+      "mean_records": 32.822916666666664,
+      "mean_unique_sources": 32.822916666666664
+    },
+    "no_adjacent": {
+      "n": 91,
+      "recall": 74.67556253270538,
+      "complete": 60,
+      "mean_records": 33.041666666666664,
+      "mean_unique_sources": 33.041666666666664
+    },
+    "no_bm25": {
+      "n": 91,
+      "recall": 73.46724703867561,
+      "complete": 57,
+      "mean_records": 33.333333333333336,
+      "mean_unique_sources": 33.333333333333336
+    },
+    "lightmem": {
+      "n": 91,
+      "recall": 84.3385186242329,
+      "complete": 68,
+      "mean_records": 60,
+      "mean_unique_sources": 54.239583333333336
+    },
+    "amem": {
+      "n": 91,
+      "recall": 60.62580276865991,
+      "complete": 48,
+      "mean_records": 45.083333333333336,
+      "mean_unique_sources": 30.125
+    }
+  },
+  "by_category": {
+    "1": {
+      "raw_hybrid": {
+        "n": 24,
+        "recall": 39.70238095238095,
+        "complete": 4,
+        "mean_records": 33.416666666666664,
+        "mean_unique_sources": 33.416666666666664
+      },
+      "metadata_hybrid": {
+        "n": 24,
+        "recall": 57.00396825396825,
+        "complete": 7,
+        "mean_records": 33.666666666666664,
+        "mean_unique_sources": 33.666666666666664
+      },
+      "project": {
+        "n": 24,
+        "recall": 57.00396825396825,
+        "complete": 7,
+        "mean_records": 33.541666666666664,
+        "mean_unique_sources": 33.541666666666664
+      },
+      "no_adjacent": {
+        "n": 24,
+        "recall": 57.1031746031746,
+        "complete": 9,
+        "mean_records": 34,
+        "mean_unique_sources": 34
+      },
+      "no_bm25": {
+        "n": 24,
+        "recall": 59.08730158730159,
+        "complete": 8,
+        "mean_records": 34.208333333333336,
+        "mean_unique_sources": 34.208333333333336
+      },
+      "lightmem": {
+        "n": 24,
+        "recall": 81.21031746031746,
+        "complete": 13,
+        "mean_records": 60,
+        "mean_unique_sources": 54.208333333333336
+      },
+      "amem": {
+        "n": 24,
+        "recall": 54.84126984126985,
+        "complete": 7,
+        "mean_records": 45.75,
+        "mean_unique_sources": 30.791666666666668
+      }
+    },
+    "2": {
+      "raw_hybrid": {
+        "n": 24,
+        "recall": 87.5,
+        "complete": 21,
+        "mean_records": 31.625,
+        "mean_unique_sources": 31.625
+      },
+      "metadata_hybrid": {
+        "n": 24,
+        "recall": 95.83333333333334,
+        "complete": 23,
+        "mean_records": 31.333333333333332,
+        "mean_unique_sources": 31.333333333333332
+      },
+      "project": {
+        "n": 24,
+        "recall": 95.83333333333334,
+        "complete": 23,
+        "mean_records": 31.375,
+        "mean_unique_sources": 31.375
+      },
+      "no_adjacent": {
+        "n": 24,
+        "recall": 95.83333333333334,
+        "complete": 23,
+        "mean_records": 31.541666666666668,
+        "mean_unique_sources": 31.541666666666668
+      },
+      "no_bm25": {
+        "n": 24,
+        "recall": 95.83333333333334,
+        "complete": 23,
+        "mean_records": 31.625,
+        "mean_unique_sources": 31.625
+      },
+      "lightmem": {
+        "n": 24,
+        "recall": 95.83333333333334,
+        "complete": 23,
+        "mean_records": 60,
+        "mean_unique_sources": 53.541666666666664
+      },
+      "amem": {
+        "n": 24,
+        "recall": 87.5,
+        "complete": 21,
+        "mean_records": 45.541666666666664,
+        "mean_unique_sources": 29.5
+      }
+    },
+    "3": {
+      "raw_hybrid": {
+        "n": 19,
+        "recall": 46.5311004784689,
+        "complete": 6,
+        "mean_records": 34,
+        "mean_unique_sources": 34
+      },
+      "metadata_hybrid": {
+        "n": 19,
+        "recall": 55.74162679425837,
+        "complete": 8,
+        "mean_records": 34.083333333333336,
+        "mean_unique_sources": 34.083333333333336
+      },
+      "project": {
+        "n": 19,
+        "recall": 57.01754385964912,
+        "complete": 9,
+        "mean_records": 34.125,
+        "mean_unique_sources": 34.125
+      },
+      "no_adjacent": {
+        "n": 19,
+        "recall": 61.8421052631579,
+        "complete": 9,
+        "mean_records": 34.416666666666664,
+        "mean_unique_sources": 34.416666666666664
+      },
+      "no_bm25": {
+        "n": 19,
+        "recall": 56.18022328548644,
+        "complete": 7,
+        "mean_records": 34.5,
+        "mean_unique_sources": 34.5
+      },
+      "lightmem": {
+        "n": 19,
+        "recall": 77.67145135566189,
+        "complete": 13,
+        "mean_records": 60,
+        "mean_unique_sources": 55
+      },
+      "amem": {
+        "n": 19,
+        "recall": 36.88197767145135,
+        "complete": 6,
+        "mean_records": 44.833333333333336,
+        "mean_unique_sources": 29.541666666666668
+      }
+    },
+    "4": {
+      "raw_hybrid": {
+        "n": 24,
+        "recall": 75.0,
+        "complete": 18,
+        "mean_records": 32.541666666666664,
+        "mean_unique_sources": 32.541666666666664
+      },
+      "metadata_hybrid": {
+        "n": 24,
+        "recall": 87.5,
+        "complete": 21,
+        "mean_records": 32.125,
+        "mean_unique_sources": 32.125
+      },
+      "project": {
+        "n": 24,
+        "recall": 87.5,
+        "complete": 21,
+        "mean_records": 32.25,
+        "mean_unique_sources": 32.25
+      },
+      "no_adjacent": {
+        "n": 24,
+        "recall": 81.25,
+        "complete": 19,
+        "mean_records": 32.208333333333336,
+        "mean_unique_sources": 32.208333333333336
+      },
+      "no_bm25": {
+        "n": 24,
+        "recall": 79.16666666666666,
+        "complete": 19,
+        "mean_records": 33,
+        "mean_unique_sources": 33
+      },
+      "lightmem": {
+        "n": 24,
+        "recall": 81.25,
+        "complete": 19,
+        "mean_records": 60,
+        "mean_unique_sources": 54.208333333333336
+      },
+      "amem": {
+        "n": 24,
+        "recall": 58.333333333333336,
+        "complete": 14,
+        "mean_records": 44.208333333333336,
+        "mean_unique_sources": 30.666666666666668
+      }
+    }
+  },
+  "changes": {
+    "metadata_hybrid_vs_raw_hybrid": {
+      "n": 91,
+      "delta_pp": 11.980638409209838,
+      "better": 18,
+      "tied": 72,
+      "worse": 1,
+      "changed_contexts_all_96": 96
+    },
+    "project_vs_metadata_hybrid": {
+      "n": 91,
+      "delta_pp": 0.26640026640026643,
+      "better": 1,
+      "tied": 89,
+      "worse": 1,
+      "changed_contexts_all_96": 37
+    },
+    "project_vs_no_bm25": {
+      "n": 91,
+      "delta_pp": 1.8231768231768233,
+      "better": 5,
+      "tied": 79,
+      "worse": 7,
+      "changed_contexts_all_96": 95
+    },
+    "project_vs_no_adjacent": {
+      "n": 91,
+      "delta_pp": 0.6148613291470435,
+      "better": 5,
+      "tied": 81,
+      "worse": 5,
+      "changed_contexts_all_96": 96
+    }
+  },
+  "amem_context": {
+    "entries": 4328,
+    "unique_within_question": 2892,
+    "repeat_pct": 33.17929759704251,
+    "metadata_share_characters_pct": 87.83660049206831
+  },
+  "time_gold_calendar_hints": 3,
+  "stage_cost": {
+    "linking": {
+      "calls": 1554,
+      "input_tokens": 2005699,
+      "output_tokens": 158904,
+      "estimated_cny": 2.6413149999999996
+    },
+    "retained_notes": {
+      "calls": 391,
+      "input_tokens": 208208,
+      "output_tokens": 91420,
+      "estimated_cny": 0.573888
+    },
+    "analysis": {
+      "calls": 1557,
+      "input_tokens": 541917,
+      "output_tokens": 120240,
+      "estimated_cny": 0.82267476
+    },
+    "evolution": {
+      "calls": 1557,
+      "input_tokens": 3393388,
+      "output_tokens": 1933308,
+      "estimated_cny": 11.12662
+    },
+    "extract": {
+      "calls": 71,
+      "input_tokens": 172637,
+      "output_tokens": 75364,
+      "estimated_cny": 0.3913026
+    },
+    "update": {
+      "calls": 56,
+      "input_tokens": 35874,
+      "output_tokens": 1752,
+      "estimated_cny": 0.02130632
+    }
+  },
+  "prior_api_costs": {
+    "amem/build": {
+      "calls": 3114,
+      "input_tokens": 3935305,
+      "hits": 204288,
+      "output_tokens": 2053548,
+      "total_tokens": 5988853,
+      "units": 1194929476,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 7179.307032324374,
+      "estimated_cny": 11.94929476
+    },
+    "amem/qa": {
+      "calls": 192,
+      "input_tokens": 1922576,
+      "hits": 14720,
+      "output_tokens": 3013,
+      "total_tokens": 1925589,
+      "units": 192020240,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 94.42260576039553,
+      "estimated_cny": 1.9202024
+    },
+    "judge/judge": {
+      "calls": 288,
+      "input_tokens": 85007,
+      "hits": 36352,
+      "output_tokens": 7944,
+      "total_tokens": 92951,
+      "units": 8115804,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 139.1062759310007,
+      "estimated_cny": 0.08115804
+    },
+    "lightmem/qa": {
+      "calls": 96,
+      "input_tokens": 250017,
+      "hits": 23680,
+      "output_tokens": 1234,
+      "total_tokens": 251251,
+      "units": 23174660,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 48.356512892991304,
+      "estimated_cny": 0.2317466
+    },
+    "lightmem/build": {
+      "calls": 127,
+      "input_tokens": 208511,
+      "hits": 106496,
+      "output_tokens": 77116,
+      "total_tokens": 285627,
+      "units": 41260892,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 267.0038007646799,
+      "estimated_cny": 0.41260892
+    },
+    "project/qa": {
+      "calls": 96,
+      "input_tokens": 210388,
+      "hits": 0,
+      "output_tokens": 2399,
+      "total_tokens": 212787,
+      "units": 21998400,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 45.43258513137698,
+      "estimated_cny": 0.219984
+    },
+    "project/build": {
+      "calls": 1945,
+      "input_tokens": 2213907,
+      "hits": 0,
+      "output_tokens": 250324,
+      "total_tokens": 2464231,
+      "units": 321520300,
+      "length_stops": 0,
+      "empty": 0,
+      "request_seconds": 1311.1633827835321,
+      "estimated_cny": 3.215203
+    }
+  },
+  "limitations": [
+    "No answer regeneration or relabeling. Complete stored project retrieval dictionaries reproduced for all 96. Comparisons without an input channel change evidence recall only. No assertion about their QA accuracy.",
+    "Use original evidence IDs without splitting malformed annotations. Recall in percent, completeness as count. For LightMem use anchor_dia_id, not semantic entailment. For A-MEM reconstruct full expanded note IDs from exact source and timestamp. Metadata characters count context/keyword/tag region; repeated occurrences counted within question. Neither is a measure of wasted tokens.",
+    "Raw hybrid merges both dense paths on original text plus raw BM25. All variants retain fixed project budget. No BM25 removes the lexical term without retuning, no adjacent skips same-session neighbor expansion."
+  ],
+  "new_cost": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "model_calls": 0,
+    "build_seconds": 0
+  },
+  "elapsed_seconds": 69.21922699999777,
+  "inputs_sha256": {
+    "runs/locomo-deepseek-96-20261212/protocol.json": "3f051af5214e8e64ba1c92d0d74594072deb47bd7f34189a41857159bb7b2c14",
+    "data/locomo/locomo10.json": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "benchmarks/reproduction/experiments/locomo-deepseek-flash-96-20261213.json": "fe7a042ae1f89a1b8ace04ec1f69271fcf1b0100b0e5755bee19e0e7eee9adde",
+    "runs/locomo-deepseek-96-20261212/question-review.json": "798e0cf42365ad2f6e1b27e849266be284383f209ee22bcaf4bb390ea3e57305",
+    "runs/locomo-deepseek-96-20261212/amem/conv-26/answers.json": "793c2dddd585e71bbdd58be1dcc081f23f80f9fb87b597cdf28e3cdf642a1464",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-26/answers.json": "eb3859553e9803cd509eda38749f3b89a2b1af259fa2f2746341f5f92f5c0765",
+    "runs/locomo-deepseek-96-20261212/project/conv-26/answers.json": "2a760aeedf1809d6bdcda45bdb3a29fe1c2635547216050d6d7672e5f85ca354",
+    "runs/locomo-deepseek-96-20261212/project/conv-26/build.json": "6e47ca7b3cb03b777e126d8fa0c45a52c1802852e4c76ebdf47a92b12acd412e",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-26/post.json": "99701d3b56fccc49829d11434c83bc760c27ad5cacbe50a510759c37dcd8f99e",
+    "runs/locomo-deepseek-96-20261212/project/conv-26/documents.npz": "ca20455b49d830353675ba1e957db6b1b7eaa7b8a8bd0999eac00a0ce188549b",
+    "runs/locomo-deepseek-96-20261212/project/conv-26/queries.npz": "5824518dd12a2fcc59b7f61a6b7cdf9dad963abb3fb4ce131428b55876958eaf",
+    "runs/locomo-deepseek-96-20261212/project/conv-26/graph.sqlite": "8af92d42c64769009e6fa7b0c5b74333b3c9c135c0ad9d9353d8338dea965db2",
+    "runs/locomo-deepseek-96-20261212/amem/conv-42/answers.json": "d8d70abedfde0ca1e10c1714a8183a4e7508c3654b575a7ed1009b0302ebb709",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-42/answers.json": "c55cf87c3418f34a53e36fdefac5a8e573097c81469177f5b6f3429baf349189",
+    "runs/locomo-deepseek-96-20261212/project/conv-42/answers.json": "8de62a9874db060277fca5300c804e299c45b8cefc9770dead2457fcb8c9ac46",
+    "runs/locomo-deepseek-96-20261212/project/conv-42/build.json": "374afb1c0e05a0ca5561712a3feaadaeaa967d60c234283729c830064ae71206",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-42/post.json": "df5e4ef041cb47c598d03b351f7bb0401e50d4329eea03818137d780ad7987cb",
+    "runs/locomo-deepseek-96-20261212/project/conv-42/documents.npz": "2496f69cb8193801359d4cf1ee88bfcee275f69a38e015c30cc79e4f63131140",
+    "runs/locomo-deepseek-96-20261212/project/conv-42/queries.npz": "f0a3b6bd38511191f0e49735534ffad9fa1099698714473efb4b97eac922a267",
+    "runs/locomo-deepseek-96-20261212/project/conv-42/graph.sqlite": "3520ebb1b1aebe7e4e88c2d8a8600db0aef1e12d0aa78fb28aa014e32208bd54",
+    "runs/locomo-deepseek-96-20261212/amem/conv-49/answers.json": "1439ab540877505b8a5b8463752c1e6a5ead292872dff9fb00d2d31907d40f9d",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-49/answers.json": "12f5e0fc0f7fcf06790fa17c116c0fc5b2f15c9a67c953736a7bf34867acbba2",
+    "runs/locomo-deepseek-96-20261212/project/conv-49/answers.json": "6429046a8b9515cfbd7fe7d83ed668ef3d3bed44aea2959ccf6c3d1cfee9d6a5",
+    "runs/locomo-deepseek-96-20261212/project/conv-49/build.json": "33a03a68eda94b392936d8b5cb28a5a65a3c67be60fdc2f3f7f86b628705b615",
+    "runs/locomo-deepseek-96-20261212/lightmem/conv-49/post.json": "51fe80900aaf883e08067a266387c10214f5064b79917e72a21bc59e2096c4d1",
+    "runs/locomo-deepseek-96-20261212/project/conv-49/documents.npz": "56a79e77ce70b776fd049d2189127de05e7271de73b68a6a28d5423de890e00d",
+    "runs/locomo-deepseek-96-20261212/project/conv-49/queries.npz": "365346176df46ff92ccd19d89de52b066f7622897c9eb4e3c3acdf5f645437f9",
+    "runs/locomo-deepseek-96-20261212/project/conv-49/graph.sqlite": "c69fe0bc66bd6d0a9cab5d3e82c0368f626025ec7d522ddbdf7056b7d14c1e3f"
+  },
+  "artifacts": {
+    "scripts/locomo_ds96/mechanisms.py": "d771d9bb58c38ae095321eb5b1729bf8aca74f63065cc133e4f772b87eff5db9",
+    "runs/locomo-mechanisms-20261213/cases.json": "c454950887cb3c0b54dc4600452c6597615f08caf967b53073e9f224af9193a5"
+  }
+}

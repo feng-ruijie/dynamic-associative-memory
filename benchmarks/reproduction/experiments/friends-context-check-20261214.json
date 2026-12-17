@@ -1,0 +1,904 @@
+{
+  "status": "complete, descriptive context check on the already studied Friends sample",
+  "recorded": "2026-12-14T20:51:32.613427+08:00",
+  "plans": {
+    "context": {
+      "time": "2026-12-14T20:27:30.511047+08:00",
+      "purpose": "Post hoc check of context utility on the already studied Friends questions. No fitting, answer repair, retries, answer keys or test logs in added context.",
+      "design": "Compare no evidence, original top five, original plus up to three neighbors in each direction, original plus first recorded Embed-M reply and prompt to nearest training query, and original plus random training interaction. All 239 train and 61 test records included, no deduplication.",
+      "first_turn_only": true,
+      "arms": [
+        "empty",
+        "static",
+        "neighbors",
+        "related",
+        "random"
+      ],
+      "seed": 20261214,
+      "cap": 2000,
+      "bytes": 16000,
+      "reader": "4B BF16",
+      "judge": "same two frozen 27B rubrics",
+      "code": "515bb8949a4b0c45e24cc5c9dea9dd1e51890b6b91bf58beb40e734cf0953565",
+      "vectors": "84808a5e57dc0756d59eddbd03ff9f86a6b0258f6fb4ed14204c26af3a092fad",
+      "source": "0bb9262635d4e2fdd1313b726cd6dc5a59084e1402a36e4e09866a2e70227cda",
+      "train": "6abd5cbe1b502d22a01f02cc536a0e7f0b684df6e926a5ee5aa9e857e4c48dc8",
+      "test": "4dd459b9f526eb3c4d53d1a01c209b5daae0645def7c96e8d7260168d4dfa5b6"
+    },
+    "temporal": {
+      "time": "2026-12-14T20:29:11.174578+08:00",
+      "arms": [
+        "temporal"
+      ],
+      "scope": "Exploratory diagnostic after observing explicit dates in all question bodies. Append up to 30 additional turns with the date in the question body, by dense similarity. Original top five first, 2000-token cap. All 61 questions.",
+      "code": "80ae1c45757a5cc7ec0ff09abe288144e00bc95f955f346447790812b3f004c5",
+      "vectors": "4ffc0dc009a28588c3017ab608d34b58676cf2a7871b0f814d495f14da0e9231"
+    }
+  },
+  "table": {
+    "empty": {
+      "n": 61,
+      "mean_tokens": 0,
+      "max_tokens": 0,
+      "date_match": 0,
+      "changes": 61,
+      "output_limit": 0,
+      "visible_references": 0,
+      "official": {
+        "n": 61,
+        "correct": 0,
+        "pct": 0.0,
+        "win": 0,
+        "loss": 11,
+        "net_pp": -18.0327868852459,
+        "ties": 50,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 0,
+          "pct": 0.0
+        },
+        "novel": {
+          "n": 26,
+          "correct": 0,
+          "pct": 0.0
+        },
+        "exploratory_p": 0.0009765625
+      },
+      "strict": {
+        "n": 61,
+        "correct": 0,
+        "pct": 0.0,
+        "win": 0,
+        "loss": 10,
+        "net_pp": -16.39344262295082,
+        "ties": 51,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 0,
+          "pct": 0.0
+        },
+        "novel": {
+          "n": 26,
+          "correct": 0,
+          "pct": 0.0
+        },
+        "exploratory_p": 0.001953125
+      }
+    },
+    "static": {
+      "n": 61,
+      "mean_tokens": 234.59016393442624,
+      "max_tokens": 424,
+      "date_match": 26,
+      "changes": 0,
+      "output_limit": 0,
+      "visible_references": 11,
+      "official": {
+        "n": 61,
+        "correct": 11,
+        "pct": 18.0327868852459,
+        "win": 0,
+        "loss": 0,
+        "net_pp": 0,
+        "ties": 61,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 8,
+          "pct": 22.857142857142858
+        },
+        "novel": {
+          "n": 26,
+          "correct": 3,
+          "pct": 11.538461538461538
+        },
+        "exploratory_p": 1.0
+      },
+      "strict": {
+        "n": 61,
+        "correct": 10,
+        "pct": 16.39344262295082,
+        "win": 0,
+        "loss": 0,
+        "net_pp": 0,
+        "ties": 61,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 7,
+          "pct": 20.0
+        },
+        "novel": {
+          "n": 26,
+          "correct": 3,
+          "pct": 11.538461538461538
+        },
+        "exploratory_p": 1.0
+      }
+    },
+    "neighbors": {
+      "n": 61,
+      "mean_tokens": 1274.639344262295,
+      "max_tokens": 1566,
+      "date_match": 26,
+      "changes": 61,
+      "output_limit": 1,
+      "visible_references": 22,
+      "official": {
+        "n": 61,
+        "correct": 10,
+        "pct": 16.39344262295082,
+        "win": 3,
+        "loss": 4,
+        "net_pp": -1.639344262295082,
+        "ties": 54,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 5,
+          "pct": 14.285714285714286
+        },
+        "novel": {
+          "n": 26,
+          "correct": 5,
+          "pct": 19.23076923076923
+        },
+        "exploratory_p": 1.0
+      },
+      "strict": {
+        "n": 61,
+        "correct": 8,
+        "pct": 13.114754098360656,
+        "win": 1,
+        "loss": 3,
+        "net_pp": -3.278688524590164,
+        "ties": 57,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 5,
+          "pct": 14.285714285714286
+        },
+        "novel": {
+          "n": 26,
+          "correct": 3,
+          "pct": 11.538461538461538
+        },
+        "exploratory_p": 0.625
+      }
+    },
+    "related": {
+      "n": 61,
+      "mean_tokens": 463.0983606557377,
+      "max_tokens": 650,
+      "date_match": 26,
+      "changes": 61,
+      "output_limit": 0,
+      "visible_references": 15,
+      "official": {
+        "n": 61,
+        "correct": 15,
+        "pct": 24.59016393442623,
+        "win": 6,
+        "loss": 2,
+        "net_pp": 6.557377049180328,
+        "ties": 53,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 11,
+          "pct": 31.428571428571427
+        },
+        "novel": {
+          "n": 26,
+          "correct": 4,
+          "pct": 15.384615384615385
+        },
+        "exploratory_p": 0.2890625
+      },
+      "strict": {
+        "n": 61,
+        "correct": 13,
+        "pct": 21.311475409836067,
+        "win": 5,
+        "loss": 2,
+        "net_pp": 4.918032786885246,
+        "ties": 54,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 9,
+          "pct": 25.714285714285715
+        },
+        "novel": {
+          "n": 26,
+          "correct": 4,
+          "pct": 15.384615384615385
+        },
+        "exploratory_p": 0.453125
+      }
+    },
+    "random": {
+      "n": 61,
+      "mean_tokens": 460.6885245901639,
+      "max_tokens": 623,
+      "date_match": 26,
+      "changes": 61,
+      "output_limit": 0,
+      "visible_references": 12,
+      "official": {
+        "n": 61,
+        "correct": 16,
+        "pct": 26.229508196721312,
+        "win": 6,
+        "loss": 1,
+        "net_pp": 8.19672131147541,
+        "ties": 54,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 10,
+          "pct": 28.571428571428573
+        },
+        "novel": {
+          "n": 26,
+          "correct": 6,
+          "pct": 23.076923076923077
+        },
+        "exploratory_p": 0.125
+      },
+      "strict": {
+        "n": 61,
+        "correct": 15,
+        "pct": 24.59016393442623,
+        "win": 5,
+        "loss": 0,
+        "net_pp": 8.19672131147541,
+        "ties": 56,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 9,
+          "pct": 25.714285714285715
+        },
+        "novel": {
+          "n": 26,
+          "correct": 6,
+          "pct": 23.076923076923077
+        },
+        "exploratory_p": 0.0625
+      }
+    },
+    "temporal": {
+      "n": 61,
+      "mean_tokens": 1167.5245901639344,
+      "max_tokens": 1717,
+      "date_match": 61,
+      "changes": 61,
+      "output_limit": 0,
+      "visible_references": 23,
+      "official": {
+        "n": 61,
+        "correct": 19,
+        "pct": 31.147540983606557,
+        "win": 11,
+        "loss": 3,
+        "net_pp": 13.114754098360656,
+        "ties": 47,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 15,
+          "pct": 42.857142857142854
+        },
+        "novel": {
+          "n": 26,
+          "correct": 4,
+          "pct": 15.384615384615385
+        },
+        "exploratory_p": 0.057373046875
+      },
+      "strict": {
+        "n": 61,
+        "correct": 16,
+        "pct": 26.229508196721312,
+        "win": 8,
+        "loss": 2,
+        "net_pp": 9.836065573770492,
+        "ties": 51,
+        "invalid": 0,
+        "seen": {
+          "n": 35,
+          "correct": 13,
+          "pct": 37.142857142857146
+        },
+        "novel": {
+          "n": 26,
+          "correct": 3,
+          "pct": 11.538461538461538
+        },
+        "exploratory_p": 0.109375
+      }
+    }
+  },
+  "costs": {
+    "context": {
+      "reader": {
+        "batches": 21,
+        "requests": 244,
+        "seconds": 743.7085011685267,
+        "input_tokens": 179027,
+        "output_tokens": 20656,
+        "max_input": 1750,
+        "max_output": 2048,
+        "finish": {
+          "eos": 243,
+          "length": 1
+        }
+      },
+      "judge": {
+        "batches": 65,
+        "requests": 488,
+        "seconds": 281.2252976950258,
+        "input_tokens": 151196,
+        "output_tokens": 1220,
+        "max_input": 2321,
+        "max_output": 3,
+        "finish": {
+          "eos": 488
+        }
+      },
+      "reused_reader": 61,
+      "reused_judge": 122,
+      "completed": "2026-12-14T20:50:22.532289+08:00",
+      "retrieval_seconds": 4.872925899922848,
+      "reader_seconds": 745.1820737011731,
+      "reader_model": {
+        "model": "Qwen3.5-4B",
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "attention": "eager",
+        "parameters_by_dtype": {
+          "torch.bfloat16": 723
+        },
+        "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "load_seconds": 86.6430128198117,
+        "thinking": false,
+        "greedy": true,
+        "api_calls": 0
+      },
+      "judge_model": {
+        "model": "Qwen3.8-27B",
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "attention": "eager",
+        "parameters_by_dtype": {
+          "torch.bfloat16": 1184
+        },
+        "tokenizer": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "config": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+        "load_seconds": 202.04688378516585,
+        "thinking": false,
+        "greedy": true,
+        "api_calls": 0
+      }
+    },
+    "temporal": {
+      "reader": {
+        "batches": 6,
+        "requests": 61,
+        "seconds": 182.89047231525183,
+        "input_tokens": 82465,
+        "output_tokens": 4725,
+        "max_input": 1893,
+        "max_output": 170,
+        "finish": {
+          "eos": 61
+        }
+      },
+      "judge": {
+        "batches": 16,
+        "requests": 122,
+        "seconds": 69.56802872009575,
+        "input_tokens": 36913,
+        "output_tokens": 305,
+        "max_input": 472,
+        "max_output": 3,
+        "finish": {
+          "eos": 122
+        }
+      },
+      "reused_reader": 0,
+      "reused_judge": 0,
+      "completed": "2026-12-14T20:51:32.613427+08:00",
+      "retrieval_seconds": 5.427152779884636,
+      "reader_seconds": 183.55180375557393,
+      "reader_model": {
+        "model": "Qwen3.5-4B",
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "attention": "eager",
+        "parameters_by_dtype": {
+          "torch.bfloat16": 723
+        },
+        "tokenizer": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "config": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "load_seconds": 61.56003451626748,
+        "thinking": false,
+        "greedy": true,
+        "api_calls": 0
+      },
+      "judge_model": {
+        "model": "Qwen3.8-27B",
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "attention": "eager",
+        "parameters_by_dtype": {
+          "torch.bfloat16": 1184
+        },
+        "tokenizer": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "config": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+        "load_seconds": 202.04688378516585,
+        "thinking": false,
+        "greedy": true,
+        "api_calls": 0
+      }
+    }
+  },
+  "measured_total": {
+    "requests": 915,
+    "input_tokens": 449601,
+    "output_tokens": 26906
+  },
+  "anomalies": {
+    "reader_limits": [
+      {
+        "condition": "neighbors",
+        "id": 288,
+        "stop": "length"
+      }
+    ],
+    "oom_splits": 4,
+    "no_labels_retried": true,
+    "explanation": "The frozen reader output remains in all primary comparisons. Only batches with no judge reply returned were divided before generation. The comparison below drops the same affected IDs from every arm solely to check sensitivity to answer length.",
+    "sensitivity_without_truncations": {
+      "empty": {
+        "n": 60,
+        "mean_tokens": 0,
+        "max_tokens": 0,
+        "date_match": 0,
+        "changes": 60,
+        "output_limit": 0,
+        "visible_references": 0,
+        "official": {
+          "n": 60,
+          "correct": 0,
+          "pct": 0.0,
+          "win": 0,
+          "loss": 10,
+          "net_pp": -16.666666666666664,
+          "ties": 50,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 0,
+            "pct": 0.0
+          },
+          "novel": {
+            "n": 25,
+            "correct": 0,
+            "pct": 0.0
+          },
+          "exploratory_p": 0.001953125
+        },
+        "strict": {
+          "n": 60,
+          "correct": 0,
+          "pct": 0.0,
+          "win": 0,
+          "loss": 9,
+          "net_pp": -15.0,
+          "ties": 51,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 0,
+            "pct": 0.0
+          },
+          "novel": {
+            "n": 25,
+            "correct": 0,
+            "pct": 0.0
+          },
+          "exploratory_p": 0.00390625
+        }
+      },
+      "static": {
+        "n": 60,
+        "mean_tokens": 235.28333333333333,
+        "max_tokens": 424,
+        "date_match": 25,
+        "changes": 0,
+        "output_limit": 0,
+        "visible_references": 11,
+        "official": {
+          "n": 60,
+          "correct": 10,
+          "pct": 16.666666666666668,
+          "win": 0,
+          "loss": 0,
+          "net_pp": 0,
+          "ties": 60,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 8,
+            "pct": 22.857142857142858
+          },
+          "novel": {
+            "n": 25,
+            "correct": 2,
+            "pct": 8.0
+          },
+          "exploratory_p": 1.0
+        },
+        "strict": {
+          "n": 60,
+          "correct": 9,
+          "pct": 15.0,
+          "win": 0,
+          "loss": 0,
+          "net_pp": 0,
+          "ties": 60,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 7,
+            "pct": 20.0
+          },
+          "novel": {
+            "n": 25,
+            "correct": 2,
+            "pct": 8.0
+          },
+          "exploratory_p": 1.0
+        }
+      },
+      "neighbors": {
+        "n": 60,
+        "mean_tokens": 1278.1166666666666,
+        "max_tokens": 1566,
+        "date_match": 25,
+        "changes": 60,
+        "output_limit": 0,
+        "visible_references": 22,
+        "official": {
+          "n": 60,
+          "correct": 10,
+          "pct": 16.666666666666668,
+          "win": 3,
+          "loss": 3,
+          "net_pp": 0,
+          "ties": 54,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 5,
+            "pct": 14.285714285714286
+          },
+          "novel": {
+            "n": 25,
+            "correct": 5,
+            "pct": 20.0
+          },
+          "exploratory_p": 1.0
+        },
+        "strict": {
+          "n": 60,
+          "correct": 8,
+          "pct": 13.333333333333334,
+          "win": 1,
+          "loss": 2,
+          "net_pp": -1.6666666666666667,
+          "ties": 57,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 5,
+            "pct": 14.285714285714286
+          },
+          "novel": {
+            "n": 25,
+            "correct": 3,
+            "pct": 12.0
+          },
+          "exploratory_p": 1.0
+        }
+      },
+      "related": {
+        "n": 60,
+        "mean_tokens": 463.95,
+        "max_tokens": 650,
+        "date_match": 25,
+        "changes": 60,
+        "output_limit": 0,
+        "visible_references": 15,
+        "official": {
+          "n": 60,
+          "correct": 15,
+          "pct": 25.0,
+          "win": 6,
+          "loss": 1,
+          "net_pp": 8.333333333333332,
+          "ties": 53,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 11,
+            "pct": 31.428571428571427
+          },
+          "novel": {
+            "n": 25,
+            "correct": 4,
+            "pct": 16.0
+          },
+          "exploratory_p": 0.125
+        },
+        "strict": {
+          "n": 60,
+          "correct": 13,
+          "pct": 21.666666666666668,
+          "win": 5,
+          "loss": 1,
+          "net_pp": 6.666666666666667,
+          "ties": 54,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 9,
+            "pct": 25.714285714285715
+          },
+          "novel": {
+            "n": 25,
+            "correct": 4,
+            "pct": 16.0
+          },
+          "exploratory_p": 0.21875
+        }
+      },
+      "random": {
+        "n": 60,
+        "mean_tokens": 461.55,
+        "max_tokens": 623,
+        "date_match": 25,
+        "changes": 60,
+        "output_limit": 0,
+        "visible_references": 12,
+        "official": {
+          "n": 60,
+          "correct": 15,
+          "pct": 25.0,
+          "win": 6,
+          "loss": 1,
+          "net_pp": 8.333333333333332,
+          "ties": 53,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 10,
+            "pct": 28.571428571428573
+          },
+          "novel": {
+            "n": 25,
+            "correct": 5,
+            "pct": 20.0
+          },
+          "exploratory_p": 0.125
+        },
+        "strict": {
+          "n": 60,
+          "correct": 14,
+          "pct": 23.333333333333332,
+          "win": 5,
+          "loss": 0,
+          "net_pp": 8.333333333333332,
+          "ties": 55,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 9,
+            "pct": 25.714285714285715
+          },
+          "novel": {
+            "n": 25,
+            "correct": 5,
+            "pct": 20.0
+          },
+          "exploratory_p": 0.0625
+        }
+      },
+      "temporal": {
+        "n": 60,
+        "mean_tokens": 1168.1333333333334,
+        "max_tokens": 1717,
+        "date_match": 60,
+        "changes": 60,
+        "output_limit": 0,
+        "visible_references": 22,
+        "official": {
+          "n": 60,
+          "correct": 19,
+          "pct": 31.666666666666668,
+          "win": 11,
+          "loss": 2,
+          "net_pp": 15.0,
+          "ties": 47,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 15,
+            "pct": 42.857142857142854
+          },
+          "novel": {
+            "n": 25,
+            "correct": 4,
+            "pct": 16.0
+          },
+          "exploratory_p": 0.0224609375
+        },
+        "strict": {
+          "n": 60,
+          "correct": 16,
+          "pct": 26.666666666666668,
+          "win": 8,
+          "loss": 1,
+          "net_pp": 11.666666666666666,
+          "ties": 51,
+          "invalid": 0,
+          "seen": {
+            "n": 35,
+            "correct": 13,
+            "pct": 37.142857142857146
+          },
+          "novel": {
+            "n": 25,
+            "correct": 3,
+            "pct": 12.0
+          },
+          "exploratory_p": 0.0390625
+        }
+      }
+    }
+  },
+  "extra_comparison": {
+    "n": 61,
+    "mean_tokens": 463.0983606557377,
+    "max_tokens": 650,
+    "date_match": 26,
+    "changes": 61,
+    "output_limit": 0,
+    "visible_references": 15,
+    "official": {
+      "n": 61,
+      "correct": 15,
+      "pct": 24.59016393442623,
+      "win": 2,
+      "loss": 3,
+      "net_pp": -1.639344262295082,
+      "ties": 56,
+      "invalid": 0,
+      "seen": {
+        "n": 35,
+        "correct": 11,
+        "pct": 31.428571428571427
+      },
+      "novel": {
+        "n": 26,
+        "correct": 4,
+        "pct": 15.384615384615385
+      },
+      "exploratory_p": 1.0
+    },
+    "strict": {
+      "n": 61,
+      "correct": 13,
+      "pct": 21.311475409836067,
+      "win": 1,
+      "loss": 3,
+      "net_pp": -3.278688524590164,
+      "ties": 57,
+      "invalid": 0,
+      "seen": {
+        "n": 35,
+        "correct": 9,
+        "pct": 25.714285714285715
+      },
+      "novel": {
+        "n": 26,
+        "correct": 4,
+        "pct": 15.384615384615385
+      },
+      "exploratory_p": 0.625
+    }
+  },
+  "base": "30bde46ef7edc8b7a67e4f5bd9fe7bd632785a71efed9e43e69cd123269a69d0",
+  "api_calls": 0,
+  "api_yuan": 0,
+  "build_calls": 0,
+  "reused": "Same prior BF16 source and query vectors, fixed static contexts and saved answers.",
+  "limitations": [
+    "First local cost aggregation overwrote usage keys with model metadata. Keys separated before saving the summary. The answers and judgments were unchanged.",
+    "Post-hoc paired ablation. All 61 test rows from the existing split. No training or feedback to the model. Results are on this one 4B/27B setup. Related adds the nearest logged training prompt and first model reply, regardless of correctness. Random is uniform, not guaranteed unrelated.",
+    "Simulated dates may repeat and a reference can be expressed using different words. Visible literal is only an exploratory substring count. One temporal condition was added separately after checking dates in the question bodies. No reference answers were used to select context.",
+    "Initial waiting judge shell was replaced before grading to share one 27B load. Never retried for wrong answers, refusal, truncation or parsing. Invalid judges count as wrong. No compute rental cost included."
+  ],
+  "script": "130a6ca1cffd3aaec108f9f3e28bea34fdc8e23f826ea2a62a4969aae0628a09",
+  "artifacts": {
+    "runs/contextual-usage-20261214/context-review.csv": "d80b192360c595e426df0ee15133774978815945d3918bfd0f666913217ad702",
+    "runs/contextual-usage-20261214/context-complete.tar.xz": "35ce05aec7980c848ba5aa09307e5e3fe434e1b679095d035a2f28ab3edea17b",
+    "runs/contextual-usage-20261214/questions.npy": "84808a5e57dc0756d59eddbd03ff9f86a6b0258f6fb4ed14204c26af3a092fad",
+    "runs/contextual-usage-20261214/friends.train.json": "6abd5cbe1b502d22a01f02cc536a0e7f0b684df6e926a5ee5aa9e857e4c48dc8",
+    "runs/contextual-usage-20261214/friends.test.json": "4dd459b9f526eb3c4d53d1a01c209b5daae0645def7c96e8d7260168d4dfa5b6",
+    "runs/contextual-usage-20261214/context_check.py": "515bb8949a4b0c45e24cc5c9dea9dd1e51890b6b91bf58beb40e734cf0953565",
+    "runs/contextual-usage-20261214/temporal.py": "80ae1c45757a5cc7ec0ff09abe288144e00bc95f955f346447790812b3f004c5",
+    "runs/contextual-usage-20261214/context/answered.json": "5c836f28a7f5d2183d099d17810401bdd2962d82b2e9ab7750a55c8da9d833f4",
+    "runs/contextual-usage-20261214/context/answers.jsonl": "058a7ee3512e88d8eca2d06f9147618618209e0851aa90e248ef9340590d314a",
+    "runs/contextual-usage-20261214/context/complete.json": "5bc68df9ad6f3c7ffd1461321fd9cfc75fa98e252055e7caba936ff5eaab2905",
+    "runs/contextual-usage-20261214/context/grade-lock.json": "ece3592c611e92af70b6bebe93da3106aa477b6fcdb99cb3da3f495b64c2e499",
+    "runs/contextual-usage-20261214/context/graded.json": "3233a301c0ba3ebd6578f6394e295ca3f15f5f3b732ae3e244b36265c343a43c",
+    "runs/contextual-usage-20261214/context/judge27.jsonl": "ac1aa4f46ba36a77d276186fa70ebc8ea5ee1d99e202a930b832f2ecf79a10dc",
+    "runs/contextual-usage-20261214/context/pending.json": "70f59ffa8755186c85cb8fbdae1ba0a51085fadc67083c2e98d7b9381f89849a",
+    "runs/contextual-usage-20261214/context/plan.json": "dbe1d6f85a2f202ee7177e2ebbab809965756a7b0c7bd0b8e57b2d38b18e7202",
+    "runs/contextual-usage-20261214/context/requests.json": "cf94f344d985595db6a132f44629fd76c3b2c27e2f08af83da74662a5cbbf2b7",
+    "runs/contextual-usage-20261214/context/retrieval.json": "4c6a9838add2904339833b36ef408debd38e01d83c4fddb082af4d8bf8620a51",
+    "runs/contextual-usage-20261214/context/reused.json": "adbcc0d6d85f601919cfac724eb15115de1240c55045a6bef25271f988787247",
+    "runs/contextual-usage-20261214/context/sealed.json": "6f96223fa064b39dde844792060bf5c12ee42a9e71ceb226f306b9b81fdc6150",
+    "runs/contextual-usage-20261214/context/verdict.json": "65e247d65633db3f6fdbf0a10fc826c4740a098c3670f6fa3f63b0a1a038ccaf",
+    "runs/contextual-usage-20261214/temporal/answered.json": "937747cab2f9393e12af1ac0a40f7273aff367eb5c1a00c8f8d51636038911ca",
+    "runs/contextual-usage-20261214/temporal/answers.jsonl": "45e1d34c7dd59fe3521aaaf3803f9ba4d9718acc120ad43ecce328f3a12dc3b5",
+    "runs/contextual-usage-20261214/temporal/complete.json": "b10895321ec5dc5d5912fb42c129750c25b1ac958185f8f1816e8d8b15db24c2",
+    "runs/contextual-usage-20261214/temporal/grade-lock.json": "a3b45045636a3b1f3df9818556c9c88d30de765afdfc8128775e620426418be6",
+    "runs/contextual-usage-20261214/temporal/graded.json": "e0709a2615c46cfe133013d28f9e129e9908c9c5b0bf40643c505607ef92d313",
+    "runs/contextual-usage-20261214/temporal/judge27.jsonl": "ecb61d635cc7de55060df09a07c56cc94521757c1451ac6050e2506db4a57f78",
+    "runs/contextual-usage-20261214/temporal/pending.json": "429872927b88657ac17b1ddec1705de3b6c005d6857bce90f5e53257b2a47bfe",
+    "runs/contextual-usage-20261214/temporal/plan.json": "b347b05fcad79b7bd9df368e1ef44800d296734f1b4ae07b7327653679834398",
+    "runs/contextual-usage-20261214/temporal/requests.json": "429872927b88657ac17b1ddec1705de3b6c005d6857bce90f5e53257b2a47bfe",
+    "runs/contextual-usage-20261214/temporal/retrieval.json": "8ca0568909833dcdbd83602959bf1ff004be1d32dc540a3d8d1bfd04be552056",
+    "runs/contextual-usage-20261214/temporal/reused.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "runs/contextual-usage-20261214/temporal/sealed.json": "78cf74a484f58928b1b83a345c825b5732ccf32a992ac42d41fda9165ad0c599",
+    "runs/contextual-usage-20261214/temporal/verdict.json": "c519a7b62a418834a77ad599f736ea5f51237225fc0f6036a8f05c17399b3d7e",
+    "runs/contextual-usage-20261214/context_answer.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/contextual-usage-20261214/context_answer.log": "831737233c698ae4c49a9a7888b1b1ad9b7905cd593ee2dd3005bc33b1ec57fd",
+    "runs/contextual-usage-20261214/context_retrieve.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/contextual-usage-20261214/context_retrieve.log": "a097f6534086c05806d98c5263144368a2e0ca8099ea5fee3c1503a128a838d1",
+    "runs/contextual-usage-20261214/temporal_answer.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/contextual-usage-20261214/temporal_answer.log": "458d190f0b1d440185ed17d85cc0d40e0dcfca1b88f6d4e1c04c03e93fb32741",
+    "runs/contextual-usage-20261214/temporal_retrieve.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/contextual-usage-20261214/temporal_retrieve.log": "1c4188ee935dba1ff7668a120f679dd0520448f731bb71f1d2ab5031f74b8215",
+    "runs/contextual-usage-20261214/joint_judge.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "runs/contextual-usage-20261214/joint_judge.log": "080a733683ca1da078951e8f4569639771cc251b9274d5cc03e8a163610eb266"
+  }
+}

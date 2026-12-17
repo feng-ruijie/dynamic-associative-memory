@@ -1,0 +1,146 @@
+{
+  "recorded_at": "2026-12-11T07:00:52+00:00",
+  "status": "completed_protocol_audit",
+  "scope": "32 MemConflict reader questions, remote A-MEM and LightMem adaptations, and archived LoCoMo runs",
+  "upstream": {
+    "paper": "https://arxiv.org/html/2605.20926v1",
+    "paper_users": 12,
+    "paper_AA_A_Mem": {
+      "conditional": 0.7122,
+      "static": 0.2639,
+      "dynamic": 0.3596,
+      "macro": 0.4452
+    },
+    "scorer": "https://github.com/TaoZhen1110/MemConflict/blob/ec51d5d36e87f7665d1337f3a88cbde95fc2a964/Evaluation/eval_scoring.py",
+    "amem_driver": "https://github.com/TaoZhen1110/MemConflict/blob/ec51d5d36e87f7665d1337f3a88cbde95fc2a964/Evaluation/eval_a_mem.py",
+    "initial_revision": "e7317fe963a15378de81699659d98b4de7a2e693",
+    "expansion_revision": "f3718daf08f090ce805edd09ea3984bf4a106935",
+    "dataset_blob": "6dcbf9e536ea3e5d52f015ba75b15bdcd3377c94",
+    "paper_user_identity_mapping": "unverified",
+    "initial_users": 6,
+    "initial_questions": 746,
+    "release_users": 30,
+    "release_questions_by_kind": {
+      "dynamic_conflict": 2946,
+      "static_conflict": 360,
+      "conditional_conflict": 444
+    }
+  },
+  "input_checks": {
+    "matched_gold_questions": 32,
+    "identical_4b_27b_prompts": 32,
+    "raw_user_sources_verified_within_boundary": 334.0,
+    "chronological_packed_contexts": 32,
+    "source_count_min": 7.0,
+    "source_count_max": 13.0,
+    "source_count_mean": 10.4375,
+    "cases_on_initial_release_users": 4,
+    "personas_in_local_cohort": [
+      5,
+      6,
+      16,
+      18,
+      19,
+      22,
+      23,
+      26
+    ],
+    "unique_persona_qid_in_release": 228
+  },
+  "paired_4b_at_600": {
+    "baseline": "history/backward",
+    "candidate": "predecessor/backward",
+    "evidence_changes": 12,
+    "answer_changes": 4,
+    "source": "runs/scnet-live-memconflict-predecessor/results.json"
+  },
+  "observed_4b_sensitivity": [
+    {
+      "reader": "standard",
+      "input_cap": 600,
+      "questions": 32,
+      "project_word_f1_100": 18.8116,
+      "unknown": 10
+    },
+    {
+      "reader": "standard",
+      "input_cap": 1400,
+      "questions": 32,
+      "project_word_f1_100": 22.5309,
+      "unknown": 8
+    },
+    {
+      "reader": "backward",
+      "input_cap": 600,
+      "questions": 32,
+      "project_word_f1_100": 17.3221,
+      "unknown": 9
+    },
+    {
+      "reader": "backward",
+      "input_cap": 1400,
+      "questions": 32,
+      "project_word_f1_100": 25.2846,
+      "unknown": 5
+    }
+  ],
+  "locomo_rescore": {
+    "command": "python -m associative_memory.reproduce verify --rescore",
+    "questions": 120,
+    "answerable_questions": 96,
+    "archived_answers": 360,
+    "verified_checksums": 25,
+    "new_model_calls": 0,
+    "answerable_f1": {
+      "shared_reader": 31.0,
+      "amem": 19.79,
+      "ours": 42.21
+    }
+  },
+  "method_notes": [
+    "The 32-question arm uses the earlier-session similarity companion and a backward-reading instruction. It does not update retrieval edge weights across questions.",
+    "The A-MEM MemConflict driver and the A-MEM LoCoMo repository expose different APIs. Local remote A-MEM splits long sessions into chunks, expands queries, and uses its own generation transport.",
+    "The 27B answers replay verified 4B input receipts. The measured 325 seconds omit cold indexing and retrieval.",
+    "A-MEM 4B stopped with zero packed answers. The robust 27B samples use frozen neighbors and an in-memory test retriever. The forced-update branch was a separate diagnostic.",
+    "LightMem is a port to MemConflict. Its local extraction salvage converted 785 truncated or invalid replies into usable partial lists. No LLM offline-update calls were observed.",
+    "The LoCoMo 120-question arm uses A-MEM author F1, a stratified subset and local Qwen. The separate conv-30 experiment extracts LoCoMo scoring functions for categories 1, 2 and 4."
+  ],
+  "local_sources": [
+    {
+      "path": "runs/protocol-audit-20261211/checked-inputs.json",
+      "sha256": "d582db7712d0d4b29fcca20051fd98afda49ea43584709975c6b3046a9736bfd"
+    },
+    {
+      "path": "runs/protocol-audit-20261211/locomo-rescore.log",
+      "sha256": "d0accd66272ff4c71bc82ddeeb19632e1c904dad753dc2e74db67f081c813158"
+    },
+    {
+      "path": "scripts/audit_memconflict_inputs.py",
+      "sha256": "fa022a245ffdea359ebcf051def83c345e4a2d048568827d8928a91ff2ad7479"
+    },
+    {
+      "path": "runs/scnet-live-memconflict-predecessor/results.json",
+      "sha256": "ad9f1002b8452a6cd92d7c34b39d94cb1cf40a977132eaf95b6f9459559c2089"
+    },
+    {
+      "path": "runs/scnet-live-our-32-qwen38-27b/results.json",
+      "sha256": "4b3966bc065f1b6b632726b7c0096bbf3acca81d92f4f0754e59f08a352e4f40"
+    },
+    {
+      "path": "runs/scnet-live-amem-nonchange/protocol.json",
+      "sha256": "4b8d35c0a09f4718d8289b906179c8e4e4b50a6d46a27462f05718c95c1c440c"
+    },
+    {
+      "path": "runs/scnet-live-lightmem-nonchange/results.json",
+      "sha256": "d585f8fc5f329b5ba31f0a218d2ff066a474fcfd64ddd619054fef4ff73115b6"
+    },
+    {
+      "path": "benchmarks/reproduction/experiments/memconflict-lightmem-diagnostics.json",
+      "sha256": "e023b8393b04fc6d872060717eea98f02bdeb144c0d73b5918c4d181238f8310"
+    },
+    {
+      "path": "benchmarks/locomo/three_dialogues.json",
+      "sha256": "ddc99d53fe3b6e7d6f049cae12a73e28f6c4071191760671e6b7ff51a8983df9"
+    }
+  ]
+}

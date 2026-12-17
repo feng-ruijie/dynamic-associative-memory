@@ -1,0 +1,978 @@
+{
+  "recorded": "2026-12-14T20:42:50.534072+08:00",
+  "seconds": 0.8269899999995687,
+  "status": "complete synthetic diagnostic only",
+  "protocol": {
+    "seed": 20261214,
+    "n": 256,
+    "repeats": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "p_preferred": 0.8,
+    "shift": "Reverse the mapping after seven prior uses of each view.",
+    "regimes": [
+      "stable",
+      "shift",
+      "independent",
+      "hidden_view"
+    ],
+    "turns": 10,
+    "wrong_cost": 5,
+    "clarify_cost": 1,
+    "assumptions": "Two tasks and two workspace artifacts per user. Each past cycle uses both tasks once in random order. With probability .8 they align to a hidden preference. The next user choice is sampled independently conditional on the latent preference, not from empirical counts. This is a synthetic thought experiment, not a population estimate. No fitting."
+  },
+  "results": {
+    "stable": {
+      "1": {
+        "last": {
+          "n": 256,
+          "correct": 135,
+          "wrong": 121,
+          "ask": 0,
+          "cost": 2.36328125
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 165,
+          "wrong": 91,
+          "ask": 0,
+          "cost": 1.77734375
+        },
+        "majority": {
+          "n": 256,
+          "correct": 165,
+          "wrong": 91,
+          "ask": 0,
+          "cost": 1.77734375
+        },
+        "association": {
+          "n": 256,
+          "correct": 165,
+          "wrong": 91,
+          "ask": 0,
+          "cost": 1.77734375
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 165,
+          "wrong": 91,
+          "ask": 0,
+          "cost": 1.77734375
+        },
+        "recent": {
+          "n": 256,
+          "correct": 165,
+          "wrong": 91,
+          "ask": 0,
+          "cost": 1.77734375
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "3": {
+        "last": {
+          "n": 256,
+          "correct": 121,
+          "wrong": 135,
+          "ask": 0,
+          "cost": 2.63671875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 177,
+          "wrong": 79,
+          "ask": 0,
+          "cost": 1.54296875
+        },
+        "majority": {
+          "n": 256,
+          "correct": 173,
+          "wrong": 83,
+          "ask": 0,
+          "cost": 1.62109375
+        },
+        "association": {
+          "n": 256,
+          "correct": 173,
+          "wrong": 83,
+          "ask": 0,
+          "cost": 1.62109375
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 173,
+          "wrong": 83,
+          "ask": 0,
+          "cost": 1.62109375
+        },
+        "recent": {
+          "n": 256,
+          "correct": 161,
+          "wrong": 65,
+          "ask": 30,
+          "cost": 1.38671875
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "5": {
+        "last": {
+          "n": 256,
+          "correct": 122,
+          "wrong": 134,
+          "ask": 0,
+          "cost": 2.6171875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 172,
+          "wrong": 84,
+          "ask": 0,
+          "cost": 1.640625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 188,
+          "wrong": 68,
+          "ask": 0,
+          "cost": 1.328125
+        },
+        "association": {
+          "n": 256,
+          "correct": 188,
+          "wrong": 68,
+          "ask": 0,
+          "cost": 1.328125
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 188,
+          "wrong": 68,
+          "ask": 0,
+          "cost": 1.328125
+        },
+        "recent": {
+          "n": 256,
+          "correct": 172,
+          "wrong": 62,
+          "ask": 22,
+          "cost": 1.296875
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "10": {
+        "last": {
+          "n": 256,
+          "correct": 126,
+          "wrong": 130,
+          "ask": 0,
+          "cost": 2.5390625
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 174,
+          "wrong": 82,
+          "ask": 0,
+          "cost": 1.6015625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 195,
+          "wrong": 61,
+          "ask": 0,
+          "cost": 1.19140625
+        },
+        "association": {
+          "n": 256,
+          "correct": 193,
+          "wrong": 60,
+          "ask": 3,
+          "cost": 1.18359375
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 193,
+          "wrong": 60,
+          "ask": 3,
+          "cost": 1.18359375
+        },
+        "recent": {
+          "n": 256,
+          "correct": 176,
+          "wrong": 61,
+          "ask": 19,
+          "cost": 1.265625
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      }
+    },
+    "shift": {
+      "1": {
+        "last": {
+          "n": 256,
+          "correct": 121,
+          "wrong": 135,
+          "ask": 0,
+          "cost": 2.63671875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 91,
+          "wrong": 165,
+          "ask": 0,
+          "cost": 3.22265625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 91,
+          "wrong": 165,
+          "ask": 0,
+          "cost": 3.22265625
+        },
+        "association": {
+          "n": 256,
+          "correct": 91,
+          "wrong": 165,
+          "ask": 0,
+          "cost": 3.22265625
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 91,
+          "wrong": 165,
+          "ask": 0,
+          "cost": 3.22265625
+        },
+        "recent": {
+          "n": 256,
+          "correct": 91,
+          "wrong": 165,
+          "ask": 0,
+          "cost": 3.22265625
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "3": {
+        "last": {
+          "n": 256,
+          "correct": 135,
+          "wrong": 121,
+          "ask": 0,
+          "cost": 2.36328125
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 79,
+          "wrong": 177,
+          "ask": 0,
+          "cost": 3.45703125
+        },
+        "majority": {
+          "n": 256,
+          "correct": 83,
+          "wrong": 173,
+          "ask": 0,
+          "cost": 3.37890625
+        },
+        "association": {
+          "n": 256,
+          "correct": 83,
+          "wrong": 173,
+          "ask": 0,
+          "cost": 3.37890625
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 83,
+          "wrong": 173,
+          "ask": 0,
+          "cost": 3.37890625
+        },
+        "recent": {
+          "n": 256,
+          "correct": 65,
+          "wrong": 161,
+          "ask": 30,
+          "cost": 3.26171875
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "5": {
+        "last": {
+          "n": 256,
+          "correct": 134,
+          "wrong": 122,
+          "ask": 0,
+          "cost": 2.3828125
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 84,
+          "wrong": 172,
+          "ask": 0,
+          "cost": 3.359375
+        },
+        "majority": {
+          "n": 256,
+          "correct": 68,
+          "wrong": 188,
+          "ask": 0,
+          "cost": 3.671875
+        },
+        "association": {
+          "n": 256,
+          "correct": 68,
+          "wrong": 188,
+          "ask": 0,
+          "cost": 3.671875
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 68,
+          "wrong": 188,
+          "ask": 0,
+          "cost": 3.671875
+        },
+        "recent": {
+          "n": 256,
+          "correct": 62,
+          "wrong": 172,
+          "ask": 22,
+          "cost": 3.4453125
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "10": {
+        "last": {
+          "n": 256,
+          "correct": 130,
+          "wrong": 126,
+          "ask": 0,
+          "cost": 2.4609375
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 174,
+          "wrong": 82,
+          "ask": 0,
+          "cost": 1.6015625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 100,
+          "wrong": 156,
+          "ask": 0,
+          "cost": 3.046875
+        },
+        "association": {
+          "n": 256,
+          "correct": 60,
+          "wrong": 134,
+          "ask": 62,
+          "cost": 2.859375
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 61,
+          "wrong": 143,
+          "ask": 52,
+          "cost": 2.99609375
+        },
+        "recent": {
+          "n": 256,
+          "correct": 159,
+          "wrong": 81,
+          "ask": 16,
+          "cost": 1.64453125
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      }
+    },
+    "independent": {
+      "1": {
+        "last": {
+          "n": 256,
+          "correct": 132,
+          "wrong": 124,
+          "ask": 0,
+          "cost": 2.421875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 107,
+          "wrong": 149,
+          "ask": 0,
+          "cost": 2.91015625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 107,
+          "wrong": 149,
+          "ask": 0,
+          "cost": 2.91015625
+        },
+        "association": {
+          "n": 256,
+          "correct": 107,
+          "wrong": 149,
+          "ask": 0,
+          "cost": 2.91015625
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 107,
+          "wrong": 149,
+          "ask": 0,
+          "cost": 2.91015625
+        },
+        "recent": {
+          "n": 256,
+          "correct": 107,
+          "wrong": 149,
+          "ask": 0,
+          "cost": 2.91015625
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "3": {
+        "last": {
+          "n": 256,
+          "correct": 116,
+          "wrong": 140,
+          "ask": 0,
+          "cost": 2.734375
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 134,
+          "wrong": 122,
+          "ask": 0,
+          "cost": 2.3828125
+        },
+        "majority": {
+          "n": 256,
+          "correct": 132,
+          "wrong": 124,
+          "ask": 0,
+          "cost": 2.421875
+        },
+        "association": {
+          "n": 256,
+          "correct": 132,
+          "wrong": 124,
+          "ask": 0,
+          "cost": 2.421875
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 132,
+          "wrong": 124,
+          "ask": 0,
+          "cost": 2.421875
+        },
+        "recent": {
+          "n": 256,
+          "correct": 112,
+          "wrong": 110,
+          "ask": 34,
+          "cost": 2.28125
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "5": {
+        "last": {
+          "n": 256,
+          "correct": 133,
+          "wrong": 123,
+          "ask": 0,
+          "cost": 2.40234375
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 118,
+          "wrong": 138,
+          "ask": 0,
+          "cost": 2.6953125
+        },
+        "majority": {
+          "n": 256,
+          "correct": 127,
+          "wrong": 129,
+          "ask": 0,
+          "cost": 2.51953125
+        },
+        "association": {
+          "n": 256,
+          "correct": 127,
+          "wrong": 129,
+          "ask": 0,
+          "cost": 2.51953125
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 127,
+          "wrong": 129,
+          "ask": 0,
+          "cost": 2.51953125
+        },
+        "recent": {
+          "n": 256,
+          "correct": 98,
+          "wrong": 114,
+          "ask": 44,
+          "cost": 2.3984375
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "10": {
+        "last": {
+          "n": 256,
+          "correct": 121,
+          "wrong": 135,
+          "ask": 0,
+          "cost": 2.63671875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 139,
+          "wrong": 117,
+          "ask": 0,
+          "cost": 2.28515625
+        },
+        "majority": {
+          "n": 256,
+          "correct": 126,
+          "wrong": 130,
+          "ask": 0,
+          "cost": 2.5390625
+        },
+        "association": {
+          "n": 256,
+          "correct": 88,
+          "wrong": 96,
+          "ask": 72,
+          "cost": 2.15625
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 89,
+          "wrong": 97,
+          "ask": 70,
+          "cost": 2.16796875
+        },
+        "recent": {
+          "n": 256,
+          "correct": 102,
+          "wrong": 107,
+          "ask": 47,
+          "cost": 2.2734375
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      }
+    },
+    "hidden_view": {
+      "1": {
+        "last": {
+          "n": 256,
+          "correct": 135,
+          "wrong": 121,
+          "ask": 0,
+          "cost": 2.36328125
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "majority": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "association": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "recent": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "3": {
+        "last": {
+          "n": 256,
+          "correct": 121,
+          "wrong": 135,
+          "ask": 0,
+          "cost": 2.63671875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "majority": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "association": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "recent": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "5": {
+        "last": {
+          "n": 256,
+          "correct": 122,
+          "wrong": 134,
+          "ask": 0,
+          "cost": 2.6171875
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "majority": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "association": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "recent": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      },
+      "10": {
+        "last": {
+          "n": 256,
+          "correct": 126,
+          "wrong": 130,
+          "ask": 0,
+          "cost": 2.5390625
+        },
+        "last_in_view": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "majority": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "association": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "no_decay": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "recent": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "frequency": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        },
+        "ask": {
+          "n": 256,
+          "correct": 0,
+          "wrong": 0,
+          "ask": 256,
+          "cost": 1.0
+        }
+      }
+    }
+  },
+  "caveat": "256 simulated users, reused across settings and checkpoints. The task definition supplies intent and typed events. Only task choice scored. A correct automatic choice differs from asking, not knowing, and a wrong execution. Variables are assumptions. No actual tools invoked.",
+  "api_cny": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "build_calls": 0,
+  "model": null,
+  "artifacts": {
+    "runs/task-resume-sim-20261214/events.json": "d9311f77e17ca5090dd74faf5910416af957ab28b051908d36ef9150031d1c95",
+    "runs/task-resume-sim-20261214/hidden.json": "cff84cc3c8d5eee89184749e2fe1decf6619fb11f9d3cde3bb219d39a148fb18",
+    "runs/task-resume-sim-20261214/policy-actions.json": "e604cdc891946fc7d1214fd64d5d727955945e14e27ebb4feb2e2208521c711e",
+    "runs/task-resume-sim-20261214/protocol.json": "c8d46b702be66972e1fa8114ec593b7b5fa5ecf20b208f34e3bc9641926fc1ce"
+  },
+  "code": "3e74b0f21d9ad86433a88f2300075c86ed211461b2aaa05c43b2fce8fdf57dc5"
+}
